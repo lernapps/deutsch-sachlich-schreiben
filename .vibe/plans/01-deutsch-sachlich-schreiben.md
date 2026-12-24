@@ -25,6 +25,7 @@ Inhaltsangabe) und lernen, sich an Material, Bild und Text zu halten (Leitidee a
 
 ## Key decisions
 
+- `scope`: ja, weil die Kapitel mit `open-task` enden.
 - Archetyp `explainer`, Format 2, `strand: deutsch/schreiben`: Seiten erklären, darauf folgen Übungen (Issue #1495).
 - Checkliste der Sachlichkeit hat genau fünf Fragen; E10s Fragen stehen als „gelten weiter“ daneben (Antwort Orchestrator).
 - Fragen allgemein formuliert, Formspezifisches im Hinweis; letzte offene Aufgabe prüft eine neue Form (Antwort Orchestrator).
@@ -68,6 +69,10 @@ Umfang: die sechs Bausteine mit Recap-Seiten; nur Deutsch. Nicht hier: Leserbrie
 Quellen: Karte, KMK-Zuordnung in `lernapps/apps` `.vibe/research-deutsch.md` (gelesen: Zeilen zu den sechs Bausteinen).
 Amtliches Regelwerk, Verbformen, Lizenzen von Texten und Bildern: noch zu prüfen, vor dem jeweiligen Kapitel.
 DIN 5008: ungeprüft (kostenpflichtig).
+
+Musterseite (material/herkunft), Lernenden- und Fachprüfung: mehrdeutige Sätze ersetzt, Wertung einheitlich erklärt,
+„Herkunft“ und „belegt“ erklärt, Diagrammsätze nicht mehr am Wortlaut erratbar („mehr/weniger als die Hälfte“,
+mehr Vorlagen), Aufgabe zum Deuten der Zahlen ergänzt. Offen: Schreiben übt erst die offene Aufgabe am Kapitelende.
 
 ## Explore
 
@@ -219,14 +224,14 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite material/herkunft mit Materialpruefer bauen (Erklärung, Beispiel, Gegenbeispiel, generierte Sätze zu Text und Diagramm); zeigt die vier Herkünfte.
+- [x] Musterseite material/herkunft mit Materialpruefer bauen (Erklärung, Beispiel, Gegenbeispiel, generierte Sätze zu Text und Diagramm); zeigt die vier Herkünfte.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Gemeinsames kopieren: Checkliste, Sortieren, Ordnen, Schreibfahrplan, K-16-Hüllen, Daten der fünf Fragen.

@@ -2,6 +2,9 @@
 title: Das brauchst du hier
 description: Bericht, Diagramme lesen und Quellen prüfen kurz wiederholt.
 recap: [deutsch/bericht, deutsch/diagramme-lesen, deutsch/quellen-pruefen]
+scope: |
+  Wiederholung: Bericht (W-Fragen, sachlich), Diagramme lesen (Titel, dann Zahlen), Quellen prüfen (Wer, wann, wozu,
+  womit belegt).
 blocks:
   - type: text
     text: |
@@ -20,14 +23,14 @@ blocks:
         ]
       - ["**Quellen prüfen:** ob eine Seite verlässlich ist", "Frag: Wer hat es geschrieben? Wann? Wozu? Womit belegt?"]
   - type: self-test
-    question: Eine Seite nennt keine Autorin, kein Datum und keine Belege. Was tust du?
+    question: "Du suchst die heutigen Öffnungszeiten der Bücherei. Seite A nennt Autorin und Datum, ist aber fünf Jahre alt. Seite B ist die Seite der Schule und nennt den Stand von diesem Monat. Welche nimmst du?"
     options:
-      - text: Ich nutze sie nicht als Quelle und suche eine bessere.
+      - text: Seite B, weil sie aktuell ist und von der Schule kommt.
         correct: true
-        info: Ohne diese Angaben kannst du nicht prüfen, ob die Seite stimmt.
-      - text: Ich nutze sie, weil sie oben in der Suche steht.
+        info: Für Öffnungszeiten zählen Wann und Wer. Beides spricht für B.
+      - text: Seite A, weil sie eine Autorin nennt.
         correct: false
-        info: Der Platz in der Suche sagt nicht, ob etwas stimmt.
-      - text: Ich nutze sie, wenn die Seite schön gestaltet ist.
+        info: Eine Autorin ist gut, aber fünf Jahre alte Zeiten können längst anders sein.
+      - text: Beide, und ich nehme die längere Zeitangabe.
         correct: false
-        info: Das Aussehen sagt nichts über den Inhalt.
+        info: Wenn sich Quellen widersprechen, prüfst du, welche gilt, und wählst nicht nach Länge.

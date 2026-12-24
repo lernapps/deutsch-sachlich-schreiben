@@ -56,6 +56,10 @@ const props = defineProps<{
     frueherS: string;
     besteS: string;
     schadeS: string;
+    alterS: string;
+    lehrerS: string;
+    klugS: string;
+    freudeS: string;
   };
   seed: number;
   checked: boolean;

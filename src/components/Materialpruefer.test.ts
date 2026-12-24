@@ -44,6 +44,7 @@ test.each(["text", "diagramm"] as const)(
       expect(check(task, solution(task))).toBe(true);
       expect(check(task, wrong(task))).toBe(false);
       expect(reason(task, wrong(task), props)).toMatch(/Satz 1/);
+      expect(describe(task, props).solution).toContain(task.saetze[0]!.text);
       expect(describe(task, props).solution.split("\n")).toHaveLength(4);
     }
     for (const h of herkuenfte) expect(zaehler[h]).toBeGreaterThan(300);
@@ -80,5 +81,20 @@ test("Zeile: jede tragende Zeile zählt, eine andere nicht", () => {
     const falsch = { ...solution(task), [s.id]: { h: "steht", z: (s.zeilen[0]! % 5) + 1 } };
     expect(check(task, falsch)).toBe(false);
     expect(reason(task, falsch, props)).toBeDefined();
+  }
+});
+
+test("Hälfte-Sätze sind nicht am Wortlaut zu erraten", () => {
+  const props: Props = { themen, art: "diagramm", texte };
+  const zahl: Record<string, number[]> = { Mehr: [0, 0], Weniger: [0, 0] };
+  for (let seed = 1; seed <= 3000; seed++) {
+    for (const s of generate(seed, props).saetze) {
+      const wort = /^(Mehr|Weniger) als/.exec(s.text)?.[1];
+      if (wort !== undefined) zahl[wort]![s.herkunft === "steht" ? 0 : 1]! += 1;
+    }
+  }
+  for (const [wahr, falsch] of Object.values(zahl) as [number, number][]) {
+    expect(wahr / (wahr + falsch)).toBeGreaterThan(0.25);
+    expect(wahr / (wahr + falsch)).toBeLessThan(0.75);
   }
 });

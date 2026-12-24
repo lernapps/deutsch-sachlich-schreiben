@@ -53,6 +53,10 @@ export interface Texte {
   frueherS: string;
   besteS: string;
   schadeS: string;
+  alterS: string;
+  lehrerS: string;
+  klugS: string;
+  freudeS: string;
 }
 
 export interface Props {
@@ -86,10 +90,17 @@ export type Answer = Record<string, { h: string; z?: number }>;
 
 export const themaVon = (props: Props, id: string) => props.themen.find((t) => t.id === id);
 
-/** Vier verschiedene Werte ab 2, deren Summe gerade ist (damit „die Hälfte“ eine ganze Zahl ist). */
+/**
+ * Vier verschiedene Werte ab 2, deren Summe gerade ist (damit „die Hälfte“ eine ganze Zahl ist). Meist
+ * ist einer größer als die anderen zusammen, sonst wäre „mehr als die Hälfte“ fast immer falsch.
+ */
 function werteZiehen(n: number, next: () => number): number[] {
   for (;;) {
     const werte = Array.from({ length: n }, () => 2 + Math.floor(next() * 24));
+    if (next() < 0.75) {
+      const i = Math.floor(next() * n);
+      werte[i] = werte.reduce((a, b) => a + b, 0) - (werte[i] as number) + 1 + Math.floor(next() * 12);
+    }
     const summe = werte.reduce((a, b) => a + b, 0);
     if (new Set(werte).size === n && summe % 2 === 0) return werte;
   }
@@ -153,10 +164,10 @@ export function generate(seed: number, props: Props): Task {
       const wahr = herkunft === "steht";
       const form = Math.floor(next() * 4);
       if (herkunft === "fehlt") {
-        text = fuellen(form % 2 === 0 ? t.grundS : t.frueherS, { a: a.k });
+        text = fuellen([t.grundS, t.frueherS, t.alterS, t.lehrerS][form] as string, { a: a.k });
         balken = [];
       } else if (herkunft === "wertung") {
-        text = fuellen(form % 2 === 0 ? t.besteS : t.schadeS, { a: a.k });
+        text = fuellen([t.besteS, t.schadeS, t.klugS, t.freudeS][form] as string, { a: a.k });
         balken = [];
       } else if (form === 0) {
         const x = wahr ? max : (paare.find((p) => p.k !== max.k) as { k: string; v: number });
@@ -170,10 +181,12 @@ export function generate(seed: number, props: Props): Task {
         text = fuellen(t.vonS, { n: wahr ? a.v : b.v, gesamt, a: a.k });
         balken = [a.k];
       } else {
-        if (a.v * 2 === gesamt) continue;
-        const weniger = a.v * 2 < gesamt;
-        text = fuellen(weniger === wahr ? t.wenigerHaelfteS : t.mehrHaelfteS, { a: a.k });
-        balken = [a.k];
+        // Oft die größte Antwort, damit „mehr als die Hälfte“ so oft stimmt wie „weniger“.
+        const x = max.v * 2 > gesamt && next() < 0.75 ? max : a;
+        if (x.v * 2 === gesamt) continue;
+        const weniger = x.v * 2 < gesamt;
+        text = fuellen(weniger === wahr ? t.wenigerHaelfteS : t.mehrHaelfteS, { a: x.k });
+        balken = [x.k];
       }
       if (!benutzt.has(text)) break;
     }
@@ -263,7 +276,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
       .map((s, i) => {
         const stelle =
           s.zeilen.length > 0 && s.herkunft === "steht" ? `, ${fuellen(t.zeile, { z: s.zeilen[0] as number })}` : "";
-        return `${i + 1}. ${t[s.herkunft]}${stelle}`;
+        return `${i + 1}. ${s.text} → ${t[s.herkunft]}${stelle}`;
       })
       .join("\n"),
   };
