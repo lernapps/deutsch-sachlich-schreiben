@@ -25,9 +25,11 @@ Jedes Kapitel beginnt mit der Recap-Seite `das-brauchst-du` für die Voraussetzu
 
 ## Content structure
 
-Jede Seite: Einstiegsaufgabe vor der Erklärung · Regel mit Beispiel, Gegenbeispiel und typischem Fehler · Übungen von
-leicht zu schwer. Pflichtübung ist eine feste Frage. Jedes Kapitel endet mit `open-task` (Prüfpunkte, Musterlösung) und
-der Checkliste. Abschnitts-ids: `einstieg`, `regel`, `beispiel`, `uebung`, `rueckblick`.
+Jede Seite: Einstiegsaufgabe vor der Erklärung · Regel mit Beispiel und typischem Fehler · Übungen von leicht zu schwer,
+mindestens vier. Jedes Kapitel endet mit `open-task` (Prüfpunkte, Musterlösung). Abschnitts-ids meist `einstieg`,
+`regel`, `uebung`, `schreiben`; die Punkte der offenen Aufgaben verweisen darauf. Die Checkliste der Sachlichkeit
+wächst je Kapitel um eine Frage (`ChecklisteAnzeige`, `bisKapitel` = 1 bis 5). Die letzte Aufgabe der App prüft eine
+E-Mail an einen Verein mit allen fünf Fragen.
 
 ## Terminology
 
@@ -40,7 +42,10 @@ erklären und als `definition` ins Glossar. Einfache Sprache.
 - Eine Frage (`single-choice`, `multiple-choice`, `matching`) je Seite als Pflichtübung; vier Optionen, plausible
   Ablenker aus demselben Satz oder Text, Position der richtigen Option wechselt.
 - Komponenten mit generierten Aufgaben: `Materialpruefer`, `Bildraster`, `Wiedergabe`, `Basissatz`, `Checkliste`,
-  `Schreibfahrplan`, `Sortieren`, `Ordnen`, `MarkingExercise`. Daten in `src/data/`.
+  `Schreibfahrplan`, `Sortieren`, `Ordnen`, `MarkingExercise` (Text in `src/texts/`). Daten in `src/data/`, je Kapitel
+  eigene Dateien (`checktexte-<kapitel>.yaml`, `sortieren-<kapitel>.yaml`, `ordnen-`, `schreibformen-`); dazu
+  `material.yaml`, `bildraster.yaml`, `wiedergabe.yaml`, `werkkarten.yaml` (erfundene Werke). Eigene Komponenten:
+  Materialpruefer, Bildraster, Wiedergabe, Basissatz; die übrigen sind unveränderte Kopien (Herkunft im Dateikopf).
 - Offene Aufgabe: `open-task` der Laufzeit.
 - Absurde Sätze nur in generierten Übungen, etwa einer von sieben.
 
@@ -51,6 +56,8 @@ Nachweis am Bild. Jede Figur hat `alt` und Bildunterschrift; die Figur einer Auf
 
 ## Sources
 
+Bilder: Bruegel „Die Jäger im Schnee“ und Friedrich „Wanderer über dem Nebelmeer“ (Wikimedia Commons, gemeinfrei).
+Texte: Hebel „Der kluge Richter“ (1811), Grimm „Der alte Großvater und der Enkel“ (1857), beide Wikisource.
 Lernlandkarte; Amtliches Regelwerk des Rats für deutsche Rechtschreibung; für die Briefform frei zugängliche
 Darstellungen (DIN 5008 ungeprüft, keine Maße); Tatsachen in Sachtexten nur mit geprüfter Quelle. Literarische Texte
 gemeinfrei, alte Schreibung behutsam modernisiert, ohne Wörter zu ändern.
@@ -62,4 +69,8 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`
 
 ## Rules learned from mistakes
 
-None yet.
+- Jede Aussage, die ein Prüftext oder eine Musterlösung macht, muss in der Vorlage stehen.
+- Ordnen-Aufgaben nur mit einer möglichen Folge: Jeder Satz knüpft erkennbar an den davor an.
+- Optionen gleich lang und gleich vollständig; kein Wort der Aufgabe verrät die Zuordnung.
+- Wörter in alten Texten vor dem Lesen erklären.
+- Zeichen in YAML-Flows (Komma in `{ text: … }`) nur in Anführungszeichen.
