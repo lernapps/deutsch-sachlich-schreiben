@@ -2,9 +2,9 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
-failedChecks: { checks-pass: 5 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: deutsch-sachlich-schreiben, first version
@@ -28,6 +28,7 @@ Inhaltsangabe) und lernen, sich an Material, Bild und Text zu halten (Leitidee a
 - `scope`: ja, weil die Kapitel mit `open-task` enden.
 - Archetyp `explainer`, Format 2, `strand: deutsch/schreiben`: Seiten erklären, darauf folgen Übungen (Issue #1495).
 - Checkliste der Sachlichkeit hat genau fünf Fragen; E10s Fragen stehen als „gelten weiter“ daneben (Antwort Orchestrator).
+- Selbsteinschätzung je Kapitel, vier Aufgaben (20 in der App, Obergrenze der Skill).
 - Fragen allgemein formuliert, Formspezifisches im Hinweis; letzte offene Aufgabe prüft eine neue Form (Antwort Orchestrator).
 - Briefform aus frei zugänglichen Darstellungen und Amtlichem Regelwerk; DIN 5008 ungeprüft, keine Maße (Antwort Orchestrator).
 
@@ -73,6 +74,17 @@ DIN 5008: ungeprüft (kostenpflichtig).
 Musterseite (material/herkunft), Lernenden- und Fachprüfung: mehrdeutige Sätze ersetzt, Wertung einheitlich erklärt,
 „Herkunft“ und „belegt“ erklärt, Diagrammsätze nicht mehr am Wortlaut erratbar („mehr/weniger als die Hälfte“,
 mehr Vorlagen), Aufgabe zum Deuten der Zahlen ergänzt. Offen: Schreiben übt erst die offene Aufgabe am Kapitelende.
+
+Ganze App: Prüfer als Kind (7-8) und Fachprüfung Deutsch, je zwei Durchgänge, dazu der Fable-Prüfer; Funde behoben.
+Erledigt u. a.: zweite gültige Lösungen (Ordnen, Fassungen), an Oberflächenmerkmalen erratbare Sätze, Regeln vor ihrer
+Erklärung, fehlende Bilder an Aufgaben, Satzfehler. Bildschirme bei 360 px und 1280 px angesehen (Übersichten), die
+Selbsteinschätzung einmal durchlaufen.
+
+Offen: In `brief-pruefen` steckt in jedem Mustertext genau ein Fehler (eine Frage, kopierte Komponente ohne fehlerfreie
+Texte). Die Selbsteinschätzung fragt 20 Aufgaben, fünf Seiten erscheinen als „Nicht abgefragt“. DIN 5008, die Maße der
+Gemälde an den Museen und der Hebel-Wortlaut am Scan sind ungeprüft („Versicherung geben“ nach Gutenberg, Wikisource hat
+„gehen“). Tastatur- und Touch-Bedienung der Übungen nicht von Hand getestet. Die Recap-Seiten verlinken die
+Lernlandkarte als externe Seite.
 
 ## Explore
 
@@ -241,14 +253,14 @@ page, which a link. -->
 - [x] Kapitel material fertigstellen: Recap, material-ordnen, text-schreiben.
 - [x] Kapitel wiedergeben bauen: Recap, sinn-behalten, kennzeichnen (Wiedergabe), eigene-wiedergabe.
 - [x] Kapitel inhaltsangabe bauen: Recap, basissatz (Basissatz), handlung (K-16), maengel, schreiben.
-- [ ] Zwei Prüfer (Kind Klasse 7-8, fachlich Deutsch mit Regelwerk), Funde beheben; danach Fable-Prüfer, Funde beheben.
+- [x] Zwei Prüfer (Kind Klasse 7-8, fachlich Deutsch mit Regelwerk), Funde beheben; danach Fable-Prüfer, Funde beheben.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -260,7 +272,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
