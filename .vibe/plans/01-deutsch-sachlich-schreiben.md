@@ -1,0 +1,293 @@
+---
+# Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
+# Written by `lernapps plan` and the hooks: never change a key or a value by hand.
+archetype: explainer
+phase: plan
+prePushFailures: 0
+failedChecks: {}
+---
+
+# Plan: deutsch-sachlich-schreiben, first version
+
+<!--
+For you, the assistant. The process is in AGENTS.md; this plan holds the method.
+- You write only below Goal, Key decisions, Notes, Answers, Entry draft, Content method and Retrospective, in the
+  creator's language. Delete the comment of a section once the section is filled.
+- Work on the branch `work`, locally: push nothing before Commit.
+-->
+
+*Started 2026-12-24. Explore, Plan, Code, Commit.*
+
+## Goal
+
+Die Kinder prüfen, ordnen und schreiben sachliche Texte (Brief, Bildbeschreibung, informierender Text, Paraphrase,
+Inhaltsangabe) und lernen, sich an Material, Bild und Text zu halten (Leitidee aus lernapps/apps#1495).
+
+## Key decisions
+
+- Archetyp `explainer`, Format 2, `strand: deutsch/schreiben`: Seiten erklären, darauf folgen Übungen (Issue #1495).
+- Checkliste der Sachlichkeit hat genau fünf Fragen; E10s Fragen stehen als „gelten weiter“ daneben (Antwort Orchestrator).
+- Fragen allgemein formuliert, Formspezifisches im Hinweis; letzte offene Aufgabe prüft eine neue Form (Antwort Orchestrator).
+- Briefform aus frei zugänglichen Darstellungen und Amtlichem Regelwerk; DIN 5008 ungeprüft, keine Maße (Antwort Orchestrator).
+
+## Notes
+
+Karte (`map/deutsch.yaml`, gelesen): alle sechs Richtstufe 7-8, Strang `deutsch/schreiben`.
+
+| Kapitel | Baustein(e) | setzt voraus (Recap) |
+|---|---|---|
+| 1 Sachlicher Brief und E-Mail | formeller-brief | schreibziel-und-adressat |
+| 2 Ein Bild beschreiben | bildbeschreibung | gegenstand-beschreiben |
+| 3 Informierender Text aus Material | informierender-text-aus-material | bericht, diagramme-lesen, quellen-pruefen |
+| 4 Fremde Aussagen wiedergeben | paraphrasieren | indirekte-rede |
+| 5 Basissatz und Inhaltsangabe | basissatz, inhaltsangabe | kernaussagen-wiedergeben, handlung-erschliessen, indirekte-rede |
+
+Didaktik: eine wachsende Checkliste der Sachlichkeit (K-02, eine Frage je Kapitel) und der Schreibfahrplan (K-01).
+Vorbilder: E10 (`deutsch-schreiben-planen-beschreiben`), E12 (`deutsch-lesestrategien`), E04 (`deutsch-satzzeichen`).
+
+Weg und Fehlvorstellung je Baustein (selbst herleiten, dann Regel):
+
+- formeller-brief: zwei Fassungen an denselben Empfänger vergleichen, Teile legen. Fehler: Chatton; Komma/Großschreibung nach der Anrede; Punkt nach Gruß oder Betreff.
+- bildbeschreibung: erst verorten, dann ordnen, dann Sehen von Schließen trennen. Fehler: links/rechts aus dem Bild heraus; Deutung als Tatsache.
+- informierender-text-aus-material: jeden Satz am Material belegen. Fehler: Weltwissen statt Material; Wert falsch gelesen; Meinung.
+- paraphrasieren: Sinn vergleichen, dann kennzeichnen. Fehler: Sinn verändert; nur abgeschrieben; Sprecher fehlt.
+- basissatz: Bausteine aus der Werkkarte zusammensetzen. Fehler: Handlung statt Thema; Angabe fehlt.
+- inhaltsangabe: Schritte ordnen, Mängel finden. Fehler: Präteritum, wörtliche Rede, Spannung, Wertung, Nacherzählung.
+
+Seiten je Kapitel (in Klammern die Voraussetzungen von außen; die Recap-Seite steht am Kapitelanfang):
+
+- `brief`: `das-brauchst-du` (schreibziel-und-adressat) · `teile` · `ton-und-form` · `brief-pruefen`
+- `bild`: `das-brauchst-du` (gegenstand-beschreiben) · `verorten` · `aufbau` · `sehen-und-wirkung`
+- `material`: `das-brauchst-du` (bericht, diagramme-lesen, quellen-pruefen) · `herkunft` · `material-ordnen` · `text-schreiben`
+- `wiedergeben`: `das-brauchst-du` (indirekte-rede) · `sinn-behalten` · `kennzeichnen` · `eigene-wiedergabe`
+- `inhaltsangabe`: `das-brauchst-du` (kernaussagen-wiedergeben, handlung-erschliessen, indirekte-rede) · `basissatz` · `handlung` · `maengel` · `schreiben`
+
+Umfang: die sechs Bausteine mit Recap-Seiten; nur Deutsch. Nicht hier: Leserbrief, Bewerbung, Sachtext zusammenfassen
+(Issue, Abgrenzung). Eigene Texte prüft das Kind selbst; die App speichert und sendet keine Texte.
+
+Quellen: Karte, KMK-Zuordnung in `lernapps/apps` `.vibe/research-deutsch.md` (gelesen: Zeilen zu den sechs Bausteinen).
+Amtliches Regelwerk, Verbformen, Lizenzen von Texten und Bildern: noch zu prüfen, vor dem jeweiligen Kapitel.
+DIN 5008: ungeprüft (kostenpflichtig).
+
+## Explore
+
+<!--
+- Find out what the app teaches, for whom, how much and how it looks. Ask; write no code, run no `create`.
+- An answer counts only in the creator's words under "Answers". At most 2 questions per message, one topic each.
+-->
+
+### Tasks
+
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+      was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+      and that you do the technical part (GitHub) at the end.
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+      assignment. A subject without a map: skip this task and say so.
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+      will practise what the goal names.
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+      skills and adds the archetype's tasks to this plan.
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+      already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
+      with "(guess)".
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+      competencies by chapter with their ids, the sources you opened.
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+      off), and which misconception the feedback catches.
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+      elements", never a silent "1–20"), the languages.
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+      approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
+      wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu allen drei Vorschlägen. Weiter mit init und Plan.
+
+### Answers
+
+<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
+
+- Goal: Issue #1495: „Ich schreibe sachlich: Ich halte mich an das, was im Material, im Bild oder im Text steht, kennzeichne
+  fremde Aussagen und lasse meine Meinung weg, wo sie nicht gefragt ist.“
+- Learners: Issue #1495: Deutsch als Muttersprache am Gymnasium, Richtstufe 7-8; baut auf E10, E12, E13, E14, E17.
+- Model and focus: die Apps aus Welle 1 und E10/E12; viele Übungen, möglichst generiert (Issue, Regeln).
+- Hurdles: Issue: Wertung in der Beschreibung, Angabe nicht im Material, fremde Aussage ohne Kennzeichnung,
+  Präteritum oder wörtliche Rede in der Inhaltsangabe, unpassende Anrede.
+- Content: ich, aus den Quellen (Regeln Nr. 4); literarische Texte und Bilder nur gemeinfrei.
+- Amount: Issue: 5 Kapitel, 6 Bausteine, alle in der ersten Fassung.
+- Languages: Regeln: „Nur Deutsch.“
+- Look and feel: ruhig wie ein Arbeitsblatt (Explainer-Laufzeit).
+- Terms: „Checkliste der Sachlichkeit“, „Schreibfahrplan“, „Basissatz“; Fachwörter nach den KMK-Standards (Regeln Nr. 2).
+- Finding the app: „Inhaltsangabe schreiben“, „sachlicher Brief“, „Bildbeschreibung“, „informierender Text“, „paraphrasieren“ (guess)
+
+## Plan
+
+<!--
+- Map the confirmed content onto the archetype. No new content questions: a gap in the content goes back to Explore.
+- The creator confirms the plan in one read.
+-->
+
+### Tasks
+
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+      "Content method".
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+      screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
+      `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+      learners see after each. Keep the files in `.vibe/sketches/`.
+- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+      plain words (what learners see and do, what the app cannot do). At most 2 questions.
+- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+      them, then ask again.
+
+### Content method
+
+Seitenbau: Einstiegsaufgabe · Regel mit Beispiel, Gegenbeispiel, typischem Fehler · Übungen leicht → schwer. Jedes
+Kapitel endet mit einer offenen Aufgabe (`open-task` der Laufzeit, Prüfpunkte und Musterlösung) und der Checkliste.
+
+| Seite | neuer Schritt | Übungen (leicht → schwer) |
+|---|---|---|
+| brief/teile | Teile und Reihenfolge von Brief und E-Mail | Frage · `Ordnen` E-Mail · `Ordnen` Brief · Zuordnung |
+| brief/ton-und-form | Ton zum Empfänger; Komma, Kleinschreibung, kein Punkt | Fragen · `Sortieren` sachlich/privat · Form prüfen |
+| brief/brief-pruefen | Schreibfahrplan, Frage 1 | `Schreibfahrplan` · `Checkliste` · offene E-Mail |
+| bild/verorten | drei Ebenen, links/rechts vom Betrachter | Frage · `Bildraster` · Frage |
+| bild/aufbau | Angaben, Gesamteindruck, Bereiche, Farben, Wirkung | Fragen zum Gemälde · `Ordnen` |
+| bild/sehen-und-wirkung | Sehen gegen Schließen, Frage 2 | `Sortieren` · `Checkliste` · offene Bildbeschreibung |
+| material/herkunft | vier Herkünfte eines Satzes | Frage · `Materialpruefer` (Text, dann Diagramm) · Frage |
+| material/material-ordnen | Gliederung, Diagramm in Worte | `Sortieren` · `Materialpruefer` · Fragen |
+| material/text-schreiben | Frage 3 | `Schreibfahrplan` · `Checkliste` · offener Text aus 3 Materialien |
+| wiedergeben/sinn-behalten | Paraphrase behält den Sinn | Fragen (fest) · `Sortieren` |
+| wiedergeben/kennzeichnen | Redeeinleitung, „laut“, Konjunktiv I | Frage · `Wiedergabe` |
+| wiedergeben/eigene-wiedergabe | Frage 4 | `Checkliste` · offene Paraphrase |
+| inhaltsangabe/basissatz | fünf Bausteine; Thema statt Handlung | Frage · `Basissatz` · Thema wählen |
+| inhaltsangabe/handlung | Schritte knapp, in Reihenfolge | Erzählung (K-16) · Markierübung · `Ordnen` |
+| inhaltsangabe/maengel | Präsens, Perfekt, keine Rede, keine Wertung | Fragen · `Checkliste` (Frage 5) |
+| inhaltsangabe/schreiben | alle fünf Fragen | offene Inhaltsangabe · `Checkliste` · offene Prüfung einer neuen Form (E-Mail an einen Verein) |
+
+Figuren: eigene SVG; Gemälde gemeinfrei (Wikimedia Commons, Nachweis je Bild), Vorschlag Bruegel „Jäger im Schnee“
+(1565) und ein zweites zum selbst Beschreiben. Erzählungen gemeinfrei, Vorschlag Hebel „Der kluge Richter“ (Vorbild)
+und Grimm „Der alte Großvater und der Enkel“ (selbst zusammenfassen). Beide Angaben noch an der Quelle zu prüfen.
+
+Daten: `checkfragen.yaml` (fünf Fragen + E10-Fragen als „gelten weiter“), `checktexte.yaml` (Mustertexte mit
+Mängelkatalog), `schreibformen.yaml`, `ordnen.yaml`, `sortieren.yaml`, `material.yaml`, `bildraster.yaml`,
+`wiedergabe.yaml`, `werkkarten.yaml`, `meldungen.yaml`; Texte in `src/texts/`.
+
+Komponenten: Kopien `Checkliste`, `ChecklisteAnzeige`, `Sortieren`, `Ordnen`, `Zufall` (E10, work 006c1c7);
+`Schreibfahrplan`, `SchreibfahrplanAnzeige` (E09, work 5dc692d); K-16-Hüllen `TextReader`, `MarkingExercise` (E12).
+Neu und eigen: `Materialpruefer`, `Bildraster` (beide im Issue), `Wiedergabe` und `Basissatz` (generierte Aufgaben, die
+das Issue verlangt und die kein Block kann: Die Sätze entstehen aus Listen). Sie speichern nichts.
+Keine prüft eigene Texte der Kinder; das tut das Kind mit Prüfpunkten und Musterlösung.
+
+Ablauf je Seite (Einstieg · Wechsel · Ertrag · Situation): Jede Seite beginnt mit einer Aufgabe vor der Erklärung,
+wechselt zwischen Ansehen, Lesen und Tun und endet mit dem, was das Kind jetzt kann. Eine Rahmengeschichte gibt es nicht
+(Issue); jede Übung nennt den Empfänger:
+
+| Seite | Einstieg | Empfänger oder Anlass | Ertrag |
+|---|---|---|---|
+| brief/teile · ton-und-form · brief-pruefen | zwei Nachrichten vergleichen · passende Anrede wählen · Fahrplan legen | Schulleitung, Verein | eigene E-Mail |
+| bild/verorten · aufbau · sehen-und-wirkung | wo steht was? · welche Angabe fehlt? · Satz sehen oder deuten? | Klasse, die das Bild nicht sieht | eigene Bildbeschreibung |
+| material/herkunft · material-ordnen · text-schreiben | woher weiß der Satz das? · wohin gehört es? · Weg legen | Leser der Schülerzeitung | eigener Text aus Material |
+| wiedergeben/sinn-behalten · kennzeichnen · eigene-wiedergabe | gleich oder anders? · wer spricht? · Text prüfen | Klasse | eigene Paraphrase |
+| inhaltsangabe/basissatz · handlung · maengel · schreiben | Thema raten · lesen und markieren · Mangel finden · Basissatz | Klasse, die die Geschichte nicht kennt | eigene Inhaltsangabe und Prüfung einer neuen Form |
+
+Weiteres Kapitel später: Ordner in `src/`, Eintrag in `app.yaml`, Frage in `checkfragen.yaml`, Runden in den Daten.
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
+
+## Code
+
+<!--
+- Build the app, locally on `work`, on your own. After each task: `plan done`, then one commit with the work and this
+  plan. The hooks check each commit; a failing check is fixed from its message, as skill `lernapps-cli` says.
+-->
+
+### Tasks
+
+- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+      `npx --no -- lernapps create --archetype explainer`.
+- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+      no "FILL IN" left. Commit it before any content.
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
+- [ ] Musterseite material/herkunft mit Materialpruefer bauen (Erklärung, Beispiel, Gegenbeispiel, generierte Sätze zu Text und Diagramm); zeigt die vier Herkünfte.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
+- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+      and wait. A change: change the pattern first.
+- [ ] Gemeinsames kopieren: Checkliste, Sortieren, Ordnen, Schreibfahrplan, K-16-Hüllen, Daten der fünf Fragen.
+- [ ] Kapitel brief bauen: Recap, teile, ton-und-form, brief-pruefen.
+- [ ] Kapitel bild bauen: Recap, verorten (Bildraster), aufbau, sehen-und-wirkung; Gemälde mit Nachweis.
+- [ ] Kapitel material fertigstellen: Recap, material-ordnen, text-schreiben.
+- [ ] Kapitel wiedergeben bauen: Recap, sinn-behalten, kennzeichnen (Wiedergabe), eigene-wiedergabe.
+- [ ] Kapitel inhaltsangabe bauen: Recap, basissatz (Basissatz), handlung (K-16), maengel, schreiben.
+- [ ] Zwei Prüfer (Kind Klasse 7-8, fachlich Deutsch mit Regelwerk), Funde beheben; danach Fable-Prüfer, Funde beheben.
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
+- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [ ] Run `npx --no -- lernapps check` until it passes.
+- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Compare each with its sketch.
+- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+
+## Commit
+
+<!--
+- Put the app on GitHub, publish it with the creator's yes, then list it. A push to `main` publishes.
+- Open the pull requests (to `main`, to the catalog) without asking: they publish nothing.
+- The creator asked to stop before publishing (a trial): stop here and say so.
+-->
+
+### Tasks
+
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
+- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+      whether it may go online. Stop and wait for the yes.
+- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      the app shows.
+- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+      "Finding the app".
+- [ ] Fill the retrospective.
+- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+      pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
+- [ ] If the plan changed since its last push, commit it on `main` and push again.
+
+### Entry draft
+
+<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
+
+```yaml
+```
+
+## Retrospective
+
+<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
+
+### Phases reached
+
+<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+
+### Creator turns after the plan
+
+<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+
+### Where I had to guess
+
+<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
