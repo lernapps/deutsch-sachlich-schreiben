@@ -235,7 +235,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja, die übrigen Seiten folgen diesem Muster. Am Ende der Seite einen Schritt ergänzen, in dem das Kind selbst formuliert.
-- [ ] Gemeinsames kopieren: Checkliste, Sortieren, Ordnen, Schreibfahrplan, K-16-Hüllen, Daten der fünf Fragen.
+- [x] Gemeinsames kopieren: Checkliste, Sortieren, Ordnen, Schreibfahrplan, K-16-Hüllen, Daten der fünf Fragen.
 - [ ] Kapitel brief bauen: Recap, teile, ton-und-form, brief-pruefen.
 - [ ] Kapitel bild bauen: Recap, verorten (Bildraster), aufbau, sehen-und-wirkung; Gemälde mit Nachweis.
 - [ ] Kapitel material fertigstellen: Recap, material-ordnen, text-schreiben.
