@@ -62,7 +62,7 @@
     - {
         art: unmarkiert,
         weg: ohne,
-        text: "Frau Lenz schließt nächste Woche die Turnhalle.",
+        text: "Die Turnhalle, für die Frau Lenz zuständig ist, bleibt nächste Woche zu.",
         notiz: "der Name steht da, aber nicht als Quelle",
       }
     - {
@@ -132,7 +132,7 @@
     - {
         art: unmarkiert,
         weg: ohne,
-        text: "Mira und die meisten in der Klasse wollen längere Pausen haben.",
+        text: "Die meisten in Miras Klasse wünschen sich längere Pausen.",
         notiz: "der Name steht da, aber nicht als Quelle",
       }
 - id: buecher
@@ -196,7 +196,7 @@
     - {
         art: unmarkiert,
         weg: ohne,
-        text: "Herr Sommer verleiht seit September mehr Bücher.",
+        text: "In der Bücherei von Herrn Sommer werden seit September mehr Bücher ausgeliehen.",
         notiz: "der Name steht da, aber nicht als Quelle",
       }
     - {
@@ -266,7 +266,7 @@
     - {
         art: unmarkiert,
         weg: ohne,
-        text: "Frau Kowalski kocht freitags oft Nudeln.",
+        text: "In der Mensa, in der Frau Kowalski kocht, gibt es freitags oft Nudeln.",
         notiz: "der Name steht da, aber nicht als Quelle",
       }
     - { art: korrekt, weg: konjunktiv, text: "Freitags gebe es häufig Nudeln.", notiz: "Signal: Konjunktiv I „gebe“" }
@@ -331,7 +331,7 @@
     - {
         art: unmarkiert,
         weg: ohne,
-        text: "Herr Demir lässt nur mitspielen, wer vorher dreimal trainiert hat.",
+        text: "Wer beim Turnier von Herrn Demirs Mannschaft mitspielen will, muss vorher dreimal ins Training kommen.",
         notiz: "der Name steht da, aber nicht als Quelle",
       }
     - {
@@ -401,7 +401,7 @@
     - {
         art: unmarkiert,
         weg: ohne,
-        text: "Frau Nowak kommt bei Glatteis manchmal etwas später.",
+        text: "Bei Glatteis kann sich der Bus von Frau Nowak um ein paar Minuten verspäten.",
         notiz: "der Name steht da, aber nicht als Quelle",
       }
     - {

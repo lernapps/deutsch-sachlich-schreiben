@@ -89,7 +89,7 @@ schien, griff die Sache so
 an: Er ließ sich von beiden
 über das, was sie aussagten,
 eine feste und feierliche
-Versicherung gehen, und tat
+Versicherung geben, und tat
 hierauf folgenden Ausspruch:
 „Demnach, und wenn der eine
 von euch 800 Taler verloren,

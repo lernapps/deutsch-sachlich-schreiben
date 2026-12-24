@@ -17,5 +17,5 @@
     - { id: bitte, text: "Ich formuliere meine Bitte in ganzen Sätzen.", stationen: [3] }
     - { id: ton, text: "Ich suche Sätze, die zu locker oder zu schroff klingen.", stationen: [4] }
     - { id: zeichen, text: "Ich prüfe Komma, Punkt und das große „Sie“.", stationen: [4] }
-    - { id: frist, text: "Ich schaue nach, bis wann die Anmeldung laufen muss.", stationen: [2] }
+    - { id: frist, text: "Ich schaue nach, bis wann ich eine Antwort brauche.", stationen: [2] }
     - { id: ohr, text: "Ich stelle mir vor, wie das für jemanden klingt, der mich nicht kennt.", stationen: [4] }

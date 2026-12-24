@@ -149,7 +149,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Thema oder Ereignis?"
-            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte} {hinweis}"
+            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte}. {hinweis}"
             unbeantwortet: "Ordne jede Karte zu."
             grenzfall: Grenzfall
         examples:

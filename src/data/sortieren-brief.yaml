@@ -59,9 +59,9 @@
       }
     - {
         id: wochenende,
-        text: "Danke im Voraus und schönes Wochenende!",
+        text: "Danke schon mal und schönes Weekend!",
         fach: nicht,
-        hinweis: "So verabschiedet man sich von Bekannten.",
+        hinweis: "Achte auf „schon mal“ und „Weekend“.",
       }
     - {
         id: bitte-termin,

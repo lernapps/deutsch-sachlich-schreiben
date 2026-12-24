@@ -9,7 +9,7 @@
     - "Mit freundlichen Grüßen"
   maengel:
     - { frage: ton, satz: 1, text: "Wir brauchen dringend eine Führung!" }
-    - { frage: ton, satz: 2, text: "Guten Tag zusammen," }
+    - { frage: ton, satz: 2, text: "Na, ihr alle," }
     - { frage: ton, satz: 3, text: "unsere Klasse hat mal wieder Bock auf einen Ausflug." }
     - { frage: ton, satz: 4, text: "Ich erwarte, dass Sie uns am Freitag führen." }
     - { frage: ton, satz: 4, text: "Sie machen dann am Freitag eine Führung für uns, okay?" }
