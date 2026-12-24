@@ -167,18 +167,15 @@ blocks:
 
           Prüfe den Entwurf mit allen fünf Fragen. Schreib zu jeder Frage den Mangel auf und dann eine bessere E-Mail.
         points:
-          - {
-              text: "Frage 1: Anrede, Ton und Gruß passen zu einem Verein.",
-              source: /inhaltsangabe/schreiben/#fuenf-fragen,
-            }
+          - { text: "Frage 1: Anrede, Ton und Gruß passen zu einem Verein.", source: /brief/brief-pruefen/#regel }
           - {
               text: "Frage 2: Ich sage zuerst, worum es geht, und gebe nichts Gedeutetes als gesehen aus.",
-              source: /inhaltsangabe/schreiben/#fuenf-fragen,
+              source: /bild/sehen-und-wirkung/#regel,
             }
           - { text: "Frage 3: Datum und Angaben stimmen mit dem Flyer überein.", source: /material/herkunft/#regel }
           - {
               text: "Frage 4: Miras Aussage ist als fremde Aussage erkennbar.",
-              source: /inhaltsangabe/schreiben/#fuenf-fragen,
+              source: /wiedergeben/eigene-wiedergabe/#regel,
             }
           - { text: "Frage 5: Die Geschichte steht im Präsens, ohne Wertung.", source: /inhaltsangabe/maengel/#regel }
         solution: |

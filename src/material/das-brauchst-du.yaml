@@ -2,6 +2,10 @@
 title: Das brauchst du hier
 description: Bericht, Diagramme lesen und Quellen prüfen kurz wiederholt.
 recap: [deutsch/bericht, deutsch/diagramme-lesen, deutsch/quellen-pruefen]
+recapTitles:
+  deutsch/bericht: Bericht
+  deutsch/diagramme-lesen: Diagramme lesen
+  deutsch/quellen-pruefen: Quellen prüfen
 scope: |
   Wiederholung: Bericht (W-Fragen, sachlich), Diagramme lesen (Titel, dann Zahlen), Quellen prüfen (Wer, wann, wozu,
   womit belegt).
