@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Bild beschreiben
+summary: Du beschreibst ein Bild so, dass jemand, der es nicht sieht, es sich vorstellen kann.
+pages: [das-brauchst-du, verorten, aufbau, sehen-und-wirkung]

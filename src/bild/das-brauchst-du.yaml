@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Einen Gegenstand beschreiben, kurz wiederholt.
+recap: deutsch/gegenstand-beschreiben
+recapTitles:
+  deutsch/gegenstand-beschreiben: Gegenstandsbeschreibung
+scope: |
+  Wiederholung: Gegenstandsbeschreibung (sachlich, genau, in sinnvoller Reihenfolge).
+blocks:
+  - type: text
+    text: |
+      Eins solltest du schon mitbringen: die **Gegenstandsbeschreibung**. Ich kann einen Gegenstand oder ein Tier sachlich,
+      genau und in sinnvoller Reihenfolge beschreiben. Bei einem Bild brauchst du genau das, nur für viele Dinge auf
+      einmal.
+  - type: table
+    caption: So beschreibst du einen Gegenstand
+    header: ["Darauf achtest du", "Beispiel Trinkflasche"]
+    rows:
+      - ["**sachlich:** ohne „toll“ oder „hässlich“", "„Die Flasche ist blau.“"]
+      - ["**genau:** Form, Farbe, Größe, Material", "„Sie ist aus Metall und etwa so hoch wie ein Heft.“"]
+      - ["**Reihenfolge:** erst das Ganze, dann die Teile", "erst die Flasche, dann Deckel und Aufdruck"]
+  - type: self-test
+    question: "Welcher Satz beschreibt eine Tasche sachlich und genau?"
+    options:
+      - text: "Die Tasche ist aus braunem Leder und hat zwei Schnallen."
+        correct: true
+        info: Farbe, Material und Teile, ohne Meinung.
+      - text: "Die Tasche ist wirklich sehr schick und praktisch."
+        correct: false
+        info: "„Schick“ und „praktisch“ sagen, wie jemand sie findet."
+      - text: "Die Tasche hat irgendwie so eine Farbe."
+        correct: false
+        info: Das ist nicht genau genug, um die Tasche wiederzuerkennen.
