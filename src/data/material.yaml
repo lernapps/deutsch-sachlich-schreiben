@@ -1,0 +1,98 @@
+# Themen für den Materialpruefer. Alles erfunden (Schule, Zahlen, Namen), damit nichts an der Wirklichkeit hängt.
+# saetze: herkunft steht | widerspricht | fehlt | wertung; zeilen nennt die tragende Zeile (bei steht und widerspricht).
+- id: schulgarten
+  titel: Unser Schulgarten
+  quelle: erfundener Bericht der Garten-AG
+  zeilen:
+    - Die Garten-AG trifft sich jeden Dienstag nach der sechsten Stunde.
+    - Sie pflegt sieben Hochbeete hinter der Turnhalle.
+    - Im vergangenen Herbst ernteten die Mitglieder 20 Kilogramm Kürbisse.
+    - Gegossen wird mit Regenwasser aus zwei Tonnen.
+    - Neue Mitglieder melden sich bei Frau Berg im Raum 12.
+  saetze:
+    - { herkunft: steht, text: "Die Hochbeete liegen hinter der Turnhalle.", zeilen: [2] }
+    - { herkunft: steht, text: "Zum Gießen nutzt die AG Regenwasser.", zeilen: [4] }
+    - { herkunft: steht, text: "Wer mitmachen möchte, meldet sich bei Frau Berg.", zeilen: [5] }
+    - { herkunft: steht, text: "Die Treffen finden einmal in der Woche statt.", zeilen: [1] }
+    - { herkunft: widerspricht, text: "Die AG trifft sich immer am Donnerstag.", zeilen: [1] }
+    - { herkunft: widerspricht, text: "Die Garten-AG hat zehn Hochbeete.", zeilen: [2] }
+    - { herkunft: widerspricht, text: "Die Kürbisse wurden im Frühling geerntet.", zeilen: [3] }
+    - { herkunft: widerspricht, text: "Das Gießwasser kommt nur aus der Leitung.", zeilen: [4] }
+    - { herkunft: fehlt, text: "Auf den Beeten wachsen auch Tomaten." }
+    - { herkunft: fehlt, text: "Die AG hat fünfzehn Mitglieder." }
+    - { herkunft: fehlt, text: "Die Kürbisse wurden auf dem Schulfest verkauft." }
+    - { herkunft: fehlt, text: "Im Winter trifft sich die AG nicht." }
+    - { herkunft: wertung, text: "Die Garten-AG ist die schönste AG der Schule." }
+    - { herkunft: wertung, text: "Hochbeete sind viel besser als normale Beete." }
+    - { herkunft: wertung, text: "Zum Glück gießt die AG mit Regenwasser." }
+    - { herkunft: wertung, text: "Jeder sollte unbedingt in die Garten-AG gehen." }
+  absurd:
+    - Die Kürbisse singen dienstags im Chor.
+    - Frau Berg züchtet Gummistiefel im dritten Beet.
+  umfrageTitel: Umfrage zum Schulgarten
+  umfrageFrage: Was möchtest du im nächsten Jahr anbauen?
+  kategorien: [Erdbeeren, Tomaten, Möhren, Kräuter]
+- id: fahrradwerkstatt
+  titel: Die Fahrradwerkstatt
+  quelle: erfundener Aushang der Werkstatt-AG
+  zeilen:
+    - Die Fahrradwerkstatt öffnet montags und mittwochs in der großen Pause.
+    - Ältere Jugendliche zeigen, wie man einen Reifen flickt.
+    - Das Werkzeug wurde im Frühjahr mit Spendengeld gekauft.
+    - Flicken und Kleber kosten nichts.
+    - Wer ein Rad bringt, muss beim Reparieren dabei sein.
+  saetze:
+    - { herkunft: steht, text: "An zwei Tagen in der Woche ist die Werkstatt offen.", zeilen: [1] }
+    - { herkunft: steht, text: "Für das Flickzeug muss niemand bezahlen.", zeilen: [4] }
+    - { herkunft: steht, text: "Das Geld für das Werkzeug kam aus Spenden.", zeilen: [3] }
+    - { herkunft: steht, text: "Ein Rad einfach abgeben und später abholen geht nicht.", zeilen: [5] }
+    - { herkunft: widerspricht, text: "Die Werkstatt ist nur freitags geöffnet.", zeilen: [1] }
+    - { herkunft: widerspricht, text: "Lehrkräfte flicken die Reifen allein.", zeilen: [2] }
+    - { herkunft: widerspricht, text: "Jeder Flicken kostet 50 Cent.", zeilen: [4] }
+    - { herkunft: widerspricht, text: "Man holt das reparierte Rad einfach nachmittags ab.", zeilen: [5] }
+    - { herkunft: fehlt, text: "Die Werkstatt liegt neben den Fahrradständern." }
+    - { herkunft: fehlt, text: "Auch kaputte Bremsen werden dort erneuert." }
+    - { herkunft: fehlt, text: "Die meisten Räder haben einen platten Hinterreifen." }
+    - { herkunft: fehlt, text: "Die Werkstatt gibt es seit drei Jahren." }
+    - { herkunft: wertung, text: "Die Fahrradwerkstatt ist eine tolle Idee." }
+    - { herkunft: wertung, text: "Flicken ist leider ziemlich langweilig." }
+    - { herkunft: wertung, text: "Die Großen erklären das hervorragend." }
+    - { herkunft: wertung, text: "Es wäre viel besser, wenn die Werkstatt täglich offen wäre." }
+  absurd:
+    - Die Reifen werden mit Erdbeermarmelade geflickt.
+    - Das Werkzeug fährt nachts allein spazieren.
+  umfrageTitel: Umfrage zum Schulweg
+  umfrageFrage: Wie kommst du meistens zur Schule?
+  kategorien: [mit dem Rad, mit dem Bus, zu Fuß, mit dem Auto]
+- id: buecherei
+  titel: Die Schulbücherei
+  quelle: erfundene Seite im Schulheft
+  zeilen:
+    - Die Schulbücherei liegt im zweiten Stock neben dem Musikraum.
+    - Sie ist von Montag bis Donnerstag in beiden großen Pausen geöffnet.
+    - Jede Person darf drei Bücher für vier Wochen ausleihen.
+    - Die Klasse 8b hat eine Regalecke mit Comics eingerichtet.
+    - Wer ein Buch verliert, ersetzt es.
+  saetze:
+    - { herkunft: steht, text: "Ein Buch darf vier Wochen lang zu Hause bleiben.", zeilen: [3] }
+    - { herkunft: steht, text: "Die Comic-Ecke stammt von einer achten Klasse.", zeilen: [4] }
+    - { herkunft: steht, text: "Verlorene Bücher müssen ersetzt werden.", zeilen: [5] }
+    - { herkunft: steht, text: "Freitags ist die Bücherei geschlossen.", zeilen: [2] }
+    - { herkunft: widerspricht, text: "Die Bücherei befindet sich im Keller.", zeilen: [1] }
+    - { herkunft: widerspricht, text: "Man kann sechs Bücher auf einmal ausleihen.", zeilen: [3] }
+    - { herkunft: widerspricht, text: "Die Comic-Ecke wurde von der Schulleitung aufgebaut.", zeilen: [4] }
+    - { herkunft: widerspricht, text: "Ein verlorenes Buch muss niemand ersetzen.", zeilen: [5] }
+    - { herkunft: fehlt, text: "In der Bücherei stehen über tausend Bücher." }
+    - { herkunft: fehlt, text: "Zum Lesen gibt es dort bequeme Sitzsäcke." }
+    - { herkunft: fehlt, text: "Am häufigsten werden Krimis ausgeliehen." }
+    - { herkunft: fehlt, text: "Eine Lehrerin leitet die Bücherei." }
+    - { herkunft: wertung, text: "Die Bücherei ist der gemütlichste Ort im Haus." }
+    - { herkunft: wertung, text: "Drei Bücher sind viel zu wenig." }
+    - { herkunft: wertung, text: "Comics sind spannender als Romane." }
+    - { herkunft: wertung, text: "Die 8b hat die Ecke wunderbar gestaltet." }
+  absurd:
+    - Die Bücher lesen sich in der zweiten Pause gegenseitig vor.
+    - Ein Krokodil stempelt die Ausleihkarten.
+  umfrageTitel: Umfrage zum Lesen
+  umfrageFrage: Was leihst du am liebsten aus?
+  kategorien: [Comics, Krimis, Sachbücher, Fantasy]

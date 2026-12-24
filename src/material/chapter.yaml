@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Informierender Text aus Material
+summary: Du schreibst aus Texten und Diagrammen. Jede Angabe muss aus dem Material stammen.
+pages: [das-brauchst-du, herkunft]

@@ -1,0 +1,164 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woher stammt der Satz?
+description: Du prüfst jeden Satz am Material, bevor er in deinen Text kommt.
+competencies: [informierender-text-aus-material]
+blocks:
+  - type: section
+    id: einstieg
+    title: Darf das in den Artikel?
+    blocks:
+      - type: text
+        text: |
+          Du schreibst für die Schülerzeitung über die Theater-AG. Dein Material ist nur dieser Zettel:
+
+          „Die Theater-AG probt freitags in der Aula. Im Juni spielt sie ein selbst geschriebenes Stück.“
+      - type: single-choice
+        id: artikel-satz
+        text: Welcher Satz darf so in deinen Artikel?
+        options:
+          - text: "Die Proben der Theater-AG sind sehr lustig."
+            correct: false
+            info: "Ob etwas lustig ist, findet jeder anders. Der Zettel sagt darüber nichts."
+          - text: "Das Stück im Juni haben die Mitglieder selbst geschrieben."
+            correct: false
+            info: "Der Zettel sagt „ein selbst geschriebenes Stück“, aber nicht, wer es geschrieben hat."
+          - text: "Die Theater-AG zeigt im Juni ein eigenes Stück."
+            correct: true
+            info: "Alles daran steht auf dem Zettel, nur mit anderen Worten: Juni, Theater-AG, selbst geschrieben."
+          - text: "Die Theater-AG probt am Freitag im Musikraum."
+            correct: false
+            info: "Auf dem Zettel steht die Aula, nicht der Musikraum."
+        explanation: In einen informierenden Text kommt nur, was das Material hergibt, mit deinen Worten und ohne deine Meinung.
+  - type: section
+    id: regel
+    title: Vier Herkünfte
+    blocks:
+      - type: text
+        text: |
+          Deine Leser kennen das Material nicht. Sie verlassen sich darauf, dass alles stimmt. Deshalb prüfst du jeden
+          Satz mit der Frage: **Woher weiß ich das?**
+      - type: table
+        caption: Die vier Antworten auf „Woher weiß ich das?“
+        header: ["Herkunft", "So erkennst du sie", "In deinen Text?"]
+        rows:
+          - ["steht im Material", "Du kannst auf die Stelle zeigen.", "ja, mit eigenen Worten"]
+          - ["widerspricht ihm", "Die Stelle sagt etwas anderes: eine Zahl, ein Tag, ein Ort.", "nein"]
+          - ["steht nicht drin", "Du findest keine Stelle.", "nein"]
+          - ["ist eine Wertung", "Der Satz lobt, tadelt oder rät.", "nein"]
+      - type: definition
+        term: Wertung
+        explanation: Eine Wertung sagt, wie jemand etwas findet, zum Beispiel „schön“, „leider“ oder „sollte“.
+      - type: example
+        title: Am Zettel der Theater-AG
+        blocks:
+          - type: text
+            text: |
+              „Die AG probt in der Aula.“ Das steht im Material.
+
+              „Die AG hat zwölf Mitglieder.“ Das klingt möglich, steht aber nirgends. **Möglich** ist nicht **belegt**.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Du weißt etwas und schreibst es auf, obwohl es nicht im Material steht. Frag dich: Kann ich die Stelle
+              zeigen?
+  - type: section
+    id: uebung
+    title: Prüfe die Sätze
+    blocks:
+      - type: text
+        text: |
+          Wähle zu jedem Satz die Herkunft. Bei „steht im Material“ wählst du auch die Zeile.
+      - type: vue-component
+        id: saetze-am-text
+        component: Materialpruefer
+        props:
+          themen: { data: material }
+          art: text
+          texte: &mp
+            auftrag: Woher stammt jeder Satz?
+            steht: steht im Material
+            widerspricht: widerspricht dem Material
+            fehlt: steht nicht drin
+            wertung: ist eine Wertung
+            herkunft: Herkunft
+            stelle: Welche Zeile?
+            zeile: "Z. {z}"
+            diagramm: Diagramm
+            anzahlSpalte: Anzahl
+            kategorieSpalte: Antwort
+            befragte: "({gesamt} Befragte, erfundene Zahlen)"
+            satz: "Satz {n}"
+            unbeantwortet: Wähle bei jedem Satz eine Herkunft, bei „steht im Material“ auch die Zeile.
+            falschSteht: "Satz {n} (noch nicht richtig: {zahl}): Such im Material nach dem, was der Satz sagt. Vielleicht steht es dort mit anderen Worten."
+            falschWiderspricht: "Satz {n} (noch nicht richtig: {zahl}): Lies {ort} und vergleiche Wort für Wort: Tag, Zahl, Ort, Personen."
+            falschFehlt: "Satz {n} (noch nicht richtig: {zahl}): Kannst du auf eine Stelle zeigen, die das sagt? Oder weißt du es von woanders?"
+            falschWertung: "Satz {n} (noch nicht richtig: {zahl}): Kann man das nachprüfen? Achte auf Wörter, die loben, tadeln oder raten."
+            falschZeile: "Satz {n}: Die Herkunft stimmt, die Zeile nicht. Such die Zeile, die genau das sagt."
+            falschDiagramm: "Satz {n} (noch nicht richtig: {zahl}): Lies die Zahlen bei {balken} und vergleiche sie mit dem Satz."
+            haeufigsteS: "Am häufigsten wurde „{a}“ genannt."
+            haeufigerS: "„{a}“ wurde häufiger genannt als „{b}“."
+            vonS: "{n} von {gesamt} Befragten nannten „{a}“."
+            wenigerHaelfteS: "Weniger als die Hälfte der Befragten nannte „{a}“."
+            mehrHaelfteS: "Mehr als die Hälfte der Befragten nannte „{a}“."
+            grundS: "Wer „{a}“ nannte, tat das, weil es praktisch ist."
+            frueherS: "Im letzten Jahr nannten weniger Befragte „{a}“."
+            besteS: "„{a}“ ist eindeutig die beste Wahl."
+            schadeS: "Leider nannten zu viele Befragte „{a}“."
+        examples:
+          accepted:
+            - { seed: 1, answer: { s1: { h: steht, z: 1 }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+          rejected:
+            - { seed: 1, answer: { s1: { h: fehlt }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+      - type: text
+        text: |
+          Jetzt ein Diagramm. Frag bei jedem Satz: Kann ich ihn an den Zahlen ablesen? Warum jemand etwas gewählt hat,
+          zeigt ein Diagramm nicht.
+      - type: vue-component
+        id: saetze-am-diagramm
+        component: Materialpruefer
+        props:
+          themen: { data: material }
+          art: diagramm
+          texte: *mp
+        examples:
+          accepted:
+            - { seed: 1, answer: { s1: { h: steht }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+          rejected:
+            - { seed: 1, answer: { s1: { h: fehlt }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+      - type: single-choice
+        id: belegt-oder-moeglich
+        text: |
+          Im Material steht: „Der Kiosk verkauft seit März auch Obst.“ Welcher Satz ist belegt?
+        options:
+          - text: "Seit März essen die Kinder gesünder."
+            correct: false
+            info: "Verkauft ist noch nicht gegessen, und über Gesundheit steht nichts da."
+          - text: "Am Kiosk gibt es seit dem Frühjahr auch Obst."
+            correct: true
+            info: "März liegt im Frühjahr. Der Satz sagt dasselbe mit anderen Worten."
+          - text: "Der Kiosk verkauft seit März nur noch Obst."
+            correct: false
+            info: "„Auch“ heißt: zusätzlich. „Nur noch“ widerspricht dem Material."
+          - text: "Seit März kommt das Obst am Kiosk aus der Region."
+            correct: false
+            info: "Woher das Obst kommt, steht nicht im Material."
+        explanation: Achte auf kleine Wörter wie „auch“ und „nur“. Sie ändern, was belegt ist.
+      - type: multiple-choice
+        id: wertung-finden
+        text: Ein Bericht über das Sportfest. Welche Sätze enthalten eine Wertung?
+        options:
+          - text: "Am Sportfest nahmen 240 Jugendliche teil."
+            correct: false
+            info: "Eine Zahl, die man nachzählen kann."
+          - text: "Die Siegerehrung dauerte viel zu lange."
+            correct: true
+            info: "„Viel zu lange“ sagt, wie jemand die Dauer fand."
+          - text: "Die Siegerehrung dauerte vierzig Minuten."
+            correct: false
+            info: "Die Dauer kann man messen."
+          - text: "Endlich gab es auch ein Turnier im Seilspringen."
+            correct: true
+            info: "„Endlich“ verrät, dass jemand darauf gewartet hat."
+        explanation: Wertungen verstecken sich auch in kleinen Wörtern wie „endlich“ oder „viel zu“.

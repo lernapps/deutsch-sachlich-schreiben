@@ -1,10 +1,12 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
 strand: deutsch/schreiben
 title: Sachlich schreiben
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+intro: |
+  Sachlich schreiben heißt: Du hältst dich an das, was im Material, im Bild oder im Text steht. Fremde Aussagen
+  kennzeichnest du, und deine Meinung lässt du weg, wo sie nicht gefragt ist.
+
+  Du übst das am Brief, an der Bildbeschreibung, am informierenden Text, an der Wiedergabe fremder Aussagen und an der
+  Inhaltsangabe. Dabei sammelst du fünf Fragen, mit denen du jeden sachlichen Text prüfen kannst.
 languages: [de]
-chapters: [thema]
+chapters: [material]

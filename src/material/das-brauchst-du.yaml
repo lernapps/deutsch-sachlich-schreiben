@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Bericht, Diagramme lesen und Quellen prüfen kurz wiederholt.
+recap: [deutsch/bericht, deutsch/diagramme-lesen, deutsch/quellen-pruefen]
+blocks:
+  - type: text
+    text: |
+      Drei Dinge kennst du schon. Du brauchst sie für den informierenden Text.
+  - type: table
+    caption: Was du für dieses Kapitel mitbringst
+    header: ["Das kannst du", "So geht es kurz"]
+    rows:
+      - [
+          "**Bericht:** über ein Ereignis sachlich und in zeitlicher Reihenfolge berichten",
+          "Beantworte die W-Fragen: Wer? Was? Wann? Wo? Wie? Warum? Schreib ohne deine Meinung.",
+        ]
+      - [
+          "**Tabellen und Diagramme lesen:** ihnen Informationen entnehmen",
+          "Lies zuerst den Titel: Wer wurde gefragt, und was wurde gezählt? Lies dann die Zahlen.",
+        ]
+      - ["**Quellen prüfen:** ob eine Seite verlässlich ist", "Frag: Wer hat es geschrieben? Wann? Wozu? Womit belegt?"]
+  - type: self-test
+    question: Eine Seite nennt keine Autorin, kein Datum und keine Belege. Was tust du?
+    options:
+      - text: Ich nutze sie nicht als Quelle und suche eine bessere.
+        correct: true
+        info: Ohne diese Angaben kannst du nicht prüfen, ob die Seite stimmt.
+      - text: Ich nutze sie, weil sie oben in der Suche steht.
+        correct: false
+        info: Der Platz in der Suche sagt nicht, ob etwas stimmt.
+      - text: Ich nutze sie, wenn die Seite schön gestaltet ist.
+        correct: false
+        info: Das Aussehen sagt nichts über den Inhalt.
