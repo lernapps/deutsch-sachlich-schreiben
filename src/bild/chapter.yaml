@@ -2,3 +2,11 @@
 title: Ein Bild beschreiben
 summary: Du beschreibst ein Bild so, dass jemand, der es nicht sieht, es sich vorstellen kann.
 pages: [das-brauchst-du, verorten, aufbau, sehen-und-wirkung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /bild/verorten/#saetze-zum-raster
+        - /bild/verorten/#dinge-verorten
+    - exercises:
+        - /bild/sehen-und-wirkung/#gesehen-oder-gedeutet
+        - /bild/aufbau/#beschreibung-ordnen

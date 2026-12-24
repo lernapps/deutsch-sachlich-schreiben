@@ -65,7 +65,9 @@ gemeinfrei, alte Schreibung behutsam modernisiert, ohne Wörter zu ändern.
 ## Adding a chapter or round
 
 Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`, eine Frage in
-`src/data/checkfragen.yaml`, Runden in den Datendateien, dann `npx --no -- lernapps check`, dann Commit.
+`src/data/checkfragen.yaml`, Runden in den Datendateien, 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment`
+sagt (je Kapitel vier: zwei je Schritt, die übrigen Seiten erscheinen als „Nicht abgefragt“), dann
+`npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes
 

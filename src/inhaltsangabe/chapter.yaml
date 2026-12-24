@@ -2,3 +2,11 @@
 title: Basissatz und Inhaltsangabe
 summary: Du gibst eine Erzählung knapp und sachlich wieder, für alle, die sie nicht kennen.
 pages: [das-brauchst-du, basissatz, handlung, maengel, schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /inhaltsangabe/basissatz/#basissatz-bauen
+        - /inhaltsangabe/basissatz/#basissatz-pruefen
+    - exercises:
+        - /inhaltsangabe/maengel/#richter-sortieren
+        - /inhaltsangabe/maengel/#perfekt-vorher
