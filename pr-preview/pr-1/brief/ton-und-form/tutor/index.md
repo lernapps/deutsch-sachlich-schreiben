@@ -56,11 +56,11 @@ Wie sich der Ton mit dem Empfänger ändert:
 - Wunsch | Schick mal! | Könnten Sie mir … schicken?
 - Schluss | Bis dann | Mit freundlichen Grüßen
 
-- **Grußformel**: Die Grußformel ist die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“.
+- **Grußformel**: Die Grußformel ist die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“.
 
 Kennst du den Namen nicht, schreibst du „Sehr geehrte Damen und Herren,“.
 
-Sachlich heißt auch: **kein Vorwurf** („Sie kümmert das ja nicht“), **kein Drängen** („endlich“, „sofort“) und
+Sachlich heißt auch: **kein Vorwurf** („Ihnen ist das ja egal“), **kein Drängen** („endlich“, „sofort“) und
 **keine Ausrufezeichen** im Betreff.
 
 Für die Zeichen gilt:
@@ -150,8 +150,7 @@ Lio Hartmann
   - Nr. 29: Du schreibst an die Leitung eines Museums. Welche Zeile passt, welche klingt zu privat oder unhöflich? passt ans Museum · passt nicht - Eure Dinos sind ja voll krass. - Sehr geehrte Damen und Herren, - Antworten Sie bis morgen, klar? - Hi ihr da im Museum, - Ich freue mich schon riesig!!! :-) - Bitte teilen Sie mir den Termin bis Freitag mit. → Lösung: - Eure Dinos sind ja voll krass. → passt nicht - Sehr geehrte Damen und Herren, → passt ans Museum - Antworten Sie bis morgen, klar? → passt nicht - Hi ihr da im Museum, → passt nicht - Ich freue mich schon riesig!!! :-) → passt nicht - Bitte teilen Sie mir den Termin bis Freitag mit. → passt ans Museum
   - Nr. 30: Du schreibst an die Leitung eines Museums. Welche Zeile passt, welche klingt zu privat oder unhöflich? passt ans Museum · passt nicht - Bitte teilen Sie mir den Termin bis Freitag mit. - Ich erwarte Ihre Antwort bis Freitag. - Hi ihr da im Museum, - Sehr geehrte Damen und Herren, - Vielen Dank für Ihre Auskunft. - LG und bis denne → Lösung: - Bitte teilen Sie mir den Termin bis Freitag mit. → passt ans Museum - Ich erwarte Ihre Antwort bis Freitag. → passt nicht - Hi ihr da im Museum, → passt nicht - Sehr geehrte Damen und Herren, → passt ans Museum - Vielen Dank für Ihre Auskunft. → passt ans Museum - LG und bis denne → passt nicht
   - Nr. 31: Du schreibst an die Leitung eines Museums. Welche Zeile passt, welche klingt zu privat oder unhöflich? passt ans Museum · passt nicht - Danke schon mal und schönes Weekend! - Vielen Dank für Ihre Auskunft. - Eure Dinos sind ja voll krass. - LG und bis denne - Antworten Sie bis morgen, klar? - Bieten Sie Führungen für Klassen an? → Lösung: - Danke schon mal und schönes Weekend! → passt nicht - Vielen Dank für Ihre Auskunft. → passt ans Museum - Eure Dinos sind ja voll krass. → passt nicht - LG und bis denne → passt nicht - Antworten Sie bis morgen, klar? → passt nicht - Bieten Sie Führungen für Klassen an? → passt ans Museum
-  - Nr. 32: Du schreibst an die Leitung eines Museums. Welche Zeile passt, welche klingt zu privat oder unhöflich? passt ans Museum · passt nicht - LG und bis denne - Ich freue mich schon riesig!!! :-) - Antworten Sie bis morgen, klar? - Bitte teilen Sie mir den Termin bis Freitag mit. - Vielen Dank für Ihre Auskunft. - Bieten Sie Führungen für Klassen an? → Lösung: - LG und bis denne → passt nicht - Ich freue mich schon riesig!!! :-) → passt nicht - Antworten Sie bis morgen, klar? → passt nicht - Bitte teilen Sie mir den Termin bis Freitag mit. → passt ans Museum - Vielen Dank für Ihre Auskunft. → passt ans Museum - Bieten Sie Führungen für Klassen an? → passt ans Museum
-- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe form-sortieren
 
