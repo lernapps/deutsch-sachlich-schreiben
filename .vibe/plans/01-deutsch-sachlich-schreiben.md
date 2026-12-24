@@ -276,8 +276,9 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -301,12 +302,18 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit: Explore, Plan und Code abgeschlossen; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen beantwortet
+(die ersten drei von der Orchestrator-Session, die Freigabe vom Creator, über sie weitergegeben). Vorschau-PR nach
+`main` gemergt. Katalogeintrag offen, macht nicht diese Session.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+1, von der Orchestrator-Session weitergegeben: Freigabe zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- „Finding the app“: Suchwörter selbst gewählt.
+- Freigegebene Aufgabenzahl der Selbsteinschätzung: 25 statt etwa 15 bis 20, weil jede Seite eine Frage bekommt.
+- Checkliste (K-02) um fehlerfreie Texte erweitert, weil die kopierte Komponente keine kennt.
+- Hebel: heutige Schreibung und Absätze behalten, nur den Wortlaut am Scan der Erstausgabe geprüft.
+- DIN 5008 und Gemäldemaße an den Museen ungeprüft gelassen.
