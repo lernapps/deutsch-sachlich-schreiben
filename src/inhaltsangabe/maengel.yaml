@@ -99,18 +99,18 @@ blocks:
         id: perfekt-vorher
         text: "„Der Finder bringt das Tuch, das der Reiche ___.“ Was passt, weil das Verlieren vorher war?"
         options:
-          - text: verlieren wird
+          - text: verlor
             correct: false
-            info: "Das Futur liegt später, nicht vorher."
+            info: "Präteritum passt nicht in eine Inhaltsangabe."
           - text: verloren hat
             correct: true
             info: "Perfekt für das, was vor dem Bringen passiert ist."
-          - text: verliert gerade
+          - text: verliert
             correct: false
             info: "Dann würde beides gleichzeitig passieren."
-          - text: verlieren kann
+          - text: verloren hatte
             correct: false
-            info: "„Kann“ sagt, was möglich ist, nicht, was vorher war."
+            info: "Das Plusquamperfekt gehört zum Erzählen im Präteritum."
         explanation: "Erzählt ist im Präsens, Früheres im Perfekt."
       - type: vue-component
         id: liste-5

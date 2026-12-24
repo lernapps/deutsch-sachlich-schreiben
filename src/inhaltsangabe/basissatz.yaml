@@ -144,13 +144,10 @@ blocks:
         id: thema-oder-ereignis
         text: "Thema oder Ereignis? Ordne jedem Satzende zu, wozu es passt."
         pairs:
-          - { left: "… um die Freude am gemeinsamen Spielen.", right: "Thema für ein Werk über ein Fußballteam" }
-          - {
-              left: "… um einen Ball, der durch ein Fenster fliegt.",
-              right: "Ereignis in einem Werk über ein Fußballteam",
-            }
-          - { left: "… um die Sorge um ein krankes Tier.", right: "Thema für ein Werk über einen Hund" }
-          - { left: "… um einen Hund, der nachts bellt.", right: "Ereignis in einem Werk über einen Hund" }
+          - { left: "… um Zusammenhalt.", right: "Thema: Ein Team verliert oft und gibt trotzdem nicht auf" }
+          - { left: "… um eine Niederlage im Finale.", right: "Ereignis: Ein Team verliert sein letztes Spiel" }
+          - { left: "… um Verantwortung.", right: "Thema: Ein Kind lernt, für ein Tier zu sorgen" }
+          - { left: "… um eine Flucht aus dem Garten.", right: "Ereignis: Ein Hund gräbt sich unter dem Zaun durch" }
         explanation: "Ein Thema beschreibt den ganzen Text, ein Ereignis nur eine Stelle."
       - type: open-task
         id: eigener-basissatz

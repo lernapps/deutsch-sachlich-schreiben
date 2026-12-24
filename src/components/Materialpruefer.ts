@@ -57,6 +57,10 @@ export interface Texte {
   lehrerS: string;
   klugS: string;
   freudeS: string;
+  wohnenS: string;
+  morgenS: string;
+  dummS: string;
+  tollS: string;
 }
 
 export interface Props {
@@ -163,11 +167,14 @@ export function generate(seed: number, props: Props): Task {
       const [a, b] = mischen(paare, next) as [{ k: string; v: number }, { k: string; v: number }];
       const wahr = herkunft === "steht";
       const form = Math.floor(next() * 4);
+      const meinung = Math.floor(next() * 6);
       if (herkunft === "fehlt") {
-        text = fuellen([t.grundS, t.frueherS, t.alterS, t.lehrerS][form] as string, { a: a.k });
+        text = fuellen([t.grundS, t.frueherS, t.alterS, t.lehrerS, t.wohnenS, t.morgenS][meinung] as string, {
+          a: a.k,
+        });
         balken = [];
       } else if (herkunft === "wertung") {
-        text = fuellen([t.besteS, t.schadeS, t.klugS, t.freudeS][form] as string, { a: a.k });
+        text = fuellen([t.besteS, t.schadeS, t.klugS, t.freudeS, t.dummS, t.tollS][meinung] as string, { a: a.k });
         balken = [];
       } else if (form === 0) {
         const x = wahr ? max : (paare.find((p) => p.k !== max.k) as { k: string; v: number });

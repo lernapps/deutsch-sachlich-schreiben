@@ -11,7 +11,7 @@ blocks:
     title: Plane deinen Weg
     blocks:
       - type: text
-        text: Bevor du schreibst, ordnest du die Schritte den Stationen zu.
+        text: Bevor du schreibst, ordnest du die Schritte den Stationen zu. Tipp eine Karte an, dann eine Station.
       - type: vue-component
         id: fahrplan-brief
         component: Schreibfahrplan
@@ -33,7 +33,7 @@ blocks:
             leer: hier ablegen
             gelegt: "„{karte}“ liegt an Station {ziel}"
             zurueck: "„{karte}“ liegt wieder unten"
-            falsch: "„{karte}“ gehört zu Station {nr}, {name}: {frage}"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
             unbeantwortet: Leg jede Karte an eine Station.
         examples:
           accepted:

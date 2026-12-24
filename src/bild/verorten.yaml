@@ -100,8 +100,8 @@ blocks:
             unbeantwortet: Beantworte alle Teile der Aufgabe.
             falschSatz: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Prüfe zuerst, wie weit hinten das Ding ist, dann die Seite."
             falschSpiegel: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Links und rechts zählen von dir aus. Zeig mit dem Finger darauf."
-            falschEbene: "Schau noch einmal auf {der}. Die Ebene stimmt nicht: unten und groß ist nah, oben und klein ist fern."
-            falschSeite: "Schau noch einmal auf {der}. Die Seite stimmt nicht: links und rechts zählen von dir aus."
+            falschEbene: "Prüf noch einmal, wo {der} ist. Die Ebene stimmt nicht: unten und groß ist nah, oben und klein ist fern."
+            falschSeite: "Prüf noch einmal, wo {der} ist. Die Seite stimmt nicht: links und rechts zählen von dir aus."
         examples:
           accepted:
             - { "seed": 1, "answer": { "s1": "ja", "s2": "ja", "s3": "nein", "s4": "ja" } }

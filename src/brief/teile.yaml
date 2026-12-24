@@ -118,6 +118,8 @@ blocks:
           - { left: "Niemand weiß, ob „nächste Woche“ schon vorbei ist.", right: Datum }
           - { left: "Man muss alles lesen, um das Thema zu erfahren.", right: Betreff }
           - { left: "Der Brief beginnt, ohne jemanden anzusprechen.", right: Anrede }
+          - { left: "Der Brief endet mitten im Anliegen, ohne Abschied.", right: Grußformel }
+          - { left: "Auf dem Umschlag steht nicht, wer den Brief bekommt.", right: Empfänger }
         explanation: Jeder Teil beantwortet eine Frage der Person, die den Brief liest. Fehlt er, bleibt die Frage offen.
       - type: single-choice
         id: betreff-waehlen

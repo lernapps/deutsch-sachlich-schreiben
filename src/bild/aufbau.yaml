@@ -69,8 +69,15 @@ blocks:
     id: uebung
     title: Ordnen und auswählen
     blocks:
+      - type: figure
+        image: images/jaeger-im-schnee.webp
+        alt: "Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von hinten gesehen, mit vielen Hunden durch den Schnee, zwischen hohen kahlen Bäumen. Ganz links ein Haus mit einem Wirtshausschild, davor Menschen an einem Feuer. Rechts unten liegt ein Tal mit zwei zugefrorenen Teichen, auf denen kleine Menschen laufen und spielen, dazu Häuser und eine Kirche. Hinten rechts ragen spitze Berge auf. Der Himmel ist graugrün."
+        caption: "Pieter Bruegel der Ältere: „Die Jäger im Schnee“, 1565. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg)"
+        source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+        author: Pieter Bruegel der Ältere
+        licence: gemeinfrei
       - type: text
-        text: Ordne die Sätze zu einer Beschreibung. Schau dabei auf das Gemälde oben.
+        text: Ordne die Sätze zu einer Beschreibung. Schau dabei auf das Gemälde. Du kannst es groß ansehen.
       - type: vue-component
         id: beschreibung-ordnen
         component: Ordnen

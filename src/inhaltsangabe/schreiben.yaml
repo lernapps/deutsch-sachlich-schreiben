@@ -11,6 +11,10 @@ blocks:
     id: lesen
     title: Die Geschichte
     blocks:
+      - type: text
+        text: |
+          Diese Wörter kommen vor: „Irden“ heißt aus Ton. „Schalt“ heißt schimpfte. Ein „Heller“ ist eine kleine Münze. Ein
+          „Tröglein“ ist ein kleiner Futtertrog. „Alsofort“ heißt sofort.
       # reading-text
       - type: quote
         source: https://de.wikisource.org/wiki/Der_alte_Gro%C3%9Fvater_und_der_Enkel_(1857)
@@ -39,8 +43,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Irden“ heißt aus Ton. Ein „Tröglein“ ist ein kleiner Futtertrog. Ordne die Schritte den Stationen des
-          Schreibfahrplans zu.
+          Ordne die Schritte den Stationen des Schreibfahrplans zu. Tipp eine Karte an, dann eine Station.
       - type: vue-component
         id: fahrplan-inhaltsangabe
         component: Schreibfahrplan
@@ -62,7 +65,7 @@ blocks:
             leer: hier ablegen
             gelegt: "„{karte}“ liegt an Station {ziel}"
             zurueck: "„{karte}“ liegt wieder unten"
-            falsch: "„{karte}“ gehört zu Station {nr}, {name}: {frage}"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
             unbeantwortet: Leg jede Karte an eine Station.
         examples:
           accepted:
@@ -73,18 +76,18 @@ blocks:
         id: basissatz-grosvater
         text: Welcher Basissatz passt zu dieser Geschichte am besten?
         options:
-          - text: "In dem Märchen der Brüder Grimm geht es um einen zerbrochenen Teller."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um eine zerbrochene kleine Schüssel."
             correct: false
-            info: "Ein Ereignis, das nur eine Stelle betrifft, und der Titel fehlt."
-          - text: "In „Der alte Großvater und der Enkel“ geht es um ein Tröglein aus Holz."
+            info: "Die Angaben stimmen, aber die Schüssel ist nur ein Ereignis, kein Thema."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um ein Tröglein aus kleinen Brettern."
             correct: false
-            info: "Das Tröglein ist ein Ereignis. Textsorte, Verfasser und Jahr fehlen."
-          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt vor alten Menschen."
+            info: "Das Tröglein ist ein Ereignis, kein Thema für die ganze Geschichte."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um den Respekt vor alten Menschen."
             correct: true
             info: "Alle Angaben stehen da, und am Ende ein Thema, das für die ganze Geschichte gilt."
-          - text: "Die Brüder Grimm erzählen in ihrem Märchen von 1857 eine sehr traurige Geschichte über einen armen Opa."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um einen leider sehr armen alten Opa."
             correct: false
-            info: "„Sehr traurig“ und „arm“ sind Wertungen, der Titel fehlt, ein Thema auch."
+            info: "„Leider“ und „arm“ sind Wertungen, und ein Thema fehlt."
         explanation: "Der Basissatz nennt Textsorte, Titel, Verfasser, Jahr und Thema."
   - type: section
     id: verfassen
@@ -116,7 +119,7 @@ blocks:
           beginnen zu weinen und holen den Großvater wieder an den Tisch.
   - type: section
     id: fuenf-fragen
-    title: Alle fünf Fragen
+    title: Prüfen mit der Checkliste
     blocks:
       - type: text
         text: |
@@ -155,7 +158,8 @@ blocks:
           **Flyer des Vereins:** Vorlesenachmittag am Samstag, 16. Mai, ab 15 Uhr in der Stadtbücherei. Jede Gruppe liest
           höchstens zehn Minuten. Anmeldung bis 2. Mai. Auf dem Flyer ist ein Fuchs mit einem Buch gezeichnet.
 
-          **Notiz:** Mira aus deiner Gruppe hat gesagt: „Die Geschichte dauert nur fünf Minuten.“
+          **Notiz:** Deine Gruppe liest „Der alte Großvater und der Enkel“. Mira aus deiner Gruppe hat gesagt: „Die Geschichte
+          dauert nur fünf Minuten.“
       - type: open-task
         id: email-pruefen
         task: |
@@ -167,7 +171,10 @@ blocks:
 
           Prüfe den Entwurf mit allen fünf Fragen. Schreib zu jeder Frage den Mangel auf und dann eine bessere E-Mail.
         points:
-          - { text: "Frage 1: Anrede, Ton und Gruß passen zu einem Verein.", source: /brief/brief-pruefen/#regel }
+          - {
+              text: "Frage 1: Betreff, Anrede, Ton und Gruß passen zu einem Verein.",
+              source: /brief/brief-pruefen/#regel,
+            }
           - {
               text: "Frage 2: Ich sage zuerst, worum es geht, und gebe nichts Gedeutetes als gesehen aus.",
               source: /bild/sehen-und-wirkung/#regel,

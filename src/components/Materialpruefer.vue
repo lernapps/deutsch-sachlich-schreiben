@@ -60,6 +60,10 @@ const props = defineProps<{
     lehrerS: string;
     klugS: string;
     freudeS: string;
+    wohnenS: string;
+    morgenS: string;
+    dummS: string;
+    tollS: string;
   };
   seed: number;
   checked: boolean;
