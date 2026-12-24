@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Kernaussagen wiedergeben, Handlung erschließen und indirekte Rede kurz wiederholt.
+recap: [deutsch/kernaussagen-wiedergeben, deutsch/handlung-erschliessen, deutsch/indirekte-rede]
+recapTitles:
+  deutsch/kernaussagen-wiedergeben: Kernaussagen wiedergeben
+  deutsch/handlung-erschliessen: Handlung erschließen
+  deutsch/indirekte-rede: Indirekte Rede
+scope: |
+  Wiederholung: die wichtigsten Aussagen eines Textes mit eigenen Worten nennen, in einer Erzählung Ort, Zeit,
+  Figuren und Handlungsschritte bestimmen, wörtliche Rede mit dem Konjunktiv I in indirekte Rede umwandeln.
+blocks:
+  - type: text
+    text: |
+      Drei Dinge kennst du schon. Du brauchst sie für die Inhaltsangabe.
+  - type: table
+    caption: Was du für dieses Kapitel mitbringst
+    header: ["Das kannst du", "So geht es kurz"]
+    rows:
+      - [
+          "**Kernaussagen wiedergeben:** die wichtigsten Aussagen eines Textes mit eigenen Worten sagen",
+          "Frag nach jedem Abschnitt: Was ist hier das Wichtigste? Lass Beispiele und Einzelheiten weg.",
+        ]
+      - [
+          "**Handlung erschließen:** Ort, Zeit, Figuren und die Handlungsschritte bis zum Höhepunkt bestimmen",
+          "Frag: Wer? Wo? Wann? Was passiert nacheinander, und wann wird es am spannendsten?",
+        ]
+      - [
+          "**Indirekte Rede:** wörtliche Rede mit dem Konjunktiv I umschreiben",
+          "Aus „Ich bin müde“ wird: Er sagt, er sei müde. Aus „Ich habe Zeit“ wird: Sie sagt, sie habe Zeit.",
+        ]
+  - type: self-test
+    question: "Ein Junge sagt: „Ich komme heute nicht.“ Wie steht das in indirekter Rede?"
+    options:
+      - text: Er sagt, er komme heute nicht.
+        correct: true
+        info: "„Komme“ ist der Konjunktiv I, und aus „ich“ wird „er“."
+      - text: Er sagt, ich komme heute nicht.
+        correct: false
+        info: Aus „ich“ wird „er“, sonst meinst du dich selbst.
+      - text: Er sagt, dass er nicht kam.
+        correct: false
+        info: Er spricht über heute, nicht über Vergangenes.

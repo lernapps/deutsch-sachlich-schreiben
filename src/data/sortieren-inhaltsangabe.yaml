@@ -1,0 +1,53 @@
+- id: richter-saetze
+  auftrag: "Jemand fasst „Der kluge Richter“ zusammen. Prüfe jeden Satz: Passt er, oder was stimmt nicht?"
+  faecher:
+    - { id: passt, name: Passt }
+    - { id: zeit, name: Falsche Zeit }
+    - { id: rede, name: Wörtliche Rede }
+    - { id: wertung, name: Wertung oder Spannung }
+  karten:
+    - {
+        id: verlust,
+        text: "Ein reicher Mann verliert eine Summe Geld.",
+        fach: passt,
+        hinweis: "Prüfe die Zeit, die Zeichen und die Wörter.",
+      }
+    - {
+        id: finder,
+        text: "Ein ehrlicher Mann bringt ihm das Geld, das er gefunden hat.",
+        fach: passt,
+        hinweis: "Das Finden liegt früher als das Bringen.",
+        grenzfall: "„Gefunden hat“ ist richtig: Das Finden ist vor dem Bringen passiert, also Perfekt.",
+      }
+    - {
+        id: richter,
+        text: "Vor dem Richter bleiben beide bei ihrer Behauptung.",
+        fach: passt,
+        hinweis: "Prüfe die Zeit, die Zeichen und die Wörter.",
+      }
+    - { id: ging, text: "Der Finder brachte das Geld zurück.", fach: zeit, hinweis: "In welcher Zeit steht „brachte“?" }
+    - { id: zaehlte, text: "Der Reiche zählte das Geld.", fach: zeit, hinweis: "Lies das Verb: Wann ist das?" }
+    - {
+        id: sagte,
+        text: "Der Reiche sagt: „Es fehlen 100 Taler.“",
+        fach: rede,
+        hinweis: "Achte auf die Anführungszeichen.",
+      }
+    - {
+        id: komm,
+        text: "Der Finder ruft: „Nimm dein Eigentum zurück!“",
+        fach: rede,
+        hinweis: "Achte auf die Anführungszeichen.",
+      }
+    - {
+        id: gemein,
+        text: "Der gemeine Reiche lügt ganz frech.",
+        fach: wertung,
+        hinweis: "Welche Wörter sagen, wie du es findest?",
+      }
+    - {
+        id: ploetzlich,
+        text: "Und dann kommt das Unglaubliche: Der Richter entscheidet!",
+        fach: wertung,
+        hinweis: "So wird etwas angekündigt, um Spannung zu machen.",
+      }

@@ -9,7 +9,7 @@ intro: |
   Du übst das am Brief, an der Bildbeschreibung, am informierenden Text, an der Wiedergabe fremder Aussagen und an der
   Inhaltsangabe. Dabei sammelst du fünf Fragen, mit denen du jeden sachlichen Text prüfen kannst.
 languages: [de]
-chapters: [material]
+chapters: [material, inhaltsangabe]
 scope:
   text: |
     Sachliches Schreiben: sachlicher Brief und E-Mail, Bildbeschreibung, informierender Text aus Material,

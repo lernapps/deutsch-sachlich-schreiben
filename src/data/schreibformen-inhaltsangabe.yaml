@@ -1,0 +1,20 @@
+- id: inhaltsangabe
+  name: Inhaltsangabe
+  checkliste: [Steht der Text im Präsens?, Hat er einen Basissatz?, Ist er frei von wörtlicher Rede und Wertung?]
+  auftraege:
+    - {
+        id: klasse,
+        anlass: "Deine Klasse kennt die Geschichte nicht.",
+        adressat: Mitschülerinnen und Mitschüler,
+        schreibform: Inhaltsangabe,
+      }
+  karten:
+    - { id: leser, text: "Ich überlege, wer den Text liest und was er noch nicht weiß.", stationen: [1] }
+    - { id: ziel, text: "Ich lege fest, dass ich sachlich und knapp informiere.", stationen: [1] }
+    - { id: lesen, text: "Ich lese die Geschichte zweimal und kläre schwere Wörter.", stationen: [2] }
+    - { id: schritte, text: "Ich notiere die Handlungsschritte in Stichworten.", stationen: [2] }
+    - { id: thema, text: "Ich überlege, worum es in der ganzen Geschichte geht.", stationen: [2] }
+    - { id: basis, text: "Ich schreibe den Basissatz mit den fünf Angaben.", stationen: [3] }
+    - { id: saetze, text: "Ich formuliere die Schritte im Präsens in eigenen Worten.", stationen: [3] }
+    - { id: rede, text: "Ich suche Anführungszeichen und Präteritum und ändere sie.", stationen: [4] }
+    - { id: wertung, text: "Ich streiche Wörter, die urteilen oder Spannung machen.", stationen: [4] }

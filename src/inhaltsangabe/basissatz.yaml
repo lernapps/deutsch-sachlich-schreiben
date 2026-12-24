@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der erste Satz
+description: Der Basissatz sagt in einem Satz, welchen Text du meinst und worum es geht.
+competencies: [basissatz]
+scope: |
+  Der Basissatz ist der erste Satz der Inhaltsangabe. Er nennt Textsorte, Titel, Verfasser, Erscheinungsjahr und Thema.
+  Das Thema ist das, worum es den ganzen Text lang geht, allgemein gesagt, nicht eine Einzelheit der Handlung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was soll der erste Satz sagen?
+    blocks:
+      - type: text
+        text: |
+          Jemand aus deiner Klasse hat eine Geschichte nicht gelesen. Du erzählst davon und hast nur einen Satz.
+      - type: single-choice
+        id: erster-satz
+        text: Welcher erste Satz hilft am meisten?
+        options:
+          - text: "Am Anfang fällt ein Schlüssel in einen Gully."
+            correct: false
+            info: "Das ist eine Einzelheit. Man weiß noch nicht, welcher Text gemeint ist."
+          - text: "Die Erzählung ist total spannend und gut."
+            correct: false
+            info: "Das ist eine Meinung und sagt nicht, welcher Text und worum es geht."
+          - text: "Die Erzählung „Der zweite Schlüssel“ handelt vom Zusammenhalt."
+            correct: true
+            info: "Textsorte, Titel und Thema stehen da. Verfasser und Jahr fehlen noch."
+          - text: "Mira Solt erzählt, wie ein Junge abends etwas sucht."
+            correct: false
+            info: "Titel und Thema fehlen, und eine Einzelheit steht vorn."
+        explanation: Der erste Satz sagt, welcher Text gemeint ist und worum es geht.
+  - type: section
+    id: regel
+    title: Fünf Angaben
+    blocks:
+      - type: text
+        text: |
+          Wer deine Inhaltsangabe liest, braucht zuerst den Überblick. Den gibt der **Basissatz**: der erste Satz, der
+          fünf Angaben zusammenbringt.
+      - type: definition
+        term: Basissatz
+        explanation: "Der erste Satz einer Inhaltsangabe. Er nennt Textsorte, Titel, Verfasser, Erscheinungsjahr und Thema."
+      - type: table
+        caption: Die fünf Angaben und wo du sie findest
+        header: ["Angabe", "Beispiel"]
+        rows:
+          - ["Textsorte", "Erzählung"]
+          - ["Titel, in Anführungszeichen", "„Der zweite Schlüssel“"]
+          - ["Verfasser", "Mira Solt"]
+          - ["Erscheinungsjahr", "2019"]
+          - ["Thema, oft mit „um“", "um den Zusammenhalt unter Geschwistern"]
+      - type: example
+        title: So klingt er
+        blocks:
+          - type: text
+            text: |
+              „In der Erzählung „Der zweite Schlüssel“ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter
+              Geschwistern.“
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „… geht es um einen Schlüssel, der in einen Gully fällt.“ Das ist ein **Ereignis**, nicht das Thema. Ein
+              Thema passt auf den ganzen Text: Zusammenhalt, Mut, Angst, Freundschaft.
+  - type: section
+    id: uebung
+    title: Prüfen und bauen
+    blocks:
+      - type: vue-component
+        id: basissatz-pruefen
+        component: Basissatz
+        props:
+          werke: { data: werkkarten }
+          modus: pruefen
+          texte: &bs
+            auftragBauen: Setze den Basissatz zusammen. Die Angaben stehen auf der Werkkarte.
+            auftragPruefen: Was stimmt an diesem Basissatz nicht?
+            werkkarte: Werkkarte (erfunden)
+            textsorte: Textsorte
+            titel: Titel
+            autor: Verfasser
+            jahr: Jahr
+            thema: Thema
+            kurz: Darum geht die Handlung
+            satz: Der Satz
+            waehlen: "– wählen –"
+            satzIn: In
+            von: von
+            ausDemJahr: aus dem Jahr
+            gehtEs: geht es
+            satzPruefen: Dein Befund
+            befundTextsorte: Die Textsorte fehlt.
+            befundTitel: Der Titel fehlt.
+            befundAutor: Der Verfasser fehlt.
+            befundJahr: Das Jahr fehlt.
+            befundHandlung: Statt des Themas steht ein Ereignis da.
+            befundNichts: Alle fünf Angaben stimmen.
+            unbeantwortet: Fülle alle Lücken oder wähle einen Befund.
+            falschAngabe: "Noch nicht richtig bei „{teil}“: Vergleiche diese Lücke mit der Werkkarte."
+            falschDetail: "Noch nicht richtig beim Thema: Das ist ein Ereignis aus der Handlung. Was beschreibt den ganzen Text?"
+            falschThema: "Noch nicht richtig beim Thema: Passt das zu dem, was in der Handlung passiert?"
+            falschBefund: "Noch nicht richtig. Hake die Angaben im Satz ab: Textsorte, Titel, Verfasser, Jahr. Steht am Ende ein Thema oder nur ein Ereignis?"
+            falschDa: "Noch nicht richtig: „{teil}“ steht im Satz. Such die Angabe noch einmal."
+        examples:
+          accepted:
+            - { seed: 1, answer: titel }
+          rejected:
+            - { seed: 1, answer: nichts }
+      - type: vue-component
+        id: basissatz-bauen
+        component: Basissatz
+        props:
+          werke: { data: werkkarten }
+          modus: bauen
+          texte: *bs
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    textsorte: der Erzählung,
+                    titel: Das Brett,
+                    autor: Lea Winter,
+                    jahr: "2008",
+                    thema: "um den Mut, eine Angst zu überwinden",
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    textsorte: der Erzählung,
+                    titel: Das Brett,
+                    autor: Lea Winter,
+                    jahr: "2008",
+                    thema: um einen Sprung vom Dreimeterbrett,
+                  },
+              }
+      - type: matching
+        id: thema-oder-ereignis
+        text: "Thema oder Ereignis? Ordne jedem Satzende zu, wozu es passt."
+        pairs:
+          - { left: "… um die Freude am gemeinsamen Spielen.", right: "Thema für ein Werk über ein Fußballteam" }
+          - {
+              left: "… um einen Ball, der durch ein Fenster fliegt.",
+              right: "Ereignis in einem Werk über ein Fußballteam",
+            }
+          - { left: "… um die Sorge um ein krankes Tier.", right: "Thema für ein Werk über einen Hund" }
+          - { left: "… um einen Hund, der nachts bellt.", right: "Ereignis in einem Werk über einen Hund" }
+        explanation: "Ein Thema beschreibt den ganzen Text, ein Ereignis nur eine Stelle."
+      - type: open-task
+        id: eigener-basissatz
+        task: |
+          Jetzt du. Schreib den Basissatz zu dieser Geschichte: Erzählung „Zwei Tickets“ von Ada Rein aus dem Jahr 2017.
+          Zwei Freundinnen haben nur noch eine Konzertkarte übrig. Am Ende gehen beide nicht und hören das Konzert zusammen
+          vor der Halle.
+        points:
+          - { text: "Mein Satz nennt Textsorte, Titel, Verfasser und Jahr.", source: /inhaltsangabe/basissatz/#regel }
+          - { text: "Am Ende steht ein Thema, kein Ereignis.", source: /inhaltsangabe/basissatz/#regel }
+          - { text: "Mein Satz bewertet nicht.", source: /inhaltsangabe/basissatz/#regel }
+        solution: |
+          Zum Beispiel: „In der Erzählung „Zwei Tickets“ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“
