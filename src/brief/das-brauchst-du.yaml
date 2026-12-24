@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Schreibziel und Adressat kurz wiederholt, mit dem Schreibfahrplan.
+recap: deutsch/schreibziel-und-adressat
+scope: |
+  Wiederholung: Vor dem Schreiben klärst du, für wen und wozu du schreibst, und richtest den Text danach aus. Das ist
+  Station 1 des Schreibfahrplans.
+blocks:
+  - type: text
+    text: |
+      **Schreibziel und Adressat:** Ich kann vor dem Schreiben klären, für wen und wozu ich schreibe, und meinen Text
+      danach ausrichten. Der **Adressat** ist die Person, die deinen Text liest. Im Schreibfahrplan ist das Station 1.
+  - type: vue-component
+    id: fahrplan-anzeige
+    component: SchreibfahrplanAnzeige
+    props:
+      auftrag:
+        anlass: "Am Fahrradständer der Schule fehlen Plätze."
+        adressat: "die Schulleiterin"
+        schreibform: "E-Mail"
+      texte:
+        anlass: Anlass
+        adressat: Adressat
+        schreibform: Schreibform
+        duBistHier: Du bist hier
+        stationen:
+          - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+          - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+          - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+          - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+      station: 1
+    nojs: |
+      Anlass: Am Fahrradständer der Schule fehlen Plätze. Adressat: die Schulleiterin. Schreibform: E-Mail. Die vier
+      Stationen: 1 Ziel und Adressat (du bist hier), 2 Plan, 3 Schreiben, 4 Überarbeiten.
+  - type: self-test
+    question: "Du willst, dass die Schulleiterin neue Fahrradständer aufstellen lässt. Was klärst du zuerst?"
+    options:
+      - text: "Wer die Mail liest und was ich damit erreichen will."
+        correct: true
+        info: "Adressat und Ziel entscheiden, was in den Text kommt und in welchem Ton."
+      - text: "Mit welchem Satz die Mail besonders spannend beginnt."
+        correct: false
+        info: "Spannung hilft hier nicht: Die Schulleiterin will schnell verstehen, worum es geht."
+      - text: "Wie lang die Mail werden muss, damit sie wichtig wirkt."
+        correct: false
+        info: "Die Länge folgt aus dem, was gesagt werden muss."
