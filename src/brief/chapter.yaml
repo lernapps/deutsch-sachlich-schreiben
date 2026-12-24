@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sachlicher Brief und E-Mail
+summary: Du schreibst an eine Schule, einen Verein oder ein Amt, mit allen Teilen und im passenden Ton.
+pages: [das-brauchst-du, teile, ton-und-form, brief-pruefen]

@@ -1,0 +1,65 @@
+- id: mail
+  auftrag: "Kim meldet sich per E-Mail bei der Schulbücherei. Bau die Mail zusammen."
+  saetze:
+    - {
+        id: an,
+        platz: 1,
+        text: "An: Adresse der Schulbücherei",
+        hinweis: "Zuerst trägst du ein, wer die Mail bekommt.",
+      }
+    - {
+        id: betreff,
+        platz: 1,
+        text: "Mithelfen in der Bücherei",
+        hinweis: "Diese kurze Zeile steht noch über der Nachricht.",
+      }
+    - {
+        id: anrede,
+        platz: 2,
+        text: "Sehr geehrte Frau Sommer,",
+        hinweis: "Mit dieser Zeile beginnt die Nachricht selbst.",
+      }
+    - {
+        id: text,
+        platz: 3,
+        text: "ich würde gern mittwochs beim Einräumen helfen.",
+        hinweis: "Der Satz beginnt klein: Er folgt auf eine Zeile mit Komma.",
+      }
+    - { id: gruss, platz: 4, text: "Mit freundlichen Grüßen", hinweis: "Der Gruß kommt, wenn alles gesagt ist." }
+    - { id: name, platz: 5, text: "Kim Berger, Klasse 8a", hinweis: "Der Name schließt die Mail ab, unter dem Gruß." }
+- id: brief
+  auftrag: "Lea schreibt an ihren Sportverein einen Brief. Bau ihn zusammen."
+  saetze:
+    - {
+        id: absender,
+        platz: 1,
+        text: "Lea Sommer, Gartenweg 4, 12345 Neustadt",
+        hinweis: "Wer schreibt, steht ganz oben.",
+      }
+    - {
+        id: datum,
+        platz: 2,
+        text: "Neustadt, 3. März 2027",
+        hinweis: "Ort und Datum stehen oben im Briefkopf, vor dem Betreff.",
+      }
+    - {
+        id: empfaenger,
+        platz: 2,
+        text: "Sportverein Blau-Weiß, Am Stadion 1, 12345 Neustadt",
+        hinweis: "Der Empfänger steht noch vor dem Betreff.",
+      }
+    - {
+        id: betreff,
+        platz: 3,
+        text: "Spätere Trainingszeit für die Jugend",
+        hinweis: "Die Themenzeile folgt auf die Angaben zu Absender und Empfänger.",
+      }
+    - { id: anrede, platz: 4, text: "Sehr geehrte Frau Kaya,", hinweis: "Die Anrede kommt nach der Themenzeile." }
+    - {
+        id: text,
+        platz: 5,
+        text: "ich schaffe es dienstags erst ab 17 Uhr zum Training.",
+        hinweis: "Der Text folgt auf die Anrede.",
+      }
+    - { id: gruss, platz: 6, text: "Mit freundlichen Grüßen", hinweis: "Der Gruß kommt nach dem Text." }
+    - { id: unterschrift, platz: 7, text: "Lea Sommer (Unterschrift)", hinweis: "Unterschrieben wird ganz am Ende." }

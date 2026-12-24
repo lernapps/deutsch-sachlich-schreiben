@@ -1,0 +1,146 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Planen, prüfen, schreiben
+description: Plane deine Nachricht mit dem Schreibfahrplan, prüfe den Ton und schreib eine eigene E-Mail.
+competencies: [formeller-brief]
+scope: |
+  Du planst eine sachliche E-Mail mit dem Schreibfahrplan und prüfst sie mit der ersten Frage der Checkliste der
+  Sachlichkeit: Passt mein Ton zum Empfänger? Betreff, Anrede, Wortwahl und Grußformel gehören dazu.
+blocks:
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: Bevor du schreibst, ordnest du die Schritte den Stationen zu.
+      - type: vue-component
+        id: fahrplan-brief
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-brief }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ gehört zu Station {nr}, {name}: {frage}"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { seed: 1, answer: { zeichen: 4, folge: 2, angaben: 2, leser: 1, bitte: 3 } }
+          rejected:
+            - { seed: 1, answer: { zeichen: 1, folge: 2, angaben: 2, leser: 1, bitte: 3 } }
+  - type: section
+    id: regel
+    title: Die erste Frage
+    blocks:
+      - type: text
+        text: |
+          Ab jetzt sammelst du die **Checkliste der Sachlichkeit**: Fragen, mit denen du einen Text vor dem Abschicken
+          prüfst. Die erste heißt: **Passt mein Ton zum Empfänger?** Lies dafür Betreff, Anrede, jeden Satz und die
+          Grußformel. Stell dir vor, du sagst den Satz der Person ins Gesicht.
+      - type: vue-component
+        id: liste-1
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 1
+          texte: { data: meldungen }
+        nojs: |
+          Die erste Frage der Checkliste der Sachlichkeit: Passt mein Ton zum Empfänger?
+      - type: example
+        title: Ein Satz, der durchfällt
+        blocks:
+          - type: text
+            text: |
+              In einer Mail an den Verein: „Ihr müsst mir unbedingt bis morgen antworten!“ Das ist ein Befehl im
+              Du-Ton. Besser: „Ich freue mich über Ihre Antwort bis Freitag.“
+  - type: section
+    id: uebung
+    title: Finde den falschen Ton
+    blocks:
+      - type: vue-component
+        id: ton-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-brief }
+          bisKapitel: 1
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { ton: { urteil: nicht-erfuellt, stelle: 2 } } }
+          rejected:
+            - { seed: 1, answer: { ton: { urteil: erfuellt } } }
+      - type: multiple-choice
+        id: passt-nicht
+        text: |
+          Eine Mail an die Bürgermeisterin bittet um einen Zebrastreifen vor der Schule. Welche Sätze passen nicht zum
+          Ton?
+        options:
+          - text: "Morgens überqueren viele Kinder hier die Straße."
+            correct: false
+            info: "Eine Beobachtung, ruhig formuliert: Das passt."
+          - text: "Sie haben da offenbar noch nie richtig hingeschaut."
+            correct: true
+            info: "Ein Vorwurf. Er macht es schwer, freundlich zu antworten."
+          - text: "Könnten Sie prüfen, ob ein Zebrastreifen möglich ist?"
+            correct: false
+            info: "Eine höfliche Bitte mit „Sie“."
+          - text: "Das wäre echt mega, wenn da was geht."
+            correct: true
+            info: "„Echt mega“ und „was geht“ sind Umgangssprache."
+        explanation: "Vorwürfe und Umgangssprache passen nicht zu einer Bitte an eine fremde Person."
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Der Sportverein Blau-Weiß hat eine Jugendgruppe für Tischtennis. Du möchtest einmal zur Probe mitmachen. Du
+          weißt noch nicht, an welchem Tag trainiert wird. Die Jugendleiterin heißt Frau Sander.
+      - type: open-task
+        id: eigene-mail
+        task: |
+          Schreib die E-Mail an Frau Sander, mit Betreff. Plane zuerst, schreib dann und prüf die erste Frage der
+          Checkliste. Deinen echten Namen brauchst du nicht: Unterschreib mit „Alex Muster“.
+        points:
+          - {
+              text: "Meine Mail hat Betreff, Anrede, Text, Grußformel und Name in dieser Reihenfolge.",
+              source: /brief/teile/#regel,
+            }
+          - {
+              text: "Der Betreff nennt kurz das Anliegen, der Text sagt, was ich möchte, und fragt nach dem Trainingstag.",
+              source: /brief/teile/#regel,
+            }
+          - {
+              text: "Mein Ton passt: Sie-Form, Bitte statt Befehl, keine Umgangssprache.",
+              source: /brief/ton-und-form/#regel,
+            }
+          - {
+              text: "Nach der Anrede steht ein Komma und es geht klein weiter; nach Betreff und Grußformel steht kein Punkt.",
+              source: /brief/ton-und-form/#regel,
+            }
+        solution: |
+          Betreff: Probetraining Tischtennis
+
+          Sehr geehrte Frau Sander,
+
+          ich interessiere mich für Ihre Jugendgruppe und möchte gern einmal zur Probe mitmachen. An welchem Tag und um
+          wie viel Uhr wird trainiert? Muss ich eigene Schläger mitbringen?
+
+          Vielen Dank für Ihre Antwort.
+
+          Mit freundlichen Grüßen
+
+          Alex Muster
