@@ -169,7 +169,7 @@ Interaktiv: Die fünfte Frage: Steht mein Text über eine Geschichte im Präsens
 
 - Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.
 - Aufgabe: „Prüfe den Text mit der Checkliste der Sachlichkeit: {Text}“
-- Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes.
+- Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes (bei manchen Übungen alle Nummern).
 - Was als richtig zählt: Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Einen Mangel übersehen und die Frage mit „erfüllt“ beantwortet.
