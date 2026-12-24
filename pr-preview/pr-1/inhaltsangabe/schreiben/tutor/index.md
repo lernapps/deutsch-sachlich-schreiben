@@ -56,11 +56,11 @@ Schreib eine Inhaltsangabe zu einem Märchen und prüf zum Schluss einen Text in
 > Heller, daraus musste er nun essen.
 > 
 > Wie sie da so sitzen, so trägt der kleine Enkel von vier Jahren auf der Erde kleine Brettlein zusammen. „Was machst
-> du da?“ fragte der Vater. „Ich mache ein Tröglein“, antwortete das Kind, „daraus sollen Vater und Mutter essen,
+> du da?“, fragte der Vater. „Ich mache ein Tröglein“, antwortete das Kind, „daraus sollen Vater und Mutter essen,
 > wenn ich groß bin.“
 > 
 > Da sahen sich Mann und Frau eine Weile an, fingen endlich an zu weinen, holten alsofort den alten Großvater an den
-> Tisch und ließen ihn von nun an immer mit essen, sagten auch nichts wenn er ein wenig verschüttete.
+> Tisch und ließen ihn von nun an immer mit essen, sagten auch nichts, wenn er ein wenig verschüttete.
 >
 > – Brüder Grimm, Der alte Großvater und der Enkel, 1857
 
@@ -216,6 +216,6 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - P3 (Inhalt) Frage 3: Datum und Angaben stimmen mit dem Flyer überein. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
   - P4 (Inhalt) Frage 4: Miras Aussage ist als fremde Aussage erkennbar. Quelle: [/wiedergeben/eigene-wiedergabe/#regel](../../../wiedergeben/eigene-wiedergabe/#regel)
   - P5 (Inhalt) Frage 5: Die Geschichte steht im Präsens, ohne Wertung. Quelle: [/inhaltsangabe/maengel/#regel](../../../inhaltsangabe/maengel/#regel)
-- Musterantwort: Die Mängel: „Hey“ und „Meldet euch“ sind zu locker (1). Der Fuchs „freut sich“ ist gedeutet, und der Anlass kommt zu spät (2). Der Flyer sagt 16. Mai, nicht 26. Mai (3). Miras Angabe steht wie eigenes Wissen da (4). „Es war …, echt traurig“ ist Präteritum und Wertung (5). Eine mögliche E-Mail: **Betreff:** Anmeldung zum Vorlesenachmittag am 16. Mai Sehr geehrte Damen und Herren, wir möchten uns zum Vorlesenachmittag am Samstag, 16. Mai, in der Stadtbücherei anmelden. Wir lesen Grimms Märchen „Der alte Großvater und der Enkel“. Darin geht es um den Respekt vor alten Menschen: Ein Sohn setzt seinen zittrigen Vater vom Tisch weg und holt ihn zurück, als sein Kind ihm einen Trog baut. Laut Mira aus unserer Gruppe dauert die Geschichte nur fünf Minuten. Mit freundlichen Grüßen
+- Musterantwort: Die Mängel: „Hey“ und „Meldet euch“ sind zu locker (1). Der Fuchs „freut sich“ ist gedeutet, und der Anlass kommt zu spät (2). Der Flyer sagt 16. Mai, nicht 26. Mai (3). Miras Angabe steht wie eigenes Wissen da (4). „Es war …, echt traurig“ ist Präteritum und Wertung (5). Eine mögliche E-Mail: **Betreff:** Anmeldung zum Vorlesenachmittag am 16. Mai Sehr geehrte Damen und Herren, wir möchten uns zum Vorlesenachmittag am Samstag, 16. Mai, in der Stadtbücherei anmelden. Wir lesen Grimms Märchen „Der alte Großvater und der Enkel“. Darin geht es um den Respekt vor alten Menschen: Ein Sohn und seine Frau setzen den zittrigen Großvater vom Tisch weg und holen ihn zurück, als ihr Kind für sie selbst einen Trog bauen will. Laut Mira aus unserer Gruppe dauert die Geschichte nur fünf Minuten. Mit freundlichen Grüßen Alex Muster
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#email-pruefen](../?via=tutor#email-pruefen)

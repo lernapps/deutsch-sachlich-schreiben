@@ -66,7 +66,7 @@ Die fünf Angaben und wo du sie findest:
 
 **Beispiel: So klingt er**
 
-„In der Erzählung „Der zweite Schlüssel“ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter
+„In der Erzählung ‚Der zweite Schlüssel‘ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter
 Geschwistern.“
 
 **Merke: Typischer Fehler**
@@ -208,6 +208,6 @@ Thema passt auf den ganzen Text: Zusammenhalt, Mut, Angst, Freundschaft.
   - P1 (Inhalt) Mein Satz nennt Textsorte, Titel, Verfasser und Jahr. Quelle: [/inhaltsangabe/basissatz/#regel](../../../inhaltsangabe/basissatz/#regel)
   - P2 (Inhalt) Am Ende steht ein Thema, kein Ereignis. Quelle: [/inhaltsangabe/basissatz/#regel](../../../inhaltsangabe/basissatz/#regel)
   - P3 (Inhalt) Mein Satz bewertet nicht. Quelle: [/inhaltsangabe/basissatz/#regel](../../../inhaltsangabe/basissatz/#regel)
-- Musterantwort: Zum Beispiel: „In der Erzählung „Zwei Tickets“ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“
+- Musterantwort: Zum Beispiel: „In der Erzählung ‚Zwei Tickets‘ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-basissatz](../?via=tutor#eigener-basissatz)

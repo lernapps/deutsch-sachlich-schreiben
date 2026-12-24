@@ -239,7 +239,7 @@ Eine E-Mail ohne Betreff oder mit dem Betreff „Hallo“: Niemand sieht, worum 
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mein Betreff nennt in wenigen Wörtern das Anliegen. Quelle: [/brief/teile/#regel](../../../brief/teile/#regel)
   - P2 (Inhalt) Meine Anrede spricht Frau Demir mit Nachnamen an. Quelle: [/brief/teile/#einstieg](../../../brief/teile/#einstieg)
-  - P3 (Inhalt) Ich habe eine Grußformel geschrieben, noch ohne Text dazwischen. Quelle: [/brief/teile/#regel](../../../brief/teile/#regel)
+  - P3 (Inhalt) Meine Grußformel steht in einer eigenen Zeile, ohne Punkt. Quelle: [/brief/teile/#regel](../../../brief/teile/#regel)
 - Musterantwort: Besuch unserer Klasse in der Bücherei Sehr geehrte Frau Demir, Mit freundlichen Grüßen
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#kopf-formulieren](../?via=tutor#kopf-formulieren)
