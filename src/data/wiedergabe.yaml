@@ -1,0 +1,351 @@
+# Aussagen für die Komponente Wiedergabe (Seite wiedergeben/kennzeichnen). Erfundene Personen und Aussagen.
+# Je Aussage drei Fassungen pro Urteil. art: korrekt | unmarkiert | veraendert. weg: einleitung | laut | konjunktiv | ohne.
+# notiz: bei korrekt das Signal, bei veraendert die Änderung, bei unmarkiert, was fehlt.
+- id: halle
+  sprecher: Frau Lenz, die Hausmeisterin,
+  wort: Die Turnhalle bleibt nächste Woche geschlossen.
+  fassungen:
+    - {
+        art: korrekt,
+        weg: einleitung,
+        text: "Frau Lenz sagt, dass man die Turnhalle nächste Woche nicht nutzen kann.",
+        notiz: "Signal: „Frau Lenz sagt, dass“",
+      }
+    - {
+        art: korrekt,
+        weg: laut,
+        text: "Laut Frau Lenz ist die Turnhalle in der kommenden Woche zu.",
+        notiz: "Signal: „laut Frau Lenz“",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Frau Lenz teilt mit, die Turnhalle bleibe in der kommenden Woche zu.",
+        notiz: "Signal: „teilt mit“ und Konjunktiv I „bleibe“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "In der kommenden Woche ist die Turnhalle zu.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Nächste Woche kann man die Turnhalle nicht nutzen.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Die Turnhalle ist in der nächsten Woche nicht offen.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: veraendert,
+        weg: einleitung,
+        text: "Frau Lenz sagt, dass die Turnhalle diese Woche zu ist.",
+        notiz: "aus „nächste Woche“ wird „diese Woche“",
+      }
+    - {
+        art: veraendert,
+        weg: laut,
+        text: "Laut Frau Lenz bleibt die Turnhalle für immer zu.",
+        notiz: "aus „nächste Woche“ wird „für immer“",
+      }
+    - {
+        art: veraendert,
+        weg: konjunktiv,
+        text: "Frau Lenz teilt mit, die Turnhalle bleibe nächste Woche vielleicht zu.",
+        notiz: "„vielleicht“ macht aus der sicheren Aussage eine Vermutung",
+      }
+- id: pausen
+  sprecher: Mira, die Klassensprecherin,
+  wort: Die meisten in unserer Klasse wünschen sich längere Pausen.
+  fassungen:
+    - {
+        art: korrekt,
+        weg: einleitung,
+        text: "Mira berichtet, dass sich der größte Teil der Klasse mehr Pausenzeit wünscht.",
+        notiz: "Signal: „Mira berichtet, dass“",
+      }
+    - {
+        art: korrekt,
+        weg: laut,
+        text: "Laut Mira möchte die Mehrheit der Klasse länger Pause haben.",
+        notiz: "Signal: „laut Mira“",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Mira erklärt, der größere Teil der Klasse wünsche sich mehr Zeit für die Pausen.",
+        notiz: "Signal: „erklärt“ und Konjunktiv I „wünsche“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Der größte Teil der Klasse will mehr Pausenzeit.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "In der Klasse möchten die meisten länger Pause haben.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Für die Mehrheit der Klasse sind die Pausen zu kurz.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: veraendert,
+        weg: einleitung,
+        text: "Mira berichtet, dass sich die ganze Klasse mehr Pausenzeit wünscht.",
+        notiz: "aus „die meisten“ wird „die ganze Klasse“",
+      }
+    - {
+        art: veraendert,
+        weg: laut,
+        text: "Laut Mira wünschen sich nur wenige in der Klasse längere Pausen.",
+        notiz: "aus „die meisten“ wird „nur wenige“",
+      }
+    - {
+        art: veraendert,
+        weg: konjunktiv,
+        text: "Mira erklärt, die Mehrheit der Klasse wünsche sich kürzere Pausen.",
+        notiz: "aus „längere“ wird „kürzere“",
+      }
+- id: buecher
+  sprecher: Herr Sommer, der Bibliothekar,
+  wort: Seit September werden bei uns mehr Bücher ausgeliehen.
+  fassungen:
+    - {
+        art: korrekt,
+        weg: einleitung,
+        text: "Herr Sommer sagt, dass die Zahl der Ausleihen seit September gestiegen ist.",
+        notiz: "Signal: „Herr Sommer sagt, dass“",
+      }
+    - {
+        art: korrekt,
+        weg: laut,
+        text: "Laut Herrn Sommer hat die Ausleihe seit September zugenommen.",
+        notiz: "Signal: „laut Herrn Sommer“",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Herr Sommer berichtet, die Ausleihe habe seit September zugenommen.",
+        notiz: "Signal: „berichtet“ und Konjunktiv I „habe“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Seit September leiht man in der Bücherei mehr Bücher aus.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Die Zahl der Ausleihen ist seit September gestiegen.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Ab September hat die Ausleihe zugenommen.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: veraendert,
+        weg: einleitung,
+        text: "Herr Sommer sagt, dass seit September weniger Bücher ausgeliehen werden.",
+        notiz: "aus „mehr“ wird „weniger“",
+      }
+    - {
+        art: veraendert,
+        weg: laut,
+        text: "Laut Herrn Sommer hat sich die Ausleihe seit September verdoppelt.",
+        notiz: "aus „mehr“ wird „doppelt so viele“",
+      }
+    - {
+        art: veraendert,
+        weg: konjunktiv,
+        text: "Herr Sommer berichtet, die Ausleihe werde ab September zunehmen.",
+        notiz: "aus etwas, das schon passiert, wird eine Ankündigung",
+      }
+- id: mensa
+  sprecher: Frau Kowalski, die Köchin der Mensa,
+  wort: Freitags gibt es bei uns oft Nudeln.
+  fassungen:
+    - {
+        art: korrekt,
+        weg: einleitung,
+        text: "Frau Kowalski sagt, dass freitags häufig Nudeln auf dem Plan stehen.",
+        notiz: "Signal: „Frau Kowalski sagt, dass“",
+      }
+    - {
+        art: korrekt,
+        weg: laut,
+        text: "Laut Frau Kowalski kommen freitags oft Nudeln auf den Tisch.",
+        notiz: "Signal: „laut Frau Kowalski“",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Frau Kowalski erzählt, freitags gebe es häufig Nudeln.",
+        notiz: "Signal: „erzählt“ und Konjunktiv I „gebe“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Freitags stehen häufig Nudeln auf dem Plan.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "An Freitagen gibt es in der Mensa häufig Nudeln.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "In der Mensa kommen freitags oft Nudeln auf den Tisch.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: veraendert,
+        weg: einleitung,
+        text: "Frau Kowalski sagt, dass freitags immer Nudeln auf dem Plan stehen.",
+        notiz: "aus „oft“ wird „immer“",
+      }
+    - {
+        art: veraendert,
+        weg: laut,
+        text: "Laut Frau Kowalski gibt es freitags nie Nudeln.",
+        notiz: "aus „oft“ wird „nie“",
+      }
+    - {
+        art: veraendert,
+        weg: konjunktiv,
+        text: "Frau Kowalski erzählt, montags gebe es häufig Nudeln.",
+        notiz: "aus „freitags“ wird „montags“",
+      }
+- id: turnier
+  sprecher: Herr Demir, der Handballtrainer,
+  wort: Wer beim Turnier mitspielen will, muss vorher dreimal ins Training kommen.
+  fassungen:
+    - {
+        art: korrekt,
+        weg: einleitung,
+        text: "Herr Demir erklärt, dass man für das Turnier vorher drei Trainings besuchen muss.",
+        notiz: "Signal: „Herr Demir erklärt, dass“",
+      }
+    - {
+        art: korrekt,
+        weg: laut,
+        text: "Laut Herrn Demir darf nur beim Turnier spielen, wer vorher dreimal trainiert hat.",
+        notiz: "Signal: „laut Herrn Demir“",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Herr Demir sagt, für das Turnier müsse man vorher dreimal ins Training kommen.",
+        notiz: "Signal: „sagt“ und Konjunktiv I „müsse“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Ohne drei Trainings vorher darf man nicht beim Turnier spielen.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Für das Turnier sind vorher drei Trainings Pflicht.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Am Turnier nimmt nur teil, wer vorher dreimal beim Training war.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: veraendert,
+        weg: einleitung,
+        text: "Herr Demir erklärt, dass man für das Turnier vorher drei Trainings besuchen kann.",
+        notiz: "aus „muss“ wird „kann“",
+      }
+    - {
+        art: veraendert,
+        weg: laut,
+        text: "Laut Herrn Demir reicht für das Turnier ein einziges Training vorher.",
+        notiz: "aus „dreimal“ wird „einmal“",
+      }
+    - {
+        art: veraendert,
+        weg: konjunktiv,
+        text: "Herr Demir sagt, für das Turnier müsse man dreimal in der Woche ins Training kommen.",
+        notiz: "aus „dreimal“ wird „dreimal in der Woche“",
+      }
+- id: bus
+  sprecher: Frau Nowak, die Busfahrerin,
+  wort: Bei Glatteis kann sich der Bus um ein paar Minuten verspäten.
+  fassungen:
+    - {
+        art: korrekt,
+        weg: einleitung,
+        text: "Frau Nowak sagt, dass der Bus bei Glätte möglicherweise etwas später kommt.",
+        notiz: "Signal: „Frau Nowak sagt, dass“",
+      }
+    - {
+        art: korrekt,
+        weg: laut,
+        text: "Laut Frau Nowak ist bei Glatteis eine kleine Verspätung des Busses möglich.",
+        notiz: "Signal: „laut Frau Nowak“",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Frau Nowak erklärt, bei Glatteis könne der Bus etwas später kommen.",
+        notiz: "Signal: „erklärt“ und Konjunktiv I „könne“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Bei Glatteis ist es möglich, dass der Bus etwas später kommt.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Bei glatten Straßen kann der Bus ein wenig Verspätung haben.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Wenn es glatt ist, kommt der Bus vielleicht ein paar Minuten später.",
+        notiz: "niemand wird genannt, kein Signal",
+      }
+    - {
+        art: veraendert,
+        weg: einleitung,
+        text: "Frau Nowak sagt, dass der Bus bei Glätte immer zu spät kommt.",
+        notiz: "aus „kann“ wird „immer“",
+      }
+    - {
+        art: veraendert,
+        weg: laut,
+        text: "Laut Frau Nowak fällt der Bus bei Glatteis aus.",
+        notiz: "aus „verspäten“ wird „ausfallen“",
+      }
+    - {
+        art: veraendert,
+        weg: konjunktiv,
+        text: "Frau Nowak erklärt, der Bus komme jeden Tag ein paar Minuten später.",
+        notiz: "aus „bei Glatteis“ wird „jeden Tag“",
+      }

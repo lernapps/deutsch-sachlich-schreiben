@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Andere Worte, gleicher Sinn
+description: Du gibst eine Aussage mit eigenen Worten wieder, ohne ihren Sinn zu verändern.
+competencies: [paraphrasieren]
+scope: |
+  Eine Paraphrase gibt eine Aussage mit eigenen Worten wieder und behält den Sinn: wer was tut, wie oft, wie viele, wie
+  sicher, und was verneint oder eingeschränkt ist (nicht, nur). Sie fügt nichts hinzu, auch keine eigene Meinung, und
+  tauscht nicht bloß ein einzelnes Wort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Gleich oder anders?
+    blocks:
+      - type: text
+        text: |
+          Du erzählst in der Klasse weiter, was Ben aus der Theater-AG gesagt hat: „Wir proben meistens mittwochs in der
+          Aula.“
+      - type: single-choice
+        id: proben-erzaehlen
+        text: Welche Fassung sagt dasselbe wie Ben?
+        options:
+          - text: "Die AG probt jede Woche am Mittwoch in der Aula."
+            correct: false
+            info: "„Meistens“ heißt nicht „jede Woche“."
+          - text: "Die AG übt in der Regel am Mittwoch in der Aula."
+            correct: true
+            info: "„Proben“ wird zu „üben“, „meistens“ zu „in der Regel“. Der Sinn bleibt."
+          - text: "Die AG übt ab und zu am Mittwoch in der Aula."
+            correct: false
+            info: "„Ab und zu“ ist viel seltener als „meistens“."
+          - text: "Die AG darf nur am Mittwoch in der Aula proben."
+            correct: false
+            info: "Von „dürfen“ und „nur“ hat Ben nichts gesagt."
+        explanation: Andere Wörter sind erlaubt. Die Häufigkeit, der Ort und die Personen müssen bleiben.
+  - type: section
+    id: regel
+    title: Sinn behalten
+    blocks:
+      - type: definition
+        term: Paraphrase
+        explanation: |
+          Eine **Paraphrase** gibt eine Aussage mit eigenen Worten wieder und verändert den Sinn nicht.
+      - type: table
+        caption: Daran kippt der Sinn leicht
+        header: ["Frage", "Nicht dasselbe"]
+        rows:
+          - ["Wie oft? Wie viele?", "oft und immer, viele und alle"]
+          - ["Wie sicher?", "vielleicht und bestimmt, muss und kann"]
+          - ["Nicht oder nur?", "nur sonntags und auch sonntags"]
+      - type: example
+        title: Die Probe von Ben
+        blocks:
+          - type: text
+            text: |
+              **Gut:** „Ben sagt, dass seine AG in der Regel mittwochs in der Aula übt.“ Die Wörter und der Satzbau sind
+              anders, der Sinn ist gleich.
+
+              **Nicht gut:** „Ben sagt, dass seine AG immer mittwochs in der Aula übt.“ Aus „meistens“ wird „immer“.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein einziges Wort tauschen und den Rest abschreiben. Sag den Inhalt lieber selbst: Lies, deck zu, sprich,
+              schreib.
+  - type: section
+    id: uebung
+    title: Sinn prüfen
+    blocks:
+      - type: vue-component
+        id: sinn-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-wiedergeben }
+          auswahl: sinn
+          anzahl: 6
+          texte:
+            karte: "Behält die neue Fassung den Sinn?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { bahn: gleich, helm: gleich, aufgabe: anders, eintritt: gleich, party: anders, film: anders },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { bahn: anders, helm: gleich, aufgabe: anders, eintritt: gleich, party: anders, film: anders },
+              }
+      - type: multiple-choice
+        id: veraendernde-woerter
+        text: |
+          Lina hat gesagt: „In den Ferien lese ich oft abends.“ Welche Änderungen verändern den Sinn?
+        options:
+          - text: "Aus „oft“ wird „jeden Abend“."
+            correct: true
+            info: "Oft heißt häufig, aber nicht jedes Mal."
+          - text: "Aus „lese ich“ wird „sie liest“."
+            correct: false
+            info: "Beim Weitergeben ändert sich die Person. Gemeint ist weiter Lina."
+          - text: "Aus „in den Ferien“ wird „während der Ferien“."
+            correct: false
+            info: "Beides nennt dieselbe Zeit."
+          - text: "Aus „abends“ wird „nachts“."
+            correct: true
+            info: "Nachts ist später als abends."
+        explanation: Die Person darf beim Weitergeben wechseln, die Häufigkeit und die Zeit nicht.
+      - type: single-choice
+        id: abgeschrieben
+        text: |
+          Sami hat gesagt: „Ich fahre am liebsten mit dem Rad zur Schule.“ Welche Fassung ist eine Paraphrase?
+        options:
+          - text: "Sami fährt am liebsten mit dem Rad zur Schule."
+            correct: false
+            info: "Fast alle Wörter sind abgeschrieben, nur „ich“ wurde getauscht."
+          - text: "Sami fährt am liebsten mit dem Bus zur Schule."
+            correct: false
+            info: "Aus dem Rad wird ein Bus: anderer Sinn."
+          - text: "Für den Schulweg mag Sami das Fahrrad am meisten."
+            correct: true
+            info: "Neuer Satzbau und neue Wörter, der Sinn bleibt."
+          - text: "Sami ist jeden Tag mit dem Rad in der Schule."
+            correct: false
+            info: "„Am liebsten“ sagt, was Sami mag, nicht, wie oft Sami fährt."
+        explanation: Eine Paraphrase hat neue Wörter und einen neuen Satzbau, aber denselben Inhalt.
+      - type: open-task
+        id: selbst-umschreiben
+        task: |
+          Jetzt du. Jana sagt: „Ich finde den Schulhof zu klein, aber die neue Sitzecke gefällt mir.“
+
+          Gib das für eine Freundin in einem oder zwei Sätzen mit eigenen Worten wieder.
+        points:
+          - {
+              text: "Beide Teile sind drin: Der Hof ist ihr zu klein, die Sitzecke gefällt ihr.",
+              source: /wiedergeben/sinn-behalten/#regel,
+            }
+          - {
+              text: "Ich habe Wörter und Satzbau verändert, nicht abgeschrieben.",
+              source: /wiedergeben/sinn-behalten/#regel,
+            }
+          - { text: "Ich habe nichts dazugetan und nichts weggelassen.", source: /wiedergeben/sinn-behalten/#regel }
+        solution: |
+          Zum Beispiel: „Jana sagt, dass ihr der Pausenhof nicht groß genug ist. Die neu eingerichtete Ecke zum Sitzen
+          mag sie aber.“

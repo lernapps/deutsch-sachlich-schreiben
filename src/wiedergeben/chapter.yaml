@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fremde Aussagen wiedergeben
+summary: Du gibst mit eigenen Worten wieder, was andere gesagt haben, und man erkennt, dass es von ihnen stammt.
+pages: [das-brauchst-du, sinn-behalten, kennzeichnen, eigene-wiedergabe]
