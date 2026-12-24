@@ -198,3 +198,16 @@ blocks:
             correct: false
             info: "Ein Wunsch in einer Umfrage ist noch kein Plan. Das steht nirgends."
         explanation: Aus Zahlen folgt, was genannt wurde. Was man daraus machen sollte, ist schon eine Meinung.
+      - type: open-task
+        id: umschreiben
+        task: |
+          Jetzt formulierst du selbst. Im Material steht: „Jede Person darf drei Bücher für vier Wochen ausleihen.“
+
+          Jemand schreibt: „Drei Bücher sind viel zu wenig.“ Schreib daraus einen Satz, der in den Artikel darf.
+        points:
+          - { text: "Mein Satz sagt nur, was im Material steht.", source: /material/herkunft/#regel }
+          - { text: "Kein Wort lobt, tadelt oder rät.", source: /material/herkunft/#regel }
+          - { text: "Ich habe mit eigenen Worten formuliert, nicht abgeschrieben.", source: /material/herkunft/#regel }
+        solution: |
+          Zum Beispiel: „In der Bücherei kann man bis zu drei Bücher vier Wochen lang behalten.“ Die Zahlen stimmen, die
+          Wertung „viel zu wenig“ ist weg.

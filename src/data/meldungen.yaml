@@ -1,0 +1,32 @@
+# Texte der kopierten Komponenten Checkliste und ChecklisteAnzeige (aus E10, angepasst: „Checkliste der Sachlichkeit“).
+- { id: chk.liste, text: Checkliste der Sachlichkeit }
+- { id: chk.neu, text: neu }
+- { id: chk.hinweis, text: Woran erkenne ich das? }
+- {
+    id: chk.auftrag,
+    text: "Prüfe den Text mit der Checkliste. Urteile bei jeder Frage und zeige bei „nicht erfüllt“ den Satz.",
+  }
+- { id: chk.plan, text: "Das liegt dazu vor:" }
+- { id: chk.erfuellt, text: erfüllt }
+- { id: chk.nicht-erfuellt, text: nicht erfüllt }
+- { id: chk.stelle.zeigen, text: "Wähle den Satz:" }
+- { id: chk.stelle.text, text: "Stelle: Satz {satz}" }
+- { id: chk.saetze, text: Der Text }
+- { id: chk.satz, text: "Satz {satz}" }
+- {
+    id: chk.unanswered,
+    text: "Entscheide bei jeder Frage: erfüllt oder nicht erfüllt? Wähle bei „nicht erfüllt“ den Satz.",
+  }
+- {
+    id: chk.uebersehen,
+    text: "Bei Frage {nr} stimmt in einem Satz etwas nicht. Lies jeden Satz noch einmal mit dieser Frage. Hinweis: {hinweis}",
+  }
+- {
+    id: chk.zuviel,
+    text: "Bei Frage {nr} stimmt alles. Lies die Sätze noch einmal mit dieser Frage. Hinweis: {hinweis}",
+  }
+- {
+    id: chk.stelle,
+    text: "Frage {nr} ist richtig als „nicht erfüllt“ beurteilt, aber nicht in Satz {satz}. Such den Mangel in einem anderen Satz.",
+  }
+- { id: chk.template, text: "Prüfe den Text mit der Checkliste der Sachlichkeit: {Text}" }

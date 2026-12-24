@@ -1,0 +1,33 @@
+- id: kiosk-artikel
+  auftrag: "Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht."
+  saetze:
+    - {
+        id: thema,
+        platz: 1,
+        text: "An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen.",
+        hinweis: "Zuerst muss man wissen, worum es überhaupt geht.",
+      }
+    - {
+        id: zeit,
+        platz: 2,
+        text: "Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula.",
+        hinweis: "Nach dem Thema kommt, wann und wo man ihn findet. „Er“ braucht den Kiosk davor.",
+      }
+    - {
+        id: angebot,
+        platz: 3,
+        text: "Dort kann man belegte Brötchen kaufen und seit März auch Obst.",
+        hinweis: "„Dort“ braucht den Ort davor.",
+      }
+    - {
+        id: preis,
+        platz: 4,
+        text: "Ein Apfel kostet zum Beispiel 30 Cent.",
+        hinweis: "Das Beispiel gehört zum Obst, also danach.",
+      }
+    - {
+        id: helfen,
+        platz: 5,
+        text: "Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.",
+        hinweis: "Die Einladung zum Mitmachen steht am Schluss: Erst muss man den Kiosk kennen.",
+      }

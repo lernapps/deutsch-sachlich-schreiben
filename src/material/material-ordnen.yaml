@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Erst ordnen, dann schreiben
+description: Du sammelst Angaben aus dem Material unter Teilthemen und legst eine Reihenfolge fest.
+competencies: [informierender-text-aus-material]
+scope: |
+  Bevor du schreibst, ordnest du die Angaben: nach Teilthemen (zum Beispiel wann und wo, was es gibt, wer mitmacht),
+  nicht nach den Zetteln, auf denen sie stehen. Der Text beginnt mit dem, worum es geht, dann folgen die Teilthemen,
+  am Schluss steht, was die Lesenden tun können.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zettelchaos
+    blocks:
+      - type: text
+        text: |
+          Du sollst neue fünfte Klassen über den Schulkiosk informieren. Dein Material sind drei Zettel: ein Aushang, eine
+          Mail der Klasse 9b und eine Notiz aus dem Sekretariat. Auf jedem steht ein bisschen von allem.
+      - type: single-choice
+        id: zettel-abschreiben
+        text: Was passiert, wenn du die Zettel einfach nacheinander abschreibst?
+        options:
+          - text: "Gleiches steht an mehreren Stellen, und man findet es schlecht."
+            correct: true
+            info: "Die Zettel sind nach Absendern sortiert, nicht nach dem, was die Lesenden wissen wollen."
+          - text: "Der Text wird sachlicher, weil nichts dazukommt."
+            correct: false
+            info: "Sachlich ist er vielleicht, aber die Ordnung hängt dann am Zufall der Zettel."
+          - text: "Der Text wird kürzer als beim Ordnen."
+            correct: false
+            info: "Doppelte Angaben bleiben doppelt. Kürzer wird er eher nicht."
+          - text: "Die Lesenden sehen dann, wer was gesagt hat, und das ist ihnen wichtig."
+            correct: false
+            info: "Neue Kinder wollen wissen, wann der Kiosk offen ist, nicht von welchem Zettel das stammt."
+        explanation: "Ordne nach dem, was die Lesenden wissen wollen, nicht nach den Zetteln."
+  - type: section
+    id: regel
+    title: Ordnen nach Teilthemen
+    blocks:
+      - type: definition
+        term: Teilthema
+        explanation: |
+          Ein Teilthema fasst die Angaben zusammen, die eine Frage der Lesenden beantworten, zum Beispiel „Wann und wo?“.
+      - type: table
+        caption: So gehst du vor
+        header: ["Schritt", "Beim Schulkiosk"]
+        rows:
+          - ["1. Alles Wichtige markieren", "Zeiten, Ort, Angebot, Preise, Verkaufende"]
+          - ["2. Nach Teilthemen bündeln", "Wann und wo · Was es gibt · Wer mitmacht"]
+          - ["3. Reihenfolge festlegen", "Worum geht es? Dann die Teilthemen, am Schluss: So machst du mit"]
+  - type: section
+    id: uebung
+    title: Sortieren und ordnen
+    blocks:
+      - type: vue-component
+        id: karten-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-material }
+          auswahl: schulkiosk
+          anzahl: 6
+          texte:
+            karte: "Zu welchem Teilthema gehört die Angabe?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jede Karte einem Teilthema zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { melden: team, preis: angebot, ort: zeit, tage: zeit, broetchen: angebot, hilfe: team },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { melden: angebot, preis: angebot, ort: zeit, tage: zeit, broetchen: angebot, hilfe: team },
+              }
+      - type: vue-component
+        id: saetze-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen-material }
+          auswahl: kiosk-artikel
+          texte:
+            frage: "Ordne die Sätze."
+            hoch: "nach oben"
+            runter: "nach unten"
+            falsch: "Schau auf „{karte}“: {hinweis}"
+            unbeantwortet: "Ordne die Sätze."
+        examples:
+          accepted:
+            - { seed: 1, answer: [thema, zeit, angebot, preis, helfen] }
+          rejected:
+            - { seed: 1, answer: [helfen, zeit, preis, angebot, thema] }
+      - type: single-choice
+        id: ueberschrift-waehlen
+        text: |
+          Zu einem Abschnitt gehören: „zwei Bretter mit Spielen“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche
+          Zwischenüberschrift passt?
+        options:
+          - text: "Was man ausleihen kann"
+            correct: true
+            info: "Alle drei sind Dinge, die man ausleihen und benutzen kann."
+          - text: "Die tollsten Spiele der Schule"
+            correct: false
+            info: "„Tollsten“ ist eine Wertung, und Bälle sind nicht nur Spiele."
+          - text: "Seit wann es die Ausleihe gibt"
+            correct: false
+            info: "Darüber steht in den drei Angaben nichts."
+          - text: "Bretter"
+            correct: false
+            info: "Das nennt nur eine Angabe, nicht alle drei."
+        explanation: "Eine Zwischenüberschrift nennt das Gemeinsame aller Angaben darunter, ohne zu werten."
+      - type: single-choice
+        id: doppelte-angabe
+        text: |
+          Der Aushang sagt: „Geöffnet montags bis donnerstags.“ Die Mail sagt: „Wir verkaufen von Montag bis Donnerstag.“
+          Was machst du?
+        options:
+          - text: "Ich nenne die Tage einmal, im Abschnitt „Wann und wo“."
+            correct: true
+            info: "Gleiche Angaben bündelst du, jede kommt einmal vor."
+          - text: "Ich nenne beide Sätze, damit nichts verloren geht."
+            correct: false
+            info: "Es geht nichts verloren, es steht nur doppelt da."
+          - text: "Ich lasse die Tage weg, weil sich zwei Zettel überschneiden."
+            correct: false
+            info: "Gerade weil beide dasselbe sagen, ist die Angabe gesichert. Sie gehört in den Text."
+          - text: "Ich schreibe „laut Aushang und laut Mail“ vor jede Angabe."
+            correct: false
+            info: "Die Lesenden brauchen die Zeiten, nicht die Zettel."
+        explanation: "Jede Angabe kommt einmal vor, im passenden Teilthema."
+      - type: multiple-choice
+        id: wann-wo
+        text: Welche Angaben gehören in den Abschnitt „Wann und wo“?
+        options:
+          - text: "Der Kiosk steht neben dem Eingang zur Aula."
+            correct: true
+            info: "Ein Ort: wo."
+          - text: "Verkauft wird bis zum Ende der ersten großen Pause."
+            correct: true
+            info: "Eine Zeit: wann. Das Wort „verkauft“ ändert daran nichts."
+          - text: "Seit März gibt es auch Obst."
+            correct: false
+            info: "„Seit März“ klingt nach Zeit, aber der Satz sagt, was es gibt."
+          - text: "Frau Aydın besorgt die Brötchen."
+            correct: false
+            info: "Der Satz nennt, wer mitmacht."
+        explanation: Entscheide nach der Frage, die der Satz beantwortet, nicht nach einem einzelnen Wort.

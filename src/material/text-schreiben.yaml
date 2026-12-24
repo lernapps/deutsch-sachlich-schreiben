@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Du schreibst aus Material
+description: Plane, prüfe mit der Checkliste und schreib deinen eigenen informierenden Text.
+competencies: [informierender-text-aus-material]
+scope: |
+  Du schreibst aus drei Materialien einen informierenden Text und prüfst ihn mit der Checkliste der Sachlichkeit.
+  Dritte Frage: Stammt jede Information aus der Vorlage, und ist sie richtig wiedergegeben?
+blocks:
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: |
+          Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Ordne die Schritte
+          für den informierenden Text den Stationen zu.
+      - type: vue-component
+        id: fahrplan-material
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-material }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ gehört zu Station {nr}, {name}: {frage}"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { seed: 1, answer: { leser: 1, gruppen: 2, markieren: 2, eigen: 3, meinung: 4 } }
+          rejected:
+            - { seed: 1, answer: { leser: 2, gruppen: 2, markieren: 2, eigen: 3, meinung: 4 } }
+  - type: section
+    id: regel
+    title: Die dritte Frage
+    blocks:
+      - type: text
+        text: |
+          Deine Checkliste der Sachlichkeit bekommt eine neue Frage: Stammt jede Information aus der Vorlage, und gibst du
+          sie richtig wieder? Zahlen, Tage, Orte und Namen liest du am Material nach.
+      - type: vue-component
+        id: liste-3
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 3
+          texte: { data: meldungen }
+        nojs: |
+          Die dritte Frage: Stammt jede Information aus der Vorlage, und ist sie richtig wiedergegeben?
+      - type: vue-component
+        id: text-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-material }
+          bisKapitel: 3
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { ton: { urteil: nicht-erfuellt, stelle: 1 }, material: { urteil: erfuellt } } }
+          rejected:
+            - { seed: 1, answer: { ton: { urteil: erfuellt }, material: { urteil: erfuellt } } }
+      - type: single-choice
+        id: ohne-beleg
+        text: |
+          Dein Text sagt: „Die AG hat 15 Mitglieder.“ Im Material findest du die Zahl nirgends. Was tust du?
+        options:
+          - text: "Ich streiche den Satz oder frage bei der AG nach."
+            correct: true
+            info: "Ohne Beleg kommt die Zahl nicht in den Text."
+          - text: "Ich schreibe „ungefähr 15“, dann stimmt es eher."
+            correct: false
+            info: "„Ungefähr“ macht eine erfundene Zahl nicht belegt."
+          - text: "Ich lasse sie, weil ich die AG kenne und es glaube."
+            correct: false
+            info: "Was du weißt, steht nicht im Material. Der Text soll das Material wiedergeben."
+          - text: "Ich setze den Satz ans Ende, dort fällt er weniger auf."
+            correct: false
+            info: "Der Ort im Text ändert nichts daran, dass der Beleg fehlt."
+        explanation: "Was nicht in der Vorlage steht, kommt nicht in den Text."
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Für die Schülerzeitung informierst du die neuen fünften Klassen über die Schulbücherei.
+
+          **Material 1 (Aushang):** Die Schulbücherei im Erdgeschoss ist montags bis freitags in der ersten großen Pause
+          offen. Jede Person darf drei Bücher für vier Wochen ausleihen.
+
+          **Material 2 (Mail der Bibliothekarin):** Seit September gibt es eine Leseecke mit Sitzsäcken. Wer ein Buch
+          wünscht, schreibt es in das Wunschbuch an der Theke.
+
+          **Material 3 (Umfrage, 60 Befragte):** Am liebsten lesen: Krimis 24, Fantasy 21, Sachbücher 15.
+      - type: open-task
+        id: eigener-artikel
+        task: |
+          Schreib einen informierenden Text von sechs bis neun Sätzen mit einer Überschrift. Plane zuerst, dann schreib,
+          dann prüf ihn mit der Checkliste.
+        points:
+          - {
+              text: "Ich habe zuerst gesagt, worum es geht, und die Angaben nach Teilthemen geordnet.",
+              source: /material/material-ordnen/#regel,
+            }
+          - {
+              text: "Jede Angabe steht im Material, und Zahlen, Tage und Orte stimmen.",
+              source: /material/herkunft/#regel,
+            }
+          - { text: "Ich habe mit eigenen Worten formuliert und nichts bewertet.", source: /material/herkunft/#regel }
+          - {
+              text: "Der Text passt zu den neuen fünften Klassen: Er erklärt, was sie tun können.",
+              source: /material/material-ordnen/#regel,
+            }
+        solution: |
+          **Die Schulbücherei stellt sich vor.** Im Erdgeschoss findet ihr unsere Schulbücherei. Sie ist montags bis freitags
+          in der ersten großen Pause geöffnet. Ihr dürft drei Bücher für vier Wochen ausleihen. Seit September gibt es auch
+          eine Leseecke mit Sitzsäcken. Wenn euch ein Buch fehlt, tragt euren Wunsch in das Wunschbuch an der Theke ein. In
+          einer Umfrage unter 60 Befragten wurden Krimis am häufigsten genannt (24-mal), danach Fantasy (21-mal).

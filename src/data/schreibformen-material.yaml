@@ -1,0 +1,24 @@
+- id: material
+  name: Informierender Text aus Material
+  checkliste: [Stammt jede Information aus der Vorlage?, Ist alles richtig wiedergegeben?]
+  auftraege:
+    - {
+        id: kiosk,
+        anlass: "Die Schule bekommt neue fünfte Klassen.",
+        adressat: "neue Kinder an der Schule",
+        schreibform: Informierender Text,
+      }
+  karten:
+    - { id: leser, text: "Ich überlege, wer den Text liest und was er schon weiß.", stationen: [1] }
+    - { id: ziel, text: "Ich lege fest, worüber der Text informieren soll.", stationen: [1] }
+    - { id: markieren, text: "Ich markiere im Material, was für diese Leser wichtig ist.", stationen: [2] }
+    - { id: gruppen, text: "Ich ordne die Angaben nach Teilthemen.", stationen: [2] }
+    - { id: reihenfolge, text: "Ich lege die Reihenfolge der Abschnitte fest.", stationen: [2] }
+    - { id: eigen, text: "Ich formuliere die Angaben mit eigenen Worten.", stationen: [3] }
+    - {
+        id: ueberschrift,
+        text: "Ich schreibe eine Überschrift und zu jedem Teilthema einen Abschnitt.",
+        stationen: [3],
+      }
+    - { id: belege, text: "Ich suche zu jedem Satz die Stelle im Material.", stationen: [4] }
+    - { id: meinung, text: "Ich streiche Wörter, die loben oder tadeln.", stationen: [4] }
