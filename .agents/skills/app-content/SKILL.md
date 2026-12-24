@@ -41,6 +41,8 @@ erklären und als `definition` ins Glossar. Einfache Sprache.
 
 - Eine Frage (`single-choice`, `multiple-choice`, `matching`) je Seite als Pflichtübung; vier Optionen, plausible
   Ablenker aus demselben Satz oder Text, Position der richtigen Option wechselt.
+- `Checkliste` mit `alle: true` (in `brief-pruefen`): 0, 1 oder 2 Mängel, das Kind zeigt alle. Sonst immer 1 oder 2,
+  je Frage höchstens einer: Eine Übung mit nur einer Frage braucht `alle`.
 - Komponenten mit generierten Aufgaben: `Materialpruefer`, `Bildraster`, `Wiedergabe`, `Basissatz`, `Checkliste`,
   `Schreibfahrplan`, `Sortieren`, `Ordnen`, `MarkingExercise` (Text in `src/texts/`). Daten in `src/data/`, je Kapitel
   eigene Dateien (`checktexte-<kapitel>.yaml`, `sortieren-<kapitel>.yaml`, `ordnen-`, `schreibformen-`); dazu
@@ -66,7 +68,7 @@ gemeinfrei, alte Schreibung behutsam modernisiert, ohne Wörter zu ändern.
 
 Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`, eine Frage in
 `src/data/checkfragen.yaml`, Runden in den Datendateien, 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment`
-sagt (je Kapitel vier: zwei je Schritt, die übrigen Seiten erscheinen als „Nicht abgefragt“), dann
+sagt (jede Inhaltsseite bekommt mindestens eine Frage; die Recap-Seiten nicht), dann
 `npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes

@@ -1,4 +1,6 @@
-// Kopie in lernapps/deutsch-sachlich-schreiben (E20) aus deutsch-schreiben-planen-beschreiben (work, Commit 006c1c7), Code unverändert: src/components/Checkliste.ts.
+// Kopie in lernapps/deutsch-sachlich-schreiben (E20) aus deutsch-schreiben-planen-beschreiben (work, Commit 006c1c7), src/components/Checkliste.ts.
+// Erweiterung dieser App (E20), Schalter `alle`: Eine Aufgabe hat 0, 1 oder 2 Mängel, auch zweimal zur selben Frage,
+// und bei „nicht erfüllt“ zeigt das Kind alle betroffenen Sätze. Ohne `alle` ist alles wie zuvor.
 // K-02 Wachsende Checkliste. Kopie in lernapps/deutsch-schreiben-planen-beschreiben aus deutsch-satzzeichen (work,
 // Commit 4377148); zuerst gebaut in lernapps/deutsch-satzzeichen (src/components/Checkliste.ts), nach
 // docs/konzepte/K-02-checkliste.md im Branch konzepte/deutsch von lernapps/app-templates.
@@ -40,6 +42,7 @@ export interface PropsCheckliste {
   bisKapitel: number;
   auswahl?: string | undefined;
   texte: { id: string; text: string }[];
+  alle?: boolean | undefined;
 }
 
 export interface Mangel {
@@ -55,8 +58,13 @@ export interface Aufgabe {
   maengel: Mangel[];
   /** Fragen mit Sätzen, bei denen jedes Urteil gilt. */
   offen: Mangel[];
+  alle?: boolean | undefined;
 }
-export type Urteil = { urteil: "erfuellt" | "nicht-erfuellt"; stelle?: number | undefined };
+export type Urteil = {
+  urteil: "erfuellt" | "nicht-erfuellt";
+  stelle?: number | undefined;
+  stellen?: number[] | undefined;
+};
 export type Antwort = Record<string, Urteil>;
 
 export function generate(seed: number, d: PropsCheckliste): Aufgabe {
@@ -69,7 +77,7 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
   const vorlagen = nur.length === 0 ? d.vorlagen : d.vorlagen.filter((v) => nur.includes(v.id));
   const vorlage = vorlagen[ganz(vorlagen.length)] as Vorlage;
   const fragen = d.fragen.filter((f) => f.kapitel <= d.bisKapitel && vorlage.fragen.includes(f.id));
-  const wieviele = 1 + ganz(2);
+  const wieviele = d.alle ? ganz(3) : 1 + ganz(2);
   let frei = vorlage.maengel.filter((m) => fragen.some((f) => f.id === m.frage));
   const gewaehlt: Mangelstelle[] = [];
   while (gewaehlt.length < wieviele && frei.length > 0) {
@@ -79,7 +87,7 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     const passend = frei.filter((m) => m.frage === id);
     const m = passend[ganz(passend.length)] as Mangelstelle;
     gewaehlt.push(m);
-    frei = frei.filter((x) => x.frage !== m.frage && x.satz !== m.satz);
+    frei = frei.filter((x) => (d.alle || x.frage !== m.frage) && x.satz !== m.satz);
   }
   // Ersetzen und Einfügen nach der Stelle im guten Text; die Nummern folgen dem fertigen Text.
   const teile = vorlage.saetze.flatMap((satz, i) => {
@@ -94,6 +102,7 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
   const stelle = (m: Mangelstelle) => teile.findIndex((x) => x.mangel === m) + 1;
   return {
     modus: "pruefen",
+    alle: d.alle,
     auftrag: vorlage.auftrag,
     plan: vorlage.plan,
     saetze: teile.map((x) => x.text),
@@ -109,12 +118,26 @@ const strittig = (task: Aufgabe, frage: string, u: Urteil) =>
   u.urteil === "nicht-erfuellt" && task.offen.some((m) => m.frage === frage && m.satz === u.stelle);
 const stellenVon = (task: Aufgabe, frage: string) => task.maengel.filter((m) => m.frage === frage).map((m) => m.satz);
 
+/** Die gezeigten Sätze eines Urteils. */
+const gezeigt = (u: Urteil) => u.stellen ?? (typeof u.stelle === "number" ? [u.stelle] : []);
+/** Mit `alle`: genau die Sätze mit Mangel; sonst: einer davon. */
+const trifft = (task: Aufgabe, u: Urteil, stellen: number[]) => {
+  const hat = gezeigt(u);
+  return task.alle
+    ? hat.length === stellen.length && stellen.every((s) => hat.includes(s))
+    : stellen.includes(u.stelle ?? -1);
+};
+
 const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
   typeof answer === "object" &&
   answer !== null &&
   task.fragen.every((f) => {
     const u = (answer as Antwort)[f.id];
-    return !!u && (u.urteil === "erfuellt" || (u.urteil === "nicht-erfuellt" && typeof u.stelle === "number"));
+    return (
+      !!u &&
+      (u.urteil === "erfuellt" ||
+        (u.urteil === "nicht-erfuellt" && (task.alle ? gezeigt(u).length > 0 : typeof u.stelle === "number")))
+    );
   });
 
 export function check(task: Aufgabe, answer: Antwort | undefined): boolean {
@@ -124,15 +147,16 @@ export function check(task: Aufgabe, answer: Antwort | undefined): boolean {
     const u = answer[f.id] as Urteil;
     if (strittig(task, f.id, u)) return true;
     if (stellen.length === 0) return u.urteil === "erfuellt";
-    return u.urteil === "nicht-erfuellt" && stellen.includes(u.stelle ?? -1);
+    return u.urteil === "nicht-erfuellt" && trifft(task, u, stellen);
   });
 }
 
 export const solution = (task: Aufgabe): Antwort =>
   Object.fromEntries(
     task.fragen.map((f) => {
-      const s = stellenVon(task, f.id)[0];
-      return [f.id, s === undefined ? { urteil: "erfuellt" } : { urteil: "nicht-erfuellt", stelle: s }];
+      const s = stellenVon(task, f.id);
+      if (s.length === 0) return [f.id, { urteil: "erfuellt" }];
+      return [f.id, task.alle ? { urteil: "nicht-erfuellt", stellen: s } : { urteil: "nicht-erfuellt", stelle: s[0] }];
     }),
   ) as Antwort;
 
@@ -141,6 +165,8 @@ export function wrong(task: Aufgabe): Antwort {
   const a = solution(task);
   const f = task.fragen.find((x) => stellenVon(task, x.id).length > 0);
   if (f) a[f.id] = { urteil: "erfuellt" };
+  // Fehlerfreier Text: Die typische falsche Antwort findet trotzdem etwas.
+  else if (task.alle && task.fragen[0]) a[task.fragen[0].id] = { urteil: "nicht-erfuellt", stellen: [1] };
   return a;
 }
 
@@ -156,7 +182,12 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: PropsCheck
     if (strittig(task, f.id, u)) continue;
     if (stellen.length === 0 && u.urteil === "nicht-erfuellt") return text(d, "chk.zuviel", werte);
     if (stellen.length > 0 && u.urteil === "erfuellt") return text(d, "chk.uebersehen", werte);
-    if (stellen.length > 0 && !stellen.includes(u.stelle ?? -1)) return text(d, "chk.stelle", werte);
+    if (stellen.length > 0 && !trifft(task, u, stellen)) {
+      if (!task.alle) return text(d, "chk.stelle", werte);
+      const falsch = gezeigt(u).find((s) => !stellen.includes(s));
+      if (falsch === undefined) return text(d, "chk.fehlt", werte);
+      return text(d, "chk.stelle.falsch", { ...werte, satz: String(falsch) });
+    }
   }
   return undefined;
 }
@@ -186,12 +217,12 @@ export const show = (answer: Antwort, task: Aufgabe, _d?: PropsCheckliste, _lang
   task.fragen
     .map((f) => {
       const u = answer[f.id];
-      return `Frage ${f.nr}: ${u?.urteil === "nicht-erfuellt" ? `nicht erfüllt, Satz ${u.stelle ?? "?"}` : "erfüllt"}`;
+      return `Frage ${f.nr}: ${u?.urteil === "nicht-erfuellt" ? `nicht erfüllt, Satz ${gezeigt(u).join(" und ") || "?"}` : "erfüllt"}`;
     })
     .join("; ");
 
 export const about = {
-  task: "Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.",
+  task: "Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.",
   answer: "Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes.",
   correct:
     "Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.",
@@ -212,13 +243,21 @@ export function mistakes(task: Aufgabe, _d?: PropsCheckliste): (Antwort | undefi
   const uebersehen = wrong(task);
   const g = task.fragen.find((x) => stellenVon(task, x.id).length === 0);
   let zuviel: Antwort | undefined;
-  if (g) zuviel = { ...solution(task), [g.id]: { urteil: "nicht-erfuellt", stelle: 1 } };
+  if (g)
+    zuviel = {
+      ...solution(task),
+      [g.id]: { urteil: "nicht-erfuellt", ...(task.alle ? { stellen: [1] } : { stelle: 1 }) },
+    };
   const f = task.fragen.find((x) => stellenVon(task, x.id).length > 0);
   let stelle: Antwort | undefined;
   if (f) {
     const richtig = stellenVon(task, f.id);
     const andere = task.saetze.map((_, i) => i + 1).find((s) => !richtig.includes(s));
-    if (andere) stelle = { ...solution(task), [f.id]: { urteil: "nicht-erfuellt", stelle: andere } };
+    if (andere)
+      stelle = {
+        ...solution(task),
+        [f.id]: { urteil: "nicht-erfuellt", ...(task.alle ? { stellen: [andere] } : { stelle: andere }) },
+      };
   }
   return [uebersehen, zuviel, stelle];
 }

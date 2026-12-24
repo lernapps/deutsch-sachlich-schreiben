@@ -1,4 +1,5 @@
-<!-- Kopie in lernapps/deutsch-sachlich-schreiben (E20) aus deutsch-schreiben-planen-beschreiben (work, Commit 006c1c7), Code unverändert: src/components/Checkliste.vue. -->
+<!-- Kopie in lernapps/deutsch-sachlich-schreiben (E20) aus deutsch-schreiben-planen-beschreiben (work, Commit 006c1c7), src/components/Checkliste.vue.
+Erweiterung dieser App (E20): Schalter `alle`, siehe Checkliste.ts. -->
 <!-- K-02 Wachsende Checkliste. Kopie in lernapps/deutsch-schreiben-planen-beschreiben aus deutsch-satzzeichen (work,
 Commit 4377148); zuerst gebaut in lernapps/deutsch-satzzeichen (src/components/Checkliste.vue) nach
 docs/konzepte/K-02-checkliste.md im Branch konzepte/deutsch von lernapps/app-templates. Erweiterung dieser App (E10):
@@ -28,6 +29,8 @@ const props = defineProps<{
   texte: { id: string; text: string }[];
   /** Die Aufgabennummer, die der Explainer gibt. */
   seed: number;
+  /** Ob das Kind bei „nicht erfüllt“ alle betroffenen Sätze zeigen muss; dann auch 0 oder 2 Mängel. */
+  alle?: boolean;
   /** Ob der Explainer die Antwort geprüft hat. */
   checked: boolean;
 }>();
@@ -41,21 +44,31 @@ const urteile = ref<Record<string, Urteil>>({});
 function melde(): void {
   const alle = task.value.fragen.every((f) => {
     const u = urteile.value[f.id];
-    return !!u && (u.urteil === "erfuellt" || typeof u.stelle === "number");
+    return !!u && (u.urteil === "erfuellt" || (props.alle ? !!u.stellen?.length : typeof u.stelle === "number"));
   });
   emit("answer", alle ? { ...urteile.value } : undefined);
 }
 function waehle(id: string, urteil: "erfuellt" | "nicht-erfuellt"): void {
   urteile.value = {
     ...urteile.value,
-    [id]: urteil === "erfuellt" ? { urteil } : { urteil, stelle: urteile.value[id]?.stelle },
+    [id]:
+      urteil === "erfuellt"
+        ? { urteil }
+        : { urteil, stelle: urteile.value[id]?.stelle, stellen: urteile.value[id]?.stellen },
   };
   melde();
 }
 function zeige(id: string, satz: number): void {
-  urteile.value = { ...urteile.value, [id]: { urteil: "nicht-erfuellt", stelle: satz } };
+  const alt = urteile.value[id]?.stellen ?? [];
+  const stellen = alt.includes(satz) ? alt.filter((s) => s !== satz) : [...alt, satz].sort((a, b) => a - b);
+  urteile.value = {
+    ...urteile.value,
+    [id]: props.alle ? { urteil: "nicht-erfuellt", stellen } : { urteil: "nicht-erfuellt", stelle: satz },
+  };
   melde();
 }
+const ist = (id: string, satz: number) =>
+  props.alle ? !!urteile.value[id]?.stellen?.includes(satz) : urteile.value[id]?.stelle === satz;
 // Nur eine neue Aufgabennummer setzt die Eingaben zurück: Ein neu berechnetes `task` (etwa weil die Runtime Props neu
 // übergibt) darf die Wahl des Kindes nicht löschen.
 watch(
@@ -102,22 +115,23 @@ watch(
         </label>
       </div>
       <div v-if="urteile[f.id]?.urteil === 'nicht-erfuellt'" class="cl-stelle">
-        <span>{{ t("chk.stelle.zeigen") }}</span>
+        <span>{{ t(alle ? "chk.stellen.zeigen" : "chk.stelle.zeigen") }}</span>
         <button
           v-for="(s, i) in task.saetze"
           :key="i"
           type="button"
           class="cl-knopf"
-          :class="{ 'cl-gewaehlt': urteile[f.id]?.stelle === i + 1 }"
-          :aria-pressed="urteile[f.id]?.stelle === i + 1"
+          :class="{ 'cl-gewaehlt': ist(f.id, i + 1) }"
+          :aria-pressed="ist(f.id, i + 1)"
           :aria-label="`${t('chk.satz', { satz: String(i + 1) })}: ${s}`"
           @click="zeige(f.id, i + 1)"
         >
-          <span v-if="urteile[f.id]?.stelle === i + 1" aria-hidden="true">➜ </span
-          >{{ t("chk.satz", { satz: String(i + 1) }) }}
+          <span v-if="ist(f.id, i + 1)" aria-hidden="true">➜ </span>{{ t("chk.satz", { satz: String(i + 1) }) }}
         </button>
-        <p v-if="urteile[f.id]?.stelle" class="cl-text">
-          {{ t("chk.stelle.text", { satz: String(urteile[f.id]?.stelle ?? "") }) }}
+        <p v-if="urteile[f.id]?.stelle || urteile[f.id]?.stellen?.length" class="cl-text">
+          {{
+            t("chk.stelle.text", { satz: urteile[f.id]?.stellen?.join(", ") ?? String(urteile[f.id]?.stelle ?? "") })
+          }}
         </p>
       </div>
     </fieldset>

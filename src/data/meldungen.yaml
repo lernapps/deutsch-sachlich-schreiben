@@ -10,6 +10,12 @@
 - { id: chk.erfuellt, text: erfüllt }
 - { id: chk.nicht-erfuellt, text: nicht erfüllt }
 - { id: chk.stelle.zeigen, text: "Wähle den Satz:" }
+- { id: chk.stellen.zeigen, text: "Wähle alle Sätze, die nicht passen:" }
+- {
+    id: chk.fehlt,
+    text: "Bei Frage {nr} hast du richtig gewählt, aber noch nicht alles: Ein weiterer Satz passt nicht.",
+  }
+- { id: chk.stelle.falsch, text: "Bei Frage {nr} passt Satz {satz}. Nimm ihn heraus und lies die anderen noch einmal." }
 - { id: chk.stelle.text, text: "Stelle: Satz {satz}" }
 - { id: chk.saetze, text: Der Text }
 - { id: chk.satz, text: "Satz {satz}" }

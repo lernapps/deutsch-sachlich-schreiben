@@ -35,3 +35,22 @@ test("Mustertexte: jeder Mangel trifft eine geprüfte Frage; Lösung richtig, fa
     }
   }
 });
+
+test("mit `alle`: 0, 1 und 2 Mängel; nur genau die betroffenen Sätze zählen", () => {
+  const vorlagen = parse(dateien["../data/checktexte-brief.yaml"] as string) as PropsCheckliste["vorlagen"];
+  const d: PropsCheckliste = { fragen, vorlagen, bisKapitel: 1, texte, alle: true };
+  const zahlen = new Set<number>();
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, d);
+    zahlen.add(task.maengel.length);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    expect(reason(task, wrong(task), d)).toBeDefined();
+    if (task.maengel.length === 2) {
+      const eins = { ton: { urteil: "nicht-erfuellt" as const, stellen: [task.maengel[0]!.satz] } };
+      expect(check(task, eins)).toBe(false);
+      expect(reason(task, eins, d)).toContain("weiterer Satz");
+    }
+  }
+  expect([...zahlen].sort((a, b) => a - b)).toEqual([0, 1, 2]);
+});

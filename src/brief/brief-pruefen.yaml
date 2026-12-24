@@ -69,6 +69,9 @@ blocks:
     id: uebung
     title: Finde den falschen Ton
     blocks:
+      - type: text
+        text: |
+          Lies jeden Satz. In der E-Mail können zwei Sätze nicht zum Ton passen, einer oder auch keiner.
       - type: vue-component
         id: ton-pruefen
         component: Checkliste
@@ -76,12 +79,15 @@ blocks:
           fragen: { data: checkfragen }
           vorlagen: { data: checktexte-brief }
           bisKapitel: 1
+          alle: true
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { ton: { urteil: nicht-erfuellt, stelle: 2 } } }
-          rejected:
             - { seed: 1, answer: { ton: { urteil: erfuellt } } }
+            - { seed: 3, answer: { ton: { urteil: nicht-erfuellt, stellen: [1, 4] } } }
+          rejected:
+            - { seed: 1, answer: { ton: { urteil: nicht-erfuellt, stellen: [1] } } }
+            - { seed: 3, answer: { ton: { urteil: nicht-erfuellt, stellen: [1] } } }
       - type: multiple-choice
         id: passt-nicht
         text: |
