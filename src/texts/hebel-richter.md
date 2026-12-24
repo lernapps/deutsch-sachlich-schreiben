@@ -2,7 +2,7 @@
 title: Der kluge Richter
 author: Johann Peter Hebel
 year: 1811
-source: https://de.wikisource.org/wiki/Der_kluge_Richter
+source: https://www.digitale-sammlungen.de/de/view/bsb11940338?page=72
 licence: gemeinfrei
 ---
 

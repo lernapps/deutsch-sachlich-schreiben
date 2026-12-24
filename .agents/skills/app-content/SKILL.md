@@ -59,7 +59,9 @@ Nachweis am Bild. Jede Figur hat `alt` und Bildunterschrift; die Figur einer Auf
 ## Sources
 
 Bilder: Bruegel „Die Jäger im Schnee“ und Friedrich „Wanderer über dem Nebelmeer“ (Wikimedia Commons, gemeinfrei).
-Texte: Hebel „Der kluge Richter“ (1811), Grimm „Der alte Großvater und der Enkel“ (1857), beide Wikisource.
+Texte: Hebel „Der kluge Richter“ (1811), Grimm „Der alte Großvater und der Enkel“ (1857, Wikisource). Hebel: Wortlaut nach Wikisource, am Scan der Erstausgabe
+(Tübingen: Cotta 1811, S. 58 bis 60, MDZ bsb11940338) nur an „Versicherung geben“ korrigiert; „Taler“ statt „Thlr.“,
+Absätze und heutige Schreibung sind nicht aus dem Druck.
 Lernlandkarte; Amtliches Regelwerk des Rats für deutsche Rechtschreibung; für die Briefform frei zugängliche
 Darstellungen (DIN 5008 ungeprüft, keine Maße); Tatsachen in Sachtexten nur mit geprüfter Quelle. Literarische Texte
 gemeinfrei, alte Schreibung behutsam modernisiert, ohne Wörter zu ändern.
