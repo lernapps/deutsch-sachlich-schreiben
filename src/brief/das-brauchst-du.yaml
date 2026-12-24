@@ -2,6 +2,8 @@
 title: Das brauchst du hier
 description: Schreibziel und Adressat kurz wiederholt, mit dem Schreibfahrplan.
 recap: deutsch/schreibziel-und-adressat
+recapTitles:
+  deutsch/schreibziel-und-adressat: Schreibziel und Adressat
 scope: |
   Wiederholung: Vor dem Schreiben klärst du, für wen und wozu du schreibst, und richtest den Text danach aus. Das ist
   Station 1 des Schreibfahrplans.
