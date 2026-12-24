@@ -60,7 +60,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Woher stammt der Satz?“ · Aufgaben A1, A2
 - „Erst ordnen, dann schreiben“ · Aufgaben A3, A4
-- „Du schreibst aus Material“ · nicht abgefragt
+- „Du schreibst aus Material“ · Aufgaben A5
 
 ### Kapitel „Fremde Aussagen wiedergeben“
 
@@ -85,3 +85,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe saetze-am-diagramm der Seite „Woher stammt der Satz?“
 - A3: Aufgabe karten-sortieren der Seite „Erst ordnen, dann schreiben“
 - A4: Aufgabe saetze-ordnen der Seite „Erst ordnen, dann schreiben“
+- A5: Aufgabe text-pruefen der Seite „Du schreibst aus Material“

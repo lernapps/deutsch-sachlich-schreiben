@@ -75,13 +75,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Der erste Satz“ · Aufgaben A1, A2
-- „Was passiert?“ · nicht abgefragt
-- „Das gehört nicht hinein“ · Aufgaben A3, A4
-- „Deine Inhaltsangabe“ · nicht abgefragt
+- „Was passiert?“ · Aufgaben A3
+- „Das gehört nicht hinein“ · Aufgaben A4, A5
+- „Deine Inhaltsangabe“ · Aufgaben A6
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe basissatz-bauen der Seite „Der erste Satz“
 - A2: Aufgabe basissatz-pruefen der Seite „Der erste Satz“
-- A3: Aufgabe richter-sortieren der Seite „Das gehört nicht hinein“
-- A4: Aufgabe perfekt-vorher der Seite „Das gehört nicht hinein“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe richter-markieren der Seite „Was passiert?“
+- A4: Aufgabe richter-sortieren der Seite „Das gehört nicht hinein“
+- A5: Aufgabe perfekt-vorher der Seite „Das gehört nicht hinein“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe schluss-pruefen der Seite „Deine Inhaltsangabe“

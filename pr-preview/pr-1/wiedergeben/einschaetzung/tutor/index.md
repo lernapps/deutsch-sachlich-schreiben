@@ -68,7 +68,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Andere Worte, gleicher Sinn“ · Aufgaben A1, A2
 - „Wer sagt das?“ · Aufgaben A3, A4
-- „Deine eigene Wiedergabe“ · nicht abgefragt
+- „Deine eigene Wiedergabe“ · Aufgaben A5
 
 ### Kapitel „Basissatz und Inhaltsangabe“
 
@@ -85,3 +85,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe veraendernde-woerter der Seite „Andere Worte, gleicher Sinn“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe fassungen-pruefen der Seite „Wer sagt das?“
 - A4: Aufgabe zeichen-sortieren der Seite „Wer sagt das?“
+- A5: Aufgabe bericht-pruefen der Seite „Deine eigene Wiedergabe“

@@ -44,40 +44,40 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Die Teile von Brief und E-Mail“ · Aufgaben A1, A2
 - „Der richtige Ton und die richtige Form“ · Aufgaben A3, A4
-- „Planen, prüfen, schreiben“ · nicht abgefragt
+- „Planen, prüfen, schreiben“ · Aufgaben A5
 
 ### Kapitel „Ein Bild beschreiben“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Wo ist was?“ · Aufgaben A5, A6
-- „Vom Ganzen zum Teil“ · Aufgaben A8
-- „Sehen oder deuten“ · Aufgaben A7
+- „Wo ist was?“ · Aufgaben A6, A7
+- „Vom Ganzen zum Teil“ · Aufgaben A9
+- „Sehen oder deuten“ · Aufgaben A8
 
 ### Kapitel „Informierender Text aus Material“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Woher stammt der Satz?“ · Aufgaben A9, A10
-- „Erst ordnen, dann schreiben“ · Aufgaben A11, A12
-- „Du schreibst aus Material“ · nicht abgefragt
+- „Woher stammt der Satz?“ · Aufgaben A10, A11
+- „Erst ordnen, dann schreiben“ · Aufgaben A12, A13
+- „Du schreibst aus Material“ · Aufgaben A14
 
 ### Kapitel „Fremde Aussagen wiedergeben“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Andere Worte, gleicher Sinn“ · Aufgaben A13, A14
-- „Wer sagt das?“ · Aufgaben A15, A16
-- „Deine eigene Wiedergabe“ · nicht abgefragt
+- „Andere Worte, gleicher Sinn“ · Aufgaben A15, A16
+- „Wer sagt das?“ · Aufgaben A17, A18
+- „Deine eigene Wiedergabe“ · Aufgaben A19
 
 ### Kapitel „Basissatz und Inhaltsangabe“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Der erste Satz“ · Aufgaben A17, A18
-- „Was passiert?“ · nicht abgefragt
-- „Das gehört nicht hinein“ · Aufgaben A19, A20
-- „Deine Inhaltsangabe“ · nicht abgefragt
+- „Der erste Satz“ · Aufgaben A20, A21
+- „Was passiert?“ · Aufgaben A22
+- „Das gehört nicht hinein“ · Aufgaben A23, A24
+- „Deine Inhaltsangabe“ · Aufgaben A25
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -85,19 +85,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe was-fehlt der Seite „Die Teile von Brief und E-Mail“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe ton-sortieren der Seite „Der richtige Ton und die richtige Form“
 - A4: Aufgabe form-sortieren der Seite „Der richtige Ton und die richtige Form“
-- A5: Aufgabe saetze-zum-raster der Seite „Wo ist was?“
-- A6: Aufgabe dinge-verorten der Seite „Wo ist was?“
-- A7: Aufgabe gesehen-oder-gedeutet der Seite „Sehen oder deuten“
-- A8: Aufgabe beschreibung-ordnen der Seite „Vom Ganzen zum Teil“
-- A9: Aufgabe saetze-am-text der Seite „Woher stammt der Satz?“
-- A10: Aufgabe saetze-am-diagramm der Seite „Woher stammt der Satz?“
-- A11: Aufgabe karten-sortieren der Seite „Erst ordnen, dann schreiben“
-- A12: Aufgabe saetze-ordnen der Seite „Erst ordnen, dann schreiben“
-- A13: Aufgabe sinn-sortieren der Seite „Andere Worte, gleicher Sinn“
-- A14: Aufgabe veraendernde-woerter der Seite „Andere Worte, gleicher Sinn“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A15: Aufgabe fassungen-pruefen der Seite „Wer sagt das?“
-- A16: Aufgabe zeichen-sortieren der Seite „Wer sagt das?“
-- A17: Aufgabe basissatz-bauen der Seite „Der erste Satz“
-- A18: Aufgabe basissatz-pruefen der Seite „Der erste Satz“
-- A19: Aufgabe richter-sortieren der Seite „Das gehört nicht hinein“
-- A20: Aufgabe perfekt-vorher der Seite „Das gehört nicht hinein“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe ton-pruefen der Seite „Planen, prüfen, schreiben“
+- A6: Aufgabe saetze-zum-raster der Seite „Wo ist was?“
+- A7: Aufgabe dinge-verorten der Seite „Wo ist was?“
+- A8: Aufgabe gesehen-oder-gedeutet der Seite „Sehen oder deuten“
+- A9: Aufgabe beschreibung-ordnen der Seite „Vom Ganzen zum Teil“
+- A10: Aufgabe saetze-am-text der Seite „Woher stammt der Satz?“
+- A11: Aufgabe saetze-am-diagramm der Seite „Woher stammt der Satz?“
+- A12: Aufgabe karten-sortieren der Seite „Erst ordnen, dann schreiben“
+- A13: Aufgabe saetze-ordnen der Seite „Erst ordnen, dann schreiben“
+- A14: Aufgabe text-pruefen der Seite „Du schreibst aus Material“
+- A15: Aufgabe sinn-sortieren der Seite „Andere Worte, gleicher Sinn“
+- A16: Aufgabe veraendernde-woerter der Seite „Andere Worte, gleicher Sinn“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe fassungen-pruefen der Seite „Wer sagt das?“
+- A18: Aufgabe zeichen-sortieren der Seite „Wer sagt das?“
+- A19: Aufgabe bericht-pruefen der Seite „Deine eigene Wiedergabe“
+- A20: Aufgabe basissatz-bauen der Seite „Der erste Satz“
+- A21: Aufgabe basissatz-pruefen der Seite „Der erste Satz“
+- A22: Aufgabe richter-markieren der Seite „Was passiert?“
+- A23: Aufgabe richter-sortieren der Seite „Das gehört nicht hinein“
+- A24: Aufgabe perfekt-vorher der Seite „Das gehört nicht hinein“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe schluss-pruefen der Seite „Deine Inhaltsangabe“

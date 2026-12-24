@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Die Teile von Brief und E-Mail“ · Aufgaben A1, A2
 - „Der richtige Ton und die richtige Form“ · Aufgaben A3, A4
-- „Planen, prüfen, schreiben“ · nicht abgefragt
+- „Planen, prüfen, schreiben“ · Aufgaben A5
 
 ### Kapitel „Ein Bild beschreiben“
 
@@ -85,3 +85,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe was-fehlt der Seite „Die Teile von Brief und E-Mail“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe ton-sortieren der Seite „Der richtige Ton und die richtige Form“
 - A4: Aufgabe form-sortieren der Seite „Der richtige Ton und die richtige Form“
+- A5: Aufgabe ton-pruefen der Seite „Planen, prüfen, schreiben“
