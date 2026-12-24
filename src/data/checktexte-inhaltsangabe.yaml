@@ -1,0 +1,30 @@
+- id: richter-zusammenfassung
+  auftrag: "Jemand hat „Der kluge Richter“ für die Klasse zusammengefasst."
+  plan: "Geschichte: Ein reicher Mann verliert Geld, verspricht 100 Taler Lohn, ein ehrlicher Finder bringt das Tuch. Der Reiche behauptet, es seien 800 statt 700 Taler gewesen. Beide gehen zum Richter. Der Richter sagt: Dann ist das Geld nicht das des Reichen."
+  fragen: [material, praesens]
+  saetze:
+    - "In Johann Peter Hebels Erzählung „Der kluge Richter“ aus dem Jahr 1811 geht es um Ehrlichkeit und Klugheit."
+    - "Ein reicher Mann verliert Geld und verspricht dem Finder eine Belohnung."
+    - "Ein ehrlicher Mann findet das Tuch und bringt es zurück."
+    - "Der Reiche behauptet, dass Geld fehle, weil er nicht zahlen will."
+    - "Der Richter entscheidet, dass das Geld nicht dem Reichen gehören kann."
+  maengel:
+    - { frage: material, satz: 2, text: "Ein reicher Mann verliert Geld und verspricht dem Finder ein Pferd." }
+    - { frage: material, satz: 4, text: "Der Reiche behauptet, dass das ganze Geld fehle, weil er nicht zahlen will." }
+    - { frage: praesens, satz: 3, text: "Ein ehrlicher Mann fand das Tuch und brachte es zurück." }
+    - { frage: praesens, satz: 4, text: "Leider lügt der gierige Reiche, dass Geld fehle." }
+    - { frage: praesens, satz: 5, text: "Der Richter sagt: „Das Geld gehört nicht dir!“" }
+- id: schluessel-zusammenfassung
+  auftrag: "Jemand hat die Erzählung „Der zweite Schlüssel“ zusammengefasst."
+  plan: "Werkkarte: Erzählung „Der zweite Schlüssel“ von Mira Solt, 2019. Jonas lässt den Hausschlüssel in einen Gully fallen. Ida verrät ihn nicht und sucht mit ihm, bis es dunkel wird."
+  fragen: [material, praesens]
+  saetze:
+    - "In der Erzählung „Der zweite Schlüssel“ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter Geschwistern."
+    - "Jonas lässt den Hausschlüssel in einen Gully fallen."
+    - "Seine Schwester Ida verrät ihn nicht."
+    - "Beide suchen, bis es dunkel wird."
+  maengel:
+    - { frage: material, satz: 2, text: "Jonas lässt den Hausschlüssel in einen Fluss fallen." }
+    - { frage: material, satz: 3, text: "Seine Schwester Ida erzählt es sofort den Eltern." }
+    - { frage: praesens, satz: 2, text: "Jonas ließ den Hausschlüssel in einen Gully fallen." }
+    - { frage: praesens, satz: 4, text: "Superspannend suchen beide, bis es dunkel wird!" }

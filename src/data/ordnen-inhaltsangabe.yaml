@@ -1,0 +1,33 @@
+- id: richter
+  auftrag: "Bring die Handlungsschritte von „Der kluge Richter“ in die Reihenfolge der Geschichte."
+  saetze:
+    - {
+        id: verlust,
+        platz: 1,
+        text: "Ein reicher Mann verliert Geld und verspricht dem Finder eine Belohnung.",
+        hinweis: "Ohne diesen Verlust gäbe es nichts zu finden.",
+      }
+    - {
+        id: fund,
+        platz: 2,
+        text: "Ein ehrlicher Mann bringt ihm das gefundene Geld.",
+        hinweis: "Finden kann man erst, was verloren ging.",
+      }
+    - {
+        id: luege,
+        platz: 3,
+        text: "Der Reiche behauptet, dass Geld fehle, um die Belohnung zu sparen.",
+        hinweis: "Das kann er erst sagen, wenn er das Geld vor sich hat.",
+      }
+    - {
+        id: gericht,
+        platz: 4,
+        text: "Vor dem Richter bleiben beide bei ihrer Behauptung.",
+        hinweis: "Zum Richter geht man erst, wenn es Streit gibt.",
+      }
+    - {
+        id: urteil,
+        platz: 5,
+        text: "Der Richter entscheidet, dass das Geld nicht dem Reichen gehören kann, und der Finder behält es vorerst.",
+        hinweis: "Die Entscheidung steht am Ende der Geschichte.",
+      }

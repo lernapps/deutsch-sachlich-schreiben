@@ -1,0 +1,74 @@
+# Werkkarten für die Komponente Basissatz. Alle Werke und Verfasser sind für die App erfunden (CC0), damit keine
+# Angabe falsch sein kann.
+- id: schluessel
+  textsorte: Erzählung
+  imSatz: der Erzählung
+  titel: Der zweite Schlüssel
+  autor: Mira Solt
+  jahr: "2019"
+  kurz: "Jonas lässt den Hausschlüssel in einen Gully fallen. Seine Schwester Ida verrät ihn nicht und sucht mit ihm, bis es dunkel wird."
+  thema: um den Zusammenhalt unter Geschwistern
+  details:
+    - um einen Schlüssel, der in einen Gully fällt
+    - um eine Suche bis zum Dunkelwerden
+  falsch: um den Neid unter Nachbarn
+- id: rudel
+  textsorte: Fabel
+  imSatz: der Fabel
+  titel: Der Fuchs und die Gänse
+  autor: Paul Anker
+  jahr: "1884"
+  kurz: "Ein Fuchs will die Gänse einzeln überlisten. Die Gänse bleiben beisammen und schreien, bis der Bauer kommt."
+  thema: um die Stärke der Gemeinschaft
+  details:
+    - um einen Fuchs, der Gänse jagt
+    - um einen Bauern, der herbeiläuft
+  falsch: um den Lohn für Fleiß
+- id: zeugnis
+  textsorte: Kurzgeschichte
+  imSatz: der Kurzgeschichte
+  titel: Halb sieben
+  autor: Sina Berg
+  jahr: "2021"
+  kurz: "Tom steckt sein schlechtes Zeugnis in die Schultasche und erzählt beim Abendessen von allem anderen, bis die Mutter fragt."
+  thema: um die Angst vor der Wahrheit
+  details:
+    - um ein Zeugnis in einer Schultasche
+    - um ein Gespräch beim Abendessen
+  falsch: um den Streit um Taschengeld
+- id: brunnen
+  textsorte: Märchen
+  imSatz: dem Märchen
+  titel: Die drei Krüge
+  autor: Ole Brandt
+  jahr: "1902"
+  kurz: "Ein Mädchen gibt einer alten Frau am Brunnen ihr letztes Wasser. Danach bleibt ihr Krug immer voll, der ihres geizigen Vetters immer leer."
+  thema: um den Lohn für Großzügigkeit
+  details:
+    - um einen Krug, der immer voll bleibt
+    - um eine alte Frau an einem Brunnen
+  falsch: um die Sehnsucht nach der Heimat
+- id: brett
+  textsorte: Erzählung
+  imSatz: der Erzählung
+  titel: Das Brett
+  autor: Lea Winter
+  jahr: "2008"
+  kurz: "Deniz traut sich nicht vom Dreimeterbrett zu springen. Am letzten Ferientag klettert er trotzdem hinauf und springt, obwohl niemand zuschaut."
+  thema: um den Mut, eine Angst zu überwinden
+  details:
+    - um einen Sprung vom Dreimeterbrett
+    - um den letzten Tag der Ferien
+  falsch: um den Wert von Geld
+- id: laterne
+  textsorte: Kurzgeschichte
+  imSatz: der Kurzgeschichte
+  titel: Laternenlicht
+  autor: Kai Feld
+  jahr: "2015"
+  kurz: "Eine neue Schülerin sitzt jeden Mittag allein. Als ihre Laterne beim Umzug ausgeht, teilt ein Junge aus der Klasse sein Licht mit ihr."
+  thema: um das Ankommen in einer neuen Klasse
+  details:
+    - um eine Laterne, die ausgeht
+    - um einen Umzug am Abend
+  falsch: um den Schutz der Umwelt

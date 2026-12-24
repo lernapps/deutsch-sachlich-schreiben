@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was passiert?
+description: Lies eine Erzählung und hol die wichtigen Schritte der Handlung heraus, in der richtigen Reihenfolge.
+competencies: [inhaltsangabe]
+scope: |
+  Die Handlung einer Erzählung knapp wiedergeben: nur die Schritte, ohne die die Geschichte nicht verständlich ist,
+  in der Reihenfolge der Ereignisse. Beispiel: Johann Peter Hebel, „Der kluge Richter“ (1811). Nicht Einzelheiten,
+  Gespräche im Wortlaut oder Kommentare des Erzählers.
+blocks:
+  - type: section
+    id: einstieg
+    title: Lies und finde Stellen
+    blocks:
+      - type: text
+        text: |
+          Johann Peter Hebel erzählt „Der kluge Richter“ (1811). Lies die Geschichte ganz, dann markiere. „Beide
+          bestunden auf“ heißt: Beide blieben dabei. „Versehrt“ heißt beschädigt.
+      # reading-text
+      - type: vue-component
+        id: richter-markieren
+        component: MarkingExercise
+        props:
+          text: { file: hebel-richter }
+          credit: { file: hebel-richter, as: credit }
+          tasks:
+            - task: Markiere, womit die Handlung beginnt, das heißt, was die Geschichte ins Rollen bringt.
+              category: Auslöser
+              passages:
+                - Ein reicher Mann hatte eine beträchtliche Geldsumme, welche in ein Tuch eingenähet war, aus Unvorsichtigkeit verloren
+            - task: Markiere, was eine Figur fälschlich behauptet und so einen Streit beginnt.
+              category: Falsche Behauptung
+              passages:
+                - es waren eigentlich 800 Taler in dem Tuch eingenähet. Ich finde aber nur noch 700 Taler
+            - task: Markiere die Stelle im Urteil, die den Streit entscheidet.
+              category: Entscheidung
+              passages:
+                - so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der erstere ein Recht hat
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - quote: Ein reicher Mann hatte eine beträchtliche Geldsumme, welche in ein Tuch eingenähet war, aus Unvorsichtigkeit verloren
+            - seed: 2
+              answer:
+                - quote: es waren eigentlich 800 Taler in dem Tuch eingenähet. Ich finde aber nur noch 700 Taler
+            - seed: 3
+              answer:
+                - quote: so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der erstere ein Recht hat
+          rejected:
+            - { seed: 1, answer: [{ quote: Das war nicht schön }] }
+            - { seed: 2, answer: [{ quote: Dein Geld habe ich gefunden }] }
+            - { seed: 3, answer: [{ quote: So sprach der Richter }] }
+  - type: section
+    id: regel
+    title: Nur die Schritte
+    blocks:
+      - type: text
+        text: |
+          Wer die Geschichte nicht kennt, braucht die **Handlungsschritte**: die Ereignisse, ohne die man den Rest nicht
+          versteht. Du schreibst sie knapp und in der Reihenfolge, in der sie passieren.
+      - type: definition
+        term: Handlungsschritt
+        explanation: "Ein Ereignis, das die Geschichte voranbringt. Fehlt es, versteht man den weiteren Verlauf nicht."
+      - type: table
+        caption: Was kommt in die Zusammenfassung?
+        header: ["Kommt rein", "Bleibt draußen"]
+        rows:
+          - ["Ein Mann verliert Geld.", "Wie genau das Geld in das Tuch genäht war."]
+          - ["Der Finder bringt es zurück.", "Was der Finder wörtlich sagt."]
+          - ["Der Richter entscheidet.", "Dass der Erzähler das „nicht schön“ findet."]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Du erzählst alles nach, Satz für Satz. Frag bei jeder Stelle: Würde die Geschichte ohne sie noch
+              verständlich sein?
+  - type: section
+    id: uebung
+    title: Sortieren und auswählen
+    blocks:
+      - type: vue-component
+        id: richter-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen-inhaltsangabe }
+          texte:
+            frage: "Ordne die Schritte."
+            hoch: "nach oben"
+            runter: "nach unten"
+            falsch: "Schau auf „{karte}“: {hinweis}"
+            unbeantwortet: "Ordne die Schritte."
+        examples:
+          accepted:
+            - { seed: 1, answer: [verlust, fund, luege, gericht, urteil] }
+          rejected:
+            - { seed: 1, answer: [urteil, verlust, fund, luege, gericht] }
+      - type: multiple-choice
+        id: wichtige-schritte
+        text: Welche Aussagen sind Handlungsschritte, die in die Zusammenfassung gehören?
+        options:
+          - text: "Der Finder bringt das Geld dem Besitzer."
+            correct: true
+            info: "Ohne die Rückgabe gäbe es weder Lohn noch Streit."
+          - text: "Der Finder hat einen heitern Blick."
+            correct: false
+            info: "Eine Einzelheit über sein Aussehen, die nichts voranbringt."
+          - text: "Der Richter entscheidet, dass das Geld nicht dem Reichen gehört."
+            correct: true
+            info: "Damit endet der Streit."
+          - text: "Der Erzähler erwähnt das Morgenland."
+            correct: false
+            info: "Das ist die Einleitung des Erzählers, kein Ereignis."
+        explanation: Ein Handlungsschritt verändert, wie es weitergeht.
+      - type: single-choice
+        id: knappster-satz
+        text: Der Reiche zählt das Geld. Welcher Satz gibt diesen Handlungsschritt am besten wieder?
+        options:
+          - text: "Er sagt: „Guter Freund, es waren 800 Taler im Tuch.“"
+            correct: false
+            info: "Wörtliche Rede gehört nicht in die Zusammenfassung."
+          - text: "Er zählt das Geld nach und redet den Finder dabei freundlich mit „Guter Freund“ an."
+            correct: false
+            info: "Das Nachzählen und die Anrede sind Einzelheiten. Was er behauptet, fehlt."
+          - text: "Er behauptet, dass Geld fehle, weil er die Belohnung nicht zahlen will."
+            correct: true
+            info: "Der Satz nennt das Ereignis und seinen Grund."
+          - text: "Er versucht gemein, den armen Mann hereinzulegen."
+            correct: false
+            info: "„Gemein“ und „arm“ sind deine Wertung, der Grund fehlt."
+        explanation: Nenn das Ereignis und, wenn nötig, den Grund, ohne zu werten.
+      - type: open-task
+        id: drei-saetze
+        task: |
+          Jetzt du. Gib die Handlung von „Der kluge Richter“ in höchstens vier Sätzen wieder, in eigenen Worten und ohne
+          den Basissatz.
+        points:
+          - {
+              text: "Ich nenne nur die wichtigen Schritte, in der richtigen Reihenfolge.",
+              source: /inhaltsangabe/handlung/#regel,
+            }
+          - { text: "Ich schreibe mit eigenen Worten und nicht wörtlich ab.", source: /inhaltsangabe/handlung/#regel }
+          - { text: "Ich kommentiere nicht.", source: /inhaltsangabe/handlung/#regel }
+        solution: |
+          Zum Beispiel: „Ein reicher Mann verliert Geld und verspricht dem Finder eine Belohnung. Als ein ehrlicher Mann es
+          ihm bringt, behauptet der Reiche, ein Teil fehle, um nicht zahlen zu müssen. Vor dem Richter bleiben beide dabei.
+          Der Richter folgert, dass das Geld dann nicht dem Reichen gehören kann, und der Finder behält es.“

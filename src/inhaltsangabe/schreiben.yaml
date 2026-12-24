@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine Inhaltsangabe
+description: Schreib eine Inhaltsangabe zu einem Märchen und prüf zum Schluss einen Text in neuer Form.
+competencies: [inhaltsangabe]
+scope: |
+  Eine Inhaltsangabe zu Grimms „Der alte Großvater und der Enkel“ planen, schreiben und mit der Checkliste der
+  Sachlichkeit prüfen: Basissatz, wichtige Handlungsschritte, Präsens, keine wörtliche Rede, keine Wertung. Zum Schluss
+  eine E-Mail an einen Verein mit allen fünf Fragen der Checkliste prüfen und verbessern.
+blocks:
+  - type: section
+    id: lesen
+    title: Die Geschichte
+    blocks:
+      # reading-text
+      - type: quote
+        source: https://de.wikisource.org/wiki/Der_alte_Gro%C3%9Fvater_und_der_Enkel_(1857)
+        licence: gemeinfrei
+        origin: { author: Brüder Grimm, work: "Der alte Großvater und der Enkel", year: 1857 }
+        text: |
+          Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm.
+          Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch, und es floss
+          ihm auch etwas wieder aus dem Mund. Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der
+          alte Großvater endlich hinter den Ofen in die Ecke setzen, und sie gaben ihm sein Essen in ein irdenes
+          Schüsselchen und noch dazu nicht einmal satt; da sah er betrübt nach dem Tisch, und die Augen wurden ihm nass.
+
+          Einmal auch konnten seine zitterigen Hände das Schüsselchen nicht fest halten, es fiel zur Erde und zerbrach. Die
+          junge Frau schalt, er sagte aber nichts und seufzte nur. Da kaufte sie ihm ein hölzernes Schüsselchen für ein paar
+          Heller, daraus musste er nun essen.
+
+          Wie sie da so sitzen, so trägt der kleine Enkel von vier Jahren auf der Erde kleine Brettlein zusammen. „Was machst
+          du da?“ fragte der Vater. „Ich mache ein Tröglein“, antwortete das Kind, „daraus sollen Vater und Mutter essen,
+          wenn ich groß bin.“
+
+          Da sahen sich Mann und Frau eine Weile an, fingen endlich an zu weinen, holten alsofort den alten Großvater an den
+          Tisch und ließen ihn von nun an immer mit essen, sagten auch nichts wenn er ein wenig verschüttete.
+  - type: section
+    id: plan
+    title: Plane
+    blocks:
+      - type: text
+        text: |
+          „Irden“ heißt aus Ton. Ein „Tröglein“ ist ein kleiner Futtertrog. Ordne die Schritte den Stationen des
+          Schreibfahrplans zu.
+      - type: vue-component
+        id: fahrplan-inhaltsangabe
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-inhaltsangabe }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ gehört zu Station {nr}, {name}: {frage}"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { seed: 1, answer: { leser: 1, schritte: 2, lesen: 2, basis: 3, wertung: 4 } }
+          rejected:
+            - { seed: 1, answer: { leser: 2, schritte: 2, lesen: 2, basis: 3, wertung: 4 } }
+      - type: single-choice
+        id: basissatz-grosvater
+        text: Welcher Basissatz passt zu dieser Geschichte am besten?
+        options:
+          - text: "In dem Märchen der Brüder Grimm geht es um einen zerbrochenen Teller."
+            correct: false
+            info: "Ein Ereignis, das nur eine Stelle betrifft, und der Titel fehlt."
+          - text: "In „Der alte Großvater und der Enkel“ geht es um ein Tröglein aus Holz."
+            correct: false
+            info: "Das Tröglein ist ein Ereignis. Textsorte, Verfasser und Jahr fehlen."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt vor alten Menschen."
+            correct: true
+            info: "Alle Angaben stehen da, und am Ende ein Thema, das für die ganze Geschichte gilt."
+          - text: "Die Brüder Grimm erzählen in ihrem Märchen von 1857 eine sehr traurige Geschichte über einen armen Opa."
+            correct: false
+            info: "„Sehr traurig“ und „arm“ sind Wertungen, der Titel fehlt, ein Thema auch."
+        explanation: "Der Basissatz nennt Textsorte, Titel, Verfasser, Jahr und Thema."
+  - type: section
+    id: verfassen
+    title: Schreib
+    blocks:
+      - type: open-task
+        id: inhaltsangabe-grosvater
+        task: |
+          Schreib eine Inhaltsangabe zu „Der alte Großvater und der Enkel“ von sechs bis neun Sätzen für jemanden, der die
+          Geschichte nicht kennt. Beginne mit dem Basissatz.
+        points:
+          - { text: "Ich beginne mit dem Basissatz aus fünf Angaben.", source: /inhaltsangabe/basissatz/#regel }
+          - {
+              text: "Ich nenne die wichtigen Handlungsschritte in der richtigen Reihenfolge.",
+              source: /inhaltsangabe/handlung/#regel,
+            }
+          - { text: "Ich schreibe im Präsens, Früheres im Perfekt.", source: /inhaltsangabe/maengel/#regel }
+          - { text: "Ich habe keine wörtliche Rede und keine Wertung.", source: /inhaltsangabe/maengel/#regel }
+          - {
+              text: "Ich schreibe mit eigenen Worten, und jede Angabe steht in der Geschichte.",
+              source: /material/herkunft/#regel,
+            }
+        solution: |
+          In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt
+          vor alten Menschen. Ein sehr alter Mann verschüttet beim Essen oft seine Suppe. Sein Sohn und dessen Frau ekeln
+          sich davor und setzen ihn hinter den Ofen. Als ihm eine Schüssel zerbricht, schimpft die Frau und kauft ihm eine
+          hölzerne. Später trägt der vierjährige Enkel kleine Bretter zusammen. Auf die Frage des Vaters erklärt er, er
+          mache einen Trog, aus dem seine Eltern essen sollen, wenn er groß sei. Da sehen Sohn und Frau einander an,
+          beginnen zu weinen und holen den Großvater wieder an den Tisch.
+  - type: section
+    id: fuenf-fragen
+    title: Alle fünf Fragen
+    blocks:
+      - type: text
+        text: |
+          Deine Checkliste der Sachlichkeit hat jetzt fünf Fragen. Prüfe zuerst einen Text über eine Geschichte.
+      - type: vue-component
+        id: liste-alle
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        nojs: |
+          Die fünf Fragen: Ton zum Empfänger, Ordnung vom Ganzen zum Teil und Gesehenes getrennt von Gedeutetem, jede
+          Information aus der Vorlage, fremde Aussagen erkennbar, Geschichten im Präsens ohne wörtliche Rede und Wertung.
+      - type: vue-component
+        id: schluss-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-inhaltsangabe }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 2, answer: { material: { urteil: erfuellt }, praesens: { urteil: nicht-erfuellt, stelle: 5 } } }
+          rejected:
+            - { seed: 2, answer: { material: { urteil: erfuellt }, praesens: { urteil: erfuellt } } }
+  - type: section
+    id: neu
+    title: Eine neue Form
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss prüfst du eine Form, die noch nicht dran war: eine E-Mail an den Verein „Lesefüchse“.
+
+          **Flyer des Vereins:** Vorlesenachmittag am Samstag, 16. Mai, ab 15 Uhr in der Stadtbücherei. Jede Gruppe liest
+          höchstens zehn Minuten. Anmeldung bis 2. Mai. Auf dem Flyer ist ein Fuchs mit einem Buch gezeichnet.
+
+          **Notiz:** Mira aus deiner Gruppe hat gesagt: „Die Geschichte dauert nur fünf Minuten.“
+      - type: open-task
+        id: email-pruefen
+        task: |
+          Ein Entwurf:
+
+          „Hey Lesefüchse! Der Fuchs auf eurem Flyer freut sich bestimmt schon auf uns. Wir möchten am 26. Mai bei euch
+          lesen. Die Geschichte dauert nur fünf Minuten. Es war ein alter Mann, dem zitterten die Knie, und das war echt
+          traurig. Meldet euch!“
+
+          Prüfe den Entwurf mit allen fünf Fragen. Schreib zu jeder Frage den Mangel auf und dann eine bessere E-Mail.
+        points:
+          - {
+              text: "Frage 1: Anrede, Ton und Gruß passen zu einem Verein.",
+              source: /inhaltsangabe/schreiben/#fuenf-fragen,
+            }
+          - {
+              text: "Frage 2: Ich sage zuerst, worum es geht, und gebe nichts Gedeutetes als gesehen aus.",
+              source: /inhaltsangabe/schreiben/#fuenf-fragen,
+            }
+          - { text: "Frage 3: Datum und Angaben stimmen mit dem Flyer überein.", source: /material/herkunft/#regel }
+          - {
+              text: "Frage 4: Miras Aussage ist als fremde Aussage erkennbar.",
+              source: /inhaltsangabe/schreiben/#fuenf-fragen,
+            }
+          - { text: "Frage 5: Die Geschichte steht im Präsens, ohne Wertung.", source: /inhaltsangabe/maengel/#regel }
+        solution: |
+          Die Mängel: „Hey“ und „Meldet euch“ sind zu locker (1). Der Fuchs „freut sich“ ist gedeutet, und der Anlass kommt
+          zu spät (2). Der Flyer sagt 16. Mai, nicht 26. Mai (3). Miras Angabe steht wie eigenes Wissen da (4). „Es war …,
+          echt traurig“ ist Präteritum und Wertung (5).
+
+          Eine mögliche E-Mail:
+
+          **Betreff:** Anmeldung zum Vorlesenachmittag am 16. Mai
+
+          Sehr geehrte Damen und Herren,
+
+          wir möchten uns zum Vorlesenachmittag am Samstag, 16. Mai, in der Stadtbücherei anmelden. Wir lesen Grimms
+          Märchen „Der alte Großvater und der Enkel“. Darin geht es um den Respekt vor alten Menschen: Ein Sohn setzt
+          seinen zittrigen Vater vom Tisch weg und holt ihn zurück, als sein Kind ihm einen Trog baut. Laut Mira aus unserer
+          Gruppe dauert die Geschichte nur fünf Minuten.
+
+          Mit freundlichen Grüßen
