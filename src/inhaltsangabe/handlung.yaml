@@ -16,7 +16,7 @@ blocks:
           Johann Peter Hebel erzählt „Der kluge Richter“ (1811). Lies die Geschichte ganz, dann markiere. „Beide
           bestunden auf“ heißt: Beide blieben dabei. „Versehrt“ heißt beschädigt.
           Weitere Wörter: „daselbst“ = dort, „beträchtlich“ = groß, „unbescholten“ = ehrlich, „Rechtschaffenheit“ =
-          Ehrlichkeit, „das nämliche“ = dasselbe, „der Letztere“ = der zuletzt Genannte, „der Erstere“ = der zuerst Genannte.
+          Ehrlichkeit, „das nämliche“ = dasselbe, „der Letztere“ = der zuletzt Genannte, „der Erstere“ = der zuerst Genannte, „eine Versicherung gehen“ = sie geben.
       # reading-text
       - type: vue-component
         id: richter-markieren
@@ -29,11 +29,11 @@ blocks:
               category: Auslöser
               passages:
                 - Ein reicher Mann hatte eine beträchtliche Geldsumme, welche in ein Tuch eingenähet war, aus Unvorsichtigkeit verloren
-            - task: Markiere, was eine Figur fälschlich behauptet und so einen Streit beginnt.
+            - task: "Markiere die erste falsche Behauptung des Reichen über die Geldsumme: die, mit der der Streit beginnt."
               category: Falsche Behauptung
               passages:
                 - es waren eigentlich 800 Taler in dem Tuch eingenähet. Ich finde aber nur noch 700 Taler
-            - task: Markiere die Stelle im Urteil, die den Streit entscheidet.
+            - task: "Markiere im Urteil die Begründung: Warum kann das gefundene Geld nicht das des Reichen sein?"
               category: Entscheidung
               passages:
                 - so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der Erstere ein Recht hat
@@ -99,7 +99,7 @@ blocks:
             - { seed: 1, answer: [urteil, verlust, fund, luege, gericht] }
       - type: multiple-choice
         id: wichtige-schritte
-        text: Welche Aussagen sind Handlungsschritte, die in die Zusammenfassung gehören?
+        text: "Welche Aussagen sind Handlungsschritte, die in die Zusammenfassung gehören?"
         options:
           - text: "Der Finder bringt das Geld dem Besitzer."
             correct: true
@@ -107,13 +107,13 @@ blocks:
           - text: "Der Finder hat einen heitern Blick."
             correct: false
             info: "Eine Einzelheit über sein Aussehen, die nichts voranbringt."
+          - text: "Der Reiche behauptet, in dem Tuch seien 800 Taler gewesen."
+            correct: true
+            info: "Damit beginnt der Streit."
           - text: "Der Richter entscheidet, dass das Geld nicht dem Reichen gehört."
             correct: true
             info: "Damit endet der Streit."
-          - text: "Der Erzähler erwähnt das Morgenland."
-            correct: false
-            info: "Das ist die Einleitung des Erzählers, kein Ereignis."
-        explanation: Ein Handlungsschritt verändert, wie es weitergeht.
+        explanation: "Ein Handlungsschritt verändert, wie es weitergeht."
       - type: single-choice
         id: knappster-satz
         text: Der Reiche zählt das Geld. Welcher Satz gibt diesen Handlungsschritt am besten wieder?

@@ -25,7 +25,7 @@ blocks:
           - text: "Ganz links steht ein hohes Haus aus Ziegeln, und an seiner Wand hängt ein schiefes Schild."
             correct: false
             info: "Ein Einzelteil. Wer das hört, weiß noch nicht, worum es im Bild geht."
-          - text: "Unten links läuft eine ganze Meute Hunde durch den tiefen Schnee hinter den Männern her."
+          - text: "Unten links läuft eine ganze Meute von Hunden langsam durch den tiefen Schnee hinter den drei Männern her."
             correct: false
             info: "Ein schönes Detail für später, aber noch kein Überblick."
           - text: "Das Gemälde „Die Jäger im Schnee“ zeigt eine verschneite Landschaft mit Jägern und einem Dorf."
@@ -146,10 +146,25 @@ blocks:
           - text: "Weiß, Graugrün und dunkles Braun herrschen vor, nur wenige Stellen sind rötlich oder gelb."
             correct: true
             info: "Das kannst du am Bild zeigen: Schnee, Himmel und Eis, Bäume, Jacke und Feuer."
-          - text: "Das Bild ist sehr bunt, vor allem ein leuchtendes Blau und ein kräftiges Rot fallen auf."
+          - text: "Das Bild ist sehr bunt, vor allem ein leuchtendes Blau, ein sattes Grün und ein kräftiges Rot fallen auf."
             correct: false
             info: "Schau auf den Himmel und die Kleider: Leuchtendes Blau kommt nicht vor."
           - text: "Der Himmel ist hellblau, und die Sonne wirft lange Schatten über den ganzen Schnee."
             correct: false
             info: "Der Himmel ist graugrün, und lange Schatten sind nicht zu sehen."
         explanation: "Farben nennst du so, dass man sie am Bild überprüfen kann."
+      - type: open-task
+        id: anfang-selbst
+        task: |
+          Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen.
+
+          Das Bild zeigt von hinten einen Mann auf einem Felsen. Vor ihm liegen Nebel, Felsen und Berge.
+        points:
+          - { text: "Ich nenne Künstler, Titel, Jahr und Art des Bildes.", source: /bild/aufbau/#regel }
+          - {
+              text: "Danach sage ich, was man auf den ersten Blick sieht, noch ohne Einzelheiten.",
+              source: /bild/aufbau/#regel,
+            }
+          - { text: "Ich bewerte nicht.", source: /bild/aufbau/#regel }
+        solution: |
+          Zum Beispiel: „‚Wanderer über dem Nebelmeer‘ ist ein Ölgemälde von Caspar David Friedrich aus der Zeit um 1817. Es zeigt einen Mann, der von einem Felsen auf eine weite Landschaft im Nebel blickt.“

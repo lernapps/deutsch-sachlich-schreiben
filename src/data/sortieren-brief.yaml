@@ -44,6 +44,32 @@
         fach: nicht,
         hinweis: "Achte auf Ausrufezeichen und Zeichengesichter.",
       }
+    - {
+        id: erwarte,
+        text: "Ich erwarte Ihre Antwort bis Freitag.",
+        fach: nicht,
+        hinweis: "Höfliche Wörter fehlen. Wie klingt „Ich erwarte“?",
+      }
+    - {
+        id: endlich,
+        text: "Es wäre schön, wenn sich endlich jemand darum kümmert.",
+        fach: nicht,
+        hinweis: "Achte auf das Wort „endlich“.",
+        grenzfall: "Klingt höflich, ist aber ein Vorwurf.",
+      }
+    - {
+        id: wochenende,
+        text: "Danke im Voraus und schönes Wochenende!",
+        fach: nicht,
+        hinweis: "So verabschiedet man sich von Bekannten.",
+      }
+    - {
+        id: bitte-termin,
+        text: "Bitte teilen Sie mir den Termin bis Freitag mit.",
+        fach: passt,
+        hinweis: "Eine klare Bitte mit „Bitte“ und „Sie“.",
+        grenzfall: "Klingt knapp, ist aber eine höfliche Bitte mit klarer Frist.",
+      }
 - id: form
   auftrag: "Richtig geschrieben oder nicht? Der Schrägstrich zeigt eine neue Zeile."
   faecher:

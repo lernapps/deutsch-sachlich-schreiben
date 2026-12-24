@@ -50,10 +50,10 @@ blocks:
         rows:
           - ["Redeeinleitungssatz", "Die Trainerin sagt, dass das Training ausfällt."]
           - ["„laut“, „nach Angaben“, „zufolge“", "Laut der Trainerin fällt das Training aus."]
-          - ["Konjunktiv I", "Die Trainerin sagt, das Training falle aus."]
+          - ["Konjunktiv I", "Die Trainerin ist nicht da. Sie sei krank."]
       - type: text
         text: |
-          Indirekte Rede steht **ohne Anführungszeichen**. Vor dem Nebensatz steht ein Komma. Im laufenden Bericht zeigt
+          Zeichen lassen sich verbinden: „Die Trainerin sagt, sie sei krank.“ Indirekte Rede steht **ohne Anführungszeichen**. Vor dem Nebensatz steht ein Komma. Im laufenden Bericht zeigt
           auch der Konjunktiv I allein: „Die Halle sei gesperrt.“
       - type: note
         title: Typischer Fehler
@@ -131,22 +131,21 @@ blocks:
             - { seed: 1, answer: { f1: unmarkiert, f2: korrekt, f3: unmarkiert, f4: korrekt } }
       - type: multiple-choice
         id: urheber-erkennbar
-        text: |
-          Der Hausmeister findet: Die Fahrräder stehen im Weg. In welchen Sätzen erkennt man, dass er das sagt?
+        text: "Der Hausmeister findet: Die Fahrräder stehen im Weg. In welchen Sätzen erkennt man, dass er das sagt und nicht du?"
         options:
-          - text: "Dem Hausmeister zufolge stehen die Räder im Weg."
-            correct: true
-            info: "„Dem Hausmeister zufolge“ nennt die Quelle."
+          - text: "Die Räder stehen, wie jeder sieht, dem Hausmeister im Weg."
+            correct: false
+            info: "Das behauptest du selbst als Tatsache."
           - text: "Die Räder stehen im Weg, das sieht auch der Hausmeister."
             correct: false
             info: "Zuerst behauptest du es selbst, „auch“ bestätigt es nur."
           - text: "Der Hausmeister beklagt, die Räder stünden im Weg."
             correct: true
             info: "„Beklagt“ leitet ein, „stünden“ zeigt fremde Rede."
-          - text: "Die Räder stehen dem Hausmeister im Weg."
+          - text: "Die Räder stehen dem Hausmeister schon wieder im Weg."
             correct: false
-            info: "Das behauptet der Satz selbst als Tatsache."
-        explanation: Die Quelle muss im Satz stehen, und sie darf nicht nur nachträglich zustimmen.
+            info: "Kein Zeichen: Du sagst es als deine Beobachtung."
+        explanation: "Die Quelle muss so im Satz stehen, dass klar ist: Das ist ihre Aussage."
       - type: open-task
         id: zwei-fassungen
         task: |

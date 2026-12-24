@@ -37,9 +37,9 @@ blocks:
             unbeantwortet: Leg jede Karte an eine Station.
         examples:
           accepted:
-            - { seed: 1, answer: { zeichen: 4, folge: 2, angaben: 2, leser: 1, bitte: 3 } }
+            - { "seed": 1, "answer": { "leser": 1, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
           rejected:
-            - { seed: 1, answer: { zeichen: 1, folge: 2, angaben: 2, leser: 1, bitte: 3 } }
+            - { "seed": 1, "answer": { "leser": 2, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
   - type: section
     id: regel
     title: Die erste Frage

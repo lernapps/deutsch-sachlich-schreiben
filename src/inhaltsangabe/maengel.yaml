@@ -59,6 +59,7 @@ blocks:
         component: Sortieren
         props:
           runden: { data: sortieren-inhaltsangabe }
+          auswahl: richter-saetze
           anzahl: 6
           texte:
             karte: "Was trifft auf den Satz zu?"
@@ -68,15 +69,29 @@ blocks:
         examples:
           accepted:
             - {
-                seed: 1,
-                answer:
-                  { sagte: rede, ploetzlich: wertung, gemein: wertung, richter: passt, ging: zeit, finder: passt },
+                "seed": 1,
+                "answer":
+                  {
+                    "zaehlte": "zeit",
+                    "komm": "rede",
+                    "verlor": "zeit",
+                    "richter": "passt",
+                    "finder": "passt",
+                    "gemein": "wertung",
+                  },
               }
           rejected:
             - {
-                seed: 1,
-                answer:
-                  { sagte: wertung, ploetzlich: wertung, gemein: wertung, richter: passt, ging: zeit, finder: passt },
+                "seed": 1,
+                "answer":
+                  {
+                    "zaehlte": "rede",
+                    "komm": "rede",
+                    "verlor": "zeit",
+                    "richter": "passt",
+                    "finder": "passt",
+                    "gemein": "wertung",
+                  },
               }
       - type: single-choice
         id: indirekt
@@ -112,6 +127,8 @@ blocks:
             correct: false
             info: "Das Plusquamperfekt gehört zum Erzählen im Präteritum."
         explanation: "Erzählt ist im Präsens, Früheres im Perfekt."
+      - type: text
+        text: "Deine Checkliste bekommt die fünfte Frage, für Texte über Geschichten."
       - type: vue-component
         id: liste-5
         component: ChecklisteAnzeige

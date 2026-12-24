@@ -18,3 +18,9 @@
     - { id: saetze, text: "Ich formuliere die Schritte im Präsens in eigenen Worten.", stationen: [3] }
     - { id: rede, text: "Ich suche Anführungszeichen und Präteritum und ändere sie.", stationen: [4] }
     - { id: wertung, text: "Ich streiche Wörter, die urteilen oder Spannung machen.", stationen: [4] }
+    - { id: weg, text: "Ich entscheide, welche Einzelheit ich weglassen kann.", stationen: [2] }
+    - {
+        id: fremd,
+        text: "Ich stelle mir vor, jemand kennt die Geschichte nicht: Versteht die Person alles?",
+        stationen: [4],
+      }

@@ -59,6 +59,18 @@
         text: "Frau Lenz teilt mit, die Turnhalle bleibe nächste Woche vielleicht zu.",
         notiz: "„vielleicht“ macht aus der sicheren Aussage eine Vermutung",
       }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Frau Lenz schließt nächste Woche die Turnhalle.",
+        notiz: "der Name steht da, aber nicht als Quelle",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Die Turnhalle bleibe nächste Woche zu.",
+        notiz: "Signal: Konjunktiv I „bleibe“",
+      }
 - id: pausen
   sprecher: Mira, die Klassensprecherin,
   wort: Die meisten in unserer Klasse wünschen sich längere Pausen.
@@ -116,6 +128,12 @@
         weg: konjunktiv,
         text: "Mira erklärt, die Mehrheit der Klasse wünsche sich kürzere Pausen.",
         notiz: "aus „längere“ wird „kürzere“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Mira und die meisten in der Klasse wollen längere Pausen haben.",
+        notiz: "der Name steht da, aber nicht als Quelle",
       }
 - id: buecher
   sprecher: Herr Sommer, der Bibliothekar,
@@ -175,6 +193,18 @@
         text: "Herr Sommer berichtet, die Ausleihe werde ab September zunehmen.",
         notiz: "aus etwas, das schon passiert, wird eine Ankündigung",
       }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Herr Sommer verleiht seit September mehr Bücher.",
+        notiz: "der Name steht da, aber nicht als Quelle",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Die Ausleihe habe seit September zugenommen.",
+        notiz: "Signal: Konjunktiv I „habe“",
+      }
 - id: mensa
   sprecher: Frau Kowalski, die Köchin der Mensa,
   wort: Freitags gibt es bei uns oft Nudeln.
@@ -233,6 +263,13 @@
         text: "Frau Kowalski erzählt, montags gebe es häufig Nudeln.",
         notiz: "aus „freitags“ wird „montags“",
       }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Frau Kowalski kocht freitags oft Nudeln.",
+        notiz: "der Name steht da, aber nicht als Quelle",
+      }
+    - { art: korrekt, weg: konjunktiv, text: "Freitags gebe es häufig Nudeln.", notiz: "Signal: Konjunktiv I „gebe“" }
 - id: turnier
   sprecher: Herr Demir, der Handballtrainer,
   wort: Wer beim Turnier mitspielen will, muss vorher dreimal ins Training kommen.
@@ -291,6 +328,18 @@
         text: "Herr Demir sagt, für das Turnier müsse man dreimal in der Woche ins Training kommen.",
         notiz: "aus „dreimal“ wird „dreimal in der Woche“",
       }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Herr Demir lässt nur mitspielen, wer vorher dreimal trainiert hat.",
+        notiz: "der Name steht da, aber nicht als Quelle",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Für das Turnier müsse man vorher dreimal trainieren.",
+        notiz: "Signal: Konjunktiv I „müsse“",
+      }
 - id: bus
   sprecher: Frau Nowak, die Busfahrerin,
   wort: Bei Glatteis kann sich der Bus um ein paar Minuten verspäten.
@@ -348,4 +397,16 @@
         weg: konjunktiv,
         text: "Frau Nowak erklärt, der Bus komme jeden Tag ein paar Minuten später.",
         notiz: "aus „bei Glatteis“ wird „jeden Tag“",
+      }
+    - {
+        art: unmarkiert,
+        weg: ohne,
+        text: "Frau Nowak kommt bei Glatteis manchmal etwas später.",
+        notiz: "der Name steht da, aber nicht als Quelle",
+      }
+    - {
+        art: korrekt,
+        weg: konjunktiv,
+        text: "Bei Glatteis könne der Bus etwas später kommen.",
+        notiz: "Signal: Konjunktiv I „könne“",
       }

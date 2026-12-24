@@ -155,9 +155,9 @@ blocks:
           - text: "Rechts oben im Hintergrund ragen spitze Berge auf."
             correct: true
             info: "Die Berge sind weit weg, oben rechts."
-          - text: "Die großen Eisflächen liegen links im Bild."
-            correct: false
-            info: "Sieh von dir aus: Auf welcher Seite ist das Eis?"
+          - text: "Die zugefrorenen Teiche liegen rechts von den Männern."
+            correct: true
+            info: "Von dir aus gesehen ist das Eis auf der rechten Seite."
           - text: "Die spitzen Berge stehen im Vordergrund."
             correct: false
             info: "Die Berge sind fern. Nah sind die Männer und die Hunde."
@@ -179,3 +179,35 @@ blocks:
             correct: false
             info: "Dieses Haus steht am linken Bildrand."
         explanation: "Geh von vorn nach hinten: erst die Männer und Hunde, dann das Tal mit dem Eis, dann die Berge."
+      - type: figure
+        image: images/schirm.svg
+        alt: "Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm, auf der linken Bildseite steht neben ihr ein Hund."
+        caption: Die Figur sieht dich an.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: single-choice
+        id: figur-von-vorn
+        text: "Die Figur hält den Schirm in ihrer linken Hand. Welcher Satz gehört in deine Bildbeschreibung?"
+        options:
+          - text: "Rechts im Bild hält die Figur einen Schirm."
+            correct: true
+            info: "Deine Seite zählt: Du siehst den Schirm rechts."
+          - text: "Links im Bild hält die Figur einen Schirm."
+            correct: false
+            info: "Links ist es nur aus Sicht der Figur. Zeig mit dem Finger auf den Schirm."
+          - text: "Unten im Bild hält die Figur einen Schirm."
+            correct: false
+            info: "Der Schirm ist oben, über der Hand."
+          - text: "In der Mitte des Bildes hält die Figur einen Schirm."
+            correct: false
+            info: "In der Mitte steht die Figur, der Schirm ist daneben."
+        explanation: "Links und rechts zählen immer vom Betrachter aus, auch wenn die Figur dich ansieht."
+      - type: open-task
+        id: zwei-sachen-verorten
+        task: |
+          Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: die Männer mit den Spießen und die spitzen Berge.
+        points:
+          - { text: "Jeder Satz nennt Ebene und Seite.", source: /bild/verorten/#regel }
+          - { text: "Links und rechts zählen von mir aus.", source: /bild/verorten/#regel }
+        solution: |
+          Zum Beispiel: „Im Vordergrund links gehen drei Männer mit langen Spießen. Im Hintergrund rechts ragen spitze Berge auf.“

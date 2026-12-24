@@ -39,9 +39,9 @@ blocks:
             unbeantwortet: Leg jede Karte an eine Station.
         examples:
           accepted:
-            - { seed: 1, answer: { leser: 1, gruppen: 2, markieren: 2, eigen: 3, meinung: 4 } }
+            - { "seed": 1, "answer": { "leser": 1, "gruppen": 2, "ziel": 1, "haelfte": 4, "ueberschrift": 3 } }
           rejected:
-            - { seed: 1, answer: { leser: 2, gruppen: 2, markieren: 2, eigen: 3, meinung: 4 } }
+            - { "seed": 1, "answer": { "leser": 2, "gruppen": 2, "ziel": 1, "haelfte": 4, "ueberschrift": 3 } }
   - type: section
     id: regel
     title: Die dritte Frage
@@ -125,7 +125,13 @@ blocks:
               source: /material/material-ordnen/#regel,
             }
         solution: |
-          **Die Schulbücherei stellt sich vor.** Im Erdgeschoss findet ihr unsere Schulbücherei. Sie ist montags bis freitags
-          in der ersten großen Pause geöffnet. Ihr dürft drei Bücher für vier Wochen ausleihen. Seit September gibt es auch
-          eine Leseecke mit Sitzsäcken. Wenn euch ein Buch fehlt, tragt euren Wunsch in das Wunschbuch an der Theke ein. In
-          einer Umfrage unter 60 Befragten wurden Krimis am häufigsten genannt (24-mal), danach Fantasy (21-mal).
+          **Die Schulbücherei stellt sich vor**
+
+          **Wann und wo:** Unsere Bücherei liegt im Erdgeschoss. An jedem Schultag könnt ihr in der ersten großen Pause
+          hinein.
+
+          **Ausleihen und wünschen:** Bis zu drei Bücher dürft ihr mitnehmen und vier Wochen behalten. Fehlt euch ein
+          Titel, tragt ihn an der Theke in das Wunschbuch ein.
+
+          **Lesen vor Ort:** Seit September gibt es zum Bleiben eine Ecke mit Sitzsäcken. Bei
+          einer Umfrage unter 60 Befragten nannten die meisten Krimis (24), dahinter kam Fantasy (21).

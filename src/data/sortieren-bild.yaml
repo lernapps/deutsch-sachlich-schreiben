@@ -92,3 +92,15 @@
         hinweis: "Kälte kann man nicht sehen. Was siehst du stattdessen?",
         grenzfall: "Du siehst Schnee und Eis. „Bitterkalt“ ist ein Schluss daraus, und wie kalt es ist, zeigt kein Bild.",
       }
+    - {
+        id: hunde,
+        text: "Hunde laufen neben den Männern durch den Schnee.",
+        fach: gesehen,
+        hinweis: "Kannst du darauf zeigen?",
+      }
+    - {
+        id: heimweh,
+        text: "Die Männer freuen sich auf zu Hause.",
+        fach: gedeutet,
+        hinweis: "Gefühle und Wünsche kann man nicht sehen.",
+      }

@@ -89,13 +89,29 @@ blocks:
         examples:
           accepted:
             - {
-                seed: 1,
-                answer: { dank: passt, smiley: nicht, termin: passt, sofort: nicht, fuehrung: passt, lg: nicht },
+                "seed": 1,
+                "answer":
+                  {
+                    "fuehrung": "passt",
+                    "termin": "passt",
+                    "lg": "nicht",
+                    "smiley": "nicht",
+                    "bitte-termin": "passt",
+                    "wochenende": "nicht",
+                  },
               }
           rejected:
             - {
-                seed: 1,
-                answer: { dank: nicht, smiley: nicht, termin: passt, sofort: nicht, fuehrung: passt, lg: nicht },
+                "seed": 1,
+                "answer":
+                  {
+                    "fuehrung": "nicht",
+                    "termin": "passt",
+                    "lg": "nicht",
+                    "smiley": "nicht",
+                    "bitte-termin": "passt",
+                    "wochenende": "nicht",
+                  },
               }
       - type: vue-component
         id: form-sortieren

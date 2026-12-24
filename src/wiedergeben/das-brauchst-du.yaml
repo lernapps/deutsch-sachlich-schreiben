@@ -22,7 +22,7 @@ blocks:
   - type: text
     text: |
       Bei „er“, „sie“ und „es“ endet der Konjunktiv I meist auf **-e**: er kommt → er komme, er gibt → er gebe. Eine
-      Ausnahme ist „sei“. Sieht die Form wie der Indikativ (die normale Form wie „er kommt“) aus (sie haben), nimmt man den Konjunktiv II: sie hätten.
+      Ausnahme ist „sei“. Manchmal sieht der Konjunktiv I genauso aus wie die normale Form (Indikativ): sie haben. Dann nimmt man den Konjunktiv II: sie hätten.
   - type: self-test
     question: "Paul sagt: „Ich bin müde.“ Welche Fassung ist indirekte Rede im Konjunktiv I?"
     options:
@@ -48,7 +48,7 @@ blocks:
       - text: "Die Halle sei heute geschlossen."
         correct: true
         info: "„Sei“ statt „ist“."
-      - text: "Die Halle wäre heute geschlossen."
-        correct: false
-        info: "„Wäre“ ist der Konjunktiv II."
+      - text: "Die Trainerin habe heute keine Zeit."
+        correct: true
+        info: "„Habe“ statt „hat“."
     explanation: Der Konjunktiv I zeigt an, dass du weitergibst, was jemand anderes gesagt hat.

@@ -11,6 +11,7 @@
     - { frage: ton, satz: 1, text: "Wir brauchen dringend eine Führung!" }
     - { frage: ton, satz: 2, text: "Guten Tag zusammen," }
     - { frage: ton, satz: 3, text: "unsere Klasse hat mal wieder Bock auf einen Ausflug." }
+    - { frage: ton, satz: 4, text: "Ich erwarte, dass Sie uns am Freitag führen." }
     - { frage: ton, satz: 4, text: "Sie machen dann am Freitag eine Führung für uns, okay?" }
     - { frage: ton, satz: 5, text: "Liebe Grüße und bis bald" }
 - id: halle
@@ -27,5 +28,6 @@
     - { frage: ton, satz: 2, text: "Na, Herr Aydın," }
     - { frage: ton, satz: 3, text: "in unserer Halle sind seit Ewigkeiten drei Funzeln im Eimer." }
     - { frage: ton, satz: 4, text: "Anscheinend ist es Ihnen völlig egal, dass wir im Dunkeln trainieren." }
+    - { frage: ton, satz: 5, text: "Es wäre schön, wenn sich endlich jemand darum kümmert." }
     - { frage: ton, satz: 5, text: "Kümmern Sie sich gefälligst darum." }
     - { frage: ton, satz: 6, text: "Viele liebe Grüße" }

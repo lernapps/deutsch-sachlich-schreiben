@@ -26,7 +26,7 @@ blocks:
           - text: "Die Erzählung „Der zweite Schlüssel“ handelt vom Zusammenhalt."
             correct: true
             info: "Textsorte, Titel und Thema stehen da. Verfasser und Jahr fehlen noch."
-          - text: "Mira Solt erzählt, wie ein Junge abends etwas sucht."
+          - text: "Mira Solt erzählt in ihrer Geschichte, wie ein Junge abends etwas sucht."
             correct: false
             info: "Titel und Thema fehlen, und eine Einzelheit steht vorn."
         explanation: Der erste Satz sagt, welcher Text gemeint ist und worum es geht.
@@ -140,15 +140,45 @@ blocks:
                     thema: um einen Sprung vom Dreimeterbrett,
                   },
               }
-      - type: matching
+      - type: vue-component
         id: thema-oder-ereignis
-        text: "Thema oder Ereignis? Ordne jedem Satzende zu, wozu es passt."
-        pairs:
-          - { left: "… um Zusammenhalt.", right: "Thema: Ein Team verliert oft und gibt trotzdem nicht auf" }
-          - { left: "… um eine Niederlage im Finale.", right: "Ereignis: Ein Team verliert sein letztes Spiel" }
-          - { left: "… um Verantwortung.", right: "Thema: Ein Kind lernt, für ein Tier zu sorgen" }
-          - { left: "… um eine Flucht aus dem Garten.", right: "Ereignis: Ein Hund gräbt sich unter dem Zaun durch" }
-        explanation: "Ein Thema beschreibt den ganzen Text, ein Ereignis nur eine Stelle."
+        component: Sortieren
+        props:
+          runden: { data: sortieren-inhaltsangabe }
+          auswahl: thema-ereignis
+          anzahl: 6
+          texte:
+            karte: "Thema oder Ereignis?"
+            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte} {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    niederlage: ereignis,
+                    versoehnung: thema,
+                    fremd: thema,
+                    streit: ereignis,
+                    zettel: ereignis,
+                    zaun: ereignis,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    niederlage: thema,
+                    versoehnung: thema,
+                    fremd: thema,
+                    streit: ereignis,
+                    zettel: ereignis,
+                    zaun: ereignis,
+                  },
+              }
       - type: open-task
         id: eigener-basissatz
         task: |

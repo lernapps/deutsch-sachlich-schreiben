@@ -61,6 +61,9 @@ export interface Texte {
   morgenS: string;
   dummS: string;
   tollS: string;
+  alleS: string;
+  nurS: string;
+  ganzeS: string;
 }
 
 export interface Props {
@@ -115,7 +118,9 @@ function herkunftZiehen(n: number, next: () => number): Herkunft[] {
   const verschieden = Math.min(3, n);
   for (;;) {
     const wahl = Array.from({ length: n }, () => herkuenfte[Math.floor(next() * 4)] as Herkunft);
-    if (new Set(wahl).size >= verschieden) return wahl;
+    // Mindestens zwei Sätze (bei vier) lassen sich nur mit dem Material entscheiden.
+    const amMaterial = wahl.filter((h) => h === "steht" || h === "widerspricht").length;
+    if (new Set(wahl).size >= verschieden && amMaterial >= Math.floor(n / 2)) return wahl;
   }
 }
 
@@ -160,6 +165,7 @@ export function generate(seed: number, props: Props): Task {
   const max = [...paare].sort((a, b) => b.v - a.v)[0] as { k: string; v: number };
   const t = props.texte;
   const benutzt = new Set<string>();
+  const schablonen = new Set<string>();
   const saetze: Satz[] = arten.map((herkunft, i) => {
     let text = "";
     let balken: string[] = [];
@@ -167,14 +173,20 @@ export function generate(seed: number, props: Props): Task {
       const [a, b] = mischen(paare, next) as [{ k: string; v: number }, { k: string; v: number }];
       const wahr = herkunft === "steht";
       const form = Math.floor(next() * 4);
-      const meinung = Math.floor(next() * 6);
+      // Jede Schablone ohne Zahlenbezug höchstens einmal je Aufgabe.
+      const meinung = (v: string[]) => {
+        const frei = v.filter((x) => !schablonen.has(x));
+        const x = frei[Math.floor(next() * frei.length)] as string;
+        schablonen.add(x);
+        return x;
+      };
       if (herkunft === "fehlt") {
-        text = fuellen([t.grundS, t.frueherS, t.alterS, t.lehrerS, t.wohnenS, t.morgenS][meinung] as string, {
-          a: a.k,
-        });
+        const v = [t.grundS, t.frueherS, t.alterS, t.lehrerS, t.wohnenS, t.morgenS, t.alleS];
+        text = fuellen(meinung(v), { a: a.k });
         balken = [];
       } else if (herkunft === "wertung") {
-        text = fuellen([t.besteS, t.schadeS, t.klugS, t.freudeS, t.dummS, t.tollS][meinung] as string, { a: a.k });
+        const v = [t.besteS, t.schadeS, t.klugS, t.freudeS, t.dummS, t.tollS, t.nurS, t.ganzeS];
+        text = fuellen(meinung(v), { a: a.k, n: a.v });
         balken = [];
       } else if (form === 0) {
         const x = wahr ? max : (paare.find((p) => p.k !== max.k) as { k: string; v: number });

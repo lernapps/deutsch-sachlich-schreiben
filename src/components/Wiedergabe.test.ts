@@ -11,7 +11,8 @@ const props: Props = { aussagen, texte };
 
 test("Daten: je Aussage drei Fassungen pro Urteil; Zeichen und Weg passen zum Urteil", () => {
   for (const a of aussagen) {
-    for (const u of urteile) expect(a.fassungen.filter((f) => f.art === u).length, `${a.id} ${u}`).toBe(3);
+    for (const u of urteile)
+      expect(a.fassungen.filter((f) => f.art === u).length, `${a.id} ${u}`).toBeGreaterThanOrEqual(3);
     for (const f of a.fassungen) {
       expect(f.weg === "ohne", f.text).toBe(f.art === "unmarkiert");
       expect(f.text, f.text).not.toContain("„");

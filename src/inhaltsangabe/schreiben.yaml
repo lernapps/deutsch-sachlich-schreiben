@@ -69,23 +69,23 @@ blocks:
             unbeantwortet: Leg jede Karte an eine Station.
         examples:
           accepted:
-            - { seed: 1, answer: { leser: 1, schritte: 2, lesen: 2, basis: 3, wertung: 4 } }
+            - { "seed": 1, "answer": { "leser": 1, "schritte": 2, "ziel": 1, "fremd": 4, "saetze": 3 } }
           rejected:
-            - { seed: 1, answer: { leser: 2, schritte: 2, lesen: 2, basis: 3, wertung: 4 } }
+            - { "seed": 1, "answer": { "leser": 2, "schritte": 2, "ziel": 1, "fremd": 4, "saetze": 3 } }
       - type: single-choice
         id: basissatz-grosvater
         text: Welcher Basissatz passt zu dieser Geschichte am besten?
         options:
-          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um eine zerbrochene kleine Schüssel."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um eine zerbrochene kleine Schüssel."
             correct: false
             info: "Die Angaben stimmen, aber die Schüssel ist nur ein Ereignis, kein Thema."
-          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um ein Tröglein aus kleinen Brettern."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um ein Tröglein aus kleinen Brettern."
             correct: false
             info: "Das Tröglein ist ein Ereignis, kein Thema für die ganze Geschichte."
-          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um den Respekt vor alten Menschen."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt vor alten Menschen."
             correct: true
             info: "Alle Angaben stehen da, und am Ende ein Thema, das für die ganze Geschichte gilt."
-          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um einen leider sehr armen alten Opa."
+          - text: "In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um einen leider sehr armen alten Opa."
             correct: false
             info: "„Leider“ und „arm“ sind Wertungen, und ein Thema fehlt."
         explanation: "Der Basissatz nennt Textsorte, Titel, Verfasser, Jahr und Thema."
@@ -123,7 +123,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Deine Checkliste der Sachlichkeit hat jetzt fünf Fragen. Prüfe zuerst einen Text über eine Geschichte.
+          Deine Checkliste der Sachlichkeit hat jetzt fünf Fragen. Prüfe zuerst einen Text über eine Geschichte, mit den Fragen 3 und 5.
       - type: vue-component
         id: liste-alle
         component: ChecklisteAnzeige
@@ -144,9 +144,13 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 2, answer: { material: { urteil: erfuellt }, praesens: { urteil: nicht-erfuellt, stelle: 5 } } }
+            - {
+                "seed": 2,
+                "answer":
+                  { "material": { "urteil": "erfuellt" }, "praesens": { "urteil": "nicht-erfuellt", "stelle": 4 } },
+              }
           rejected:
-            - { seed: 2, answer: { material: { urteil: erfuellt }, praesens: { urteil: erfuellt } } }
+            - { "seed": 2, "answer": { "material": { "urteil": "erfuellt" }, "praesens": { "urteil": "erfuellt" } } }
   - type: section
     id: neu
     title: Eine neue Form

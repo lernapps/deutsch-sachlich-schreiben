@@ -51,3 +51,76 @@
         fach: wertung,
         hinweis: "So wird etwas angekündigt, um Spannung zu machen.",
       }
+    - {
+        id: tuch,
+        text: "Der Richter gibt das Tuch dem Finder.",
+        fach: passt,
+        hinweis: "Prüfe die Zeit, die Zeichen und die Wörter.",
+      }
+    - {
+        id: verlor,
+        text: "Der Reiche hatte das Tuch verloren.",
+        fach: zeit,
+        hinweis: "Welche Zeitform ist „hatte verloren“?",
+      }
+- id: thema-ereignis
+  auftrag: "Diese Satzenden stehen in Basissätzen. Nennt das Ende ein Thema oder nur ein Ereignis?"
+  faecher:
+    - { id: thema, name: Thema }
+    - { id: ereignis, name: Ereignis }
+  karten:
+    - {
+        id: zus,
+        text: "… um Zusammenhalt.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: niederlage,
+        text: "… um eine Niederlage im Finale.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: streit,
+        text: "… um einen Streit auf dem Schulhof.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+        grenzfall: "Ein einzelner Streit ist ein Ereignis. Erst „Streit und Versöhnung“ beschreibt, worum es im Ganzen geht.",
+      }
+    - {
+        id: versoehnung,
+        text: "… um Streit und Versöhnung.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: mut,
+        text: "… um den Mut, Nein zu sagen.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: zettel,
+        text: "… um ein Nein an der Haustür.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: verantwortung,
+        text: "… um Verantwortung.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: zaun,
+        text: "… um eine Flucht unter dem Zaun.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: fremd,
+        text: "… um das Fremdsein an einem neuen Ort.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }

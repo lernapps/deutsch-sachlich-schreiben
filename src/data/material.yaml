@@ -65,10 +65,10 @@
   umfrageFrage: Wie kommst du meistens zur Schule?
   kategorien: [mit dem Rad, mit dem Bus, zu Fuß, mit dem Auto]
 - id: buecherei
-  titel: Die Schulbücherei
+  titel: Die Stadtteilbücherei
   quelle: erfundene Seite im Schulheft
   zeilen:
-    - Die Schulbücherei liegt im zweiten Stock neben dem Musikraum.
+    - Die Stadtteilbücherei liegt im zweiten Stock neben dem Bürgeramt.
     - Sie ist von Montag bis Donnerstag in beiden großen Pausen geöffnet. Freitags bleibt sie zu.
     - Jede Person darf drei Bücher für vier Wochen ausleihen.
     - Die Klasse 8b hat eine Regalecke mit Comics eingerichtet.
@@ -83,7 +83,7 @@
     - { herkunft: widerspricht, text: "Die Comic-Ecke wurde von der Schulleitung aufgebaut.", zeilen: [4] }
     - { herkunft: widerspricht, text: "Ein verlorenes Buch muss niemand ersetzen.", zeilen: [5] }
     - { herkunft: fehlt, text: "In der Bücherei stehen über tausend Bücher." }
-    - { herkunft: fehlt, text: "Zum Lesen gibt es dort bequeme Sitzsäcke." }
+    - { herkunft: fehlt, text: "Zum Lesen gibt es dort Sitzsäcke." }
     - { herkunft: fehlt, text: "Am häufigsten werden Krimis ausgeliehen." }
     - { herkunft: fehlt, text: "Eine Lehrerin leitet die Bücherei." }
     - { herkunft: wertung, text: "Die Bücherei ist der gemütlichste Ort im Haus." }

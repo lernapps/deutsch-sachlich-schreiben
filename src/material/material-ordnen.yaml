@@ -146,3 +146,18 @@ blocks:
             correct: false
             info: "Der Satz nennt, wer mitmacht."
         explanation: Entscheide nach der Frage, die der Satz beantwortet, nicht nach einem einzelnen Wort.
+      - type: open-task
+        id: teilthemen-selbst
+        task: |
+          Jetzt du. Für neue Kinder sammelst du Angaben zur Schulbücherei: im Erdgeschoss · montags bis freitags in der ersten großen Pause · drei Bücher für vier Wochen · Leseecke mit Sitzsäcken · Wunschbuch an der Theke · Umfrage: am liebsten Krimis.
+
+          Schreib drei Teilthemen auf, ordne jede Angabe einem zu und leg die Reihenfolge fest.
+        points:
+          - { text: "Jedes Teilthema beantwortet eine Frage der Lesenden.", source: /material/material-ordnen/#regel }
+          - { text: "Jede Angabe steht genau einmal da.", source: /material/material-ordnen/#regel }
+          - {
+              text: "Die Reihenfolge beginnt mit dem, was man zuerst wissen muss.",
+              source: /material/material-ordnen/#regel,
+            }
+        solution: |
+          Zum Beispiel: 1. Wann und wo: Erdgeschoss, montags bis freitags, erste große Pause. 2. Ausleihen und wünschen: drei Bücher, vier Wochen, Wunschbuch. 3. Lesen vor Ort: Leseecke, Krimis sind beliebt.

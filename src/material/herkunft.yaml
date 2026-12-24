@@ -59,6 +59,14 @@ blocks:
             ]
           - ["steht nicht drin", "Du findest keine Stelle.", "nein"]
           - ["ist eine Wertung", "Der Satz lobt, tadelt oder rät.", "nein"]
+      - type: table
+        caption: Zahlen aus einem Diagramm in Worten
+        header: ["Du siehst", "Du schreibst"]
+        rows:
+          - ["Der längste Balken", "„… wurde am häufigsten genannt.“"]
+          - ["14 bei 28 Befragten", "„Die Hälfte der Befragten nannte …“"]
+          - ["16 bei 28 Befragten", "„Mehr als die Hälfte nannte …“"]
+          - ["9 bei 28 Befragten", "„9 von 28 Befragten nannten …“"]
       - type: definition
         term: Wertung
         explanation: "Eine Wertung lobt, tadelt oder rät: Sie sagt, wie jemand etwas findet, zum Beispiel mit „schön“, „leider“ oder „sollte“. Ein Satz mit Lob oder Tadel ist eine Wertung, auch wenn der Rest stimmt."
@@ -122,6 +130,9 @@ blocks:
             morgenS: "Im nächsten Jahr werden noch mehr Befragte „{a}“ nennen."
             dummS: "„{a}“ zu nennen, ist eine schlechte Idee."
             tollS: "Toll, dass Befragte „{a}“ nennen!"
+            alleS: "Die meisten Kinder der ganzen Schule nannten „{a}“."
+            nurS: "Nur {n} Befragte nannten „{a}“."
+            ganzeS: "Ganze {n} Befragte nannten „{a}“."
             besteS: "„{a}“ ist eindeutig die beste Wahl."
             schadeS: "Leider nannten zu viele Befragte „{a}“."
             alterS: "Wer „{a}“ nannte, ist meistens jünger als zwölf Jahre."
@@ -130,9 +141,27 @@ blocks:
             freudeS: "Über die Antwort „{a}“ kann man sich freuen."
         examples:
           accepted:
-            - { seed: 1, answer: { s1: { h: steht, z: 1 }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "wertung" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht", "z": 4 },
+                  },
+              }
           rejected:
-            - { seed: 1, answer: { s1: { h: fehlt }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "fehlt" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht", "z": 4 },
+                  },
+              }
       - type: text
         text: |
           Jetzt ein Diagramm. Frag bei jedem Satz: Was davon kann ich an den Zahlen ablesen?
@@ -145,9 +174,27 @@ blocks:
           texte: *mp
         examples:
           accepted:
-            - { seed: 1, answer: { s1: { h: steht }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "wertung" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht" },
+                  },
+              }
           rejected:
-            - { seed: 1, answer: { s1: { h: fehlt }, s2: { h: fehlt }, s3: { h: wertung }, s4: { h: wertung } } }
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "fehlt" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht" },
+                  },
+              }
       - type: single-choice
         id: belegt-oder-moeglich
         text: |
@@ -205,13 +252,18 @@ blocks:
       - type: open-task
         id: umschreiben
         task: |
-          Jetzt formulierst du selbst. Im Material steht: „Jede Person darf drei Bücher für vier Wochen ausleihen.“
+          Jetzt formulierst du selbst, erst zu einem Satz, dann zu Zahlen. Im Material steht: „Jede Person darf drei Bücher für vier Wochen ausleihen.“
 
           Jemand schreibt: „Drei Bücher sind viel zu wenig.“ Schreib daraus einen Satz, der in den Artikel darf.
+
+          Schreib dann zwei Sätze zu dieser Umfrage mit 28 Befragten: Tomaten 14, Erdbeeren 9, Möhren 3, Kräuter 2.
         points:
           - { text: "Mein Satz sagt nur, was im Material steht.", source: /material/herkunft/#regel }
           - { text: "Kein Wort lobt, tadelt oder rät.", source: /material/herkunft/#regel }
+          - { text: "Meine Zahlenwörter passen zu den Zahlen der Umfrage.", source: /material/herkunft/#regel }
           - { text: "Ich habe mit eigenen Worten formuliert, nicht abgeschrieben.", source: /material/herkunft/#regel }
         solution: |
-          Zum Beispiel: „In der Bücherei kann man bis zu drei Bücher vier Wochen lang behalten.“ Die Zahlen stimmen, die
+          Zur Umfrage zum Beispiel: „Die Hälfte der 28 Befragten nannte Tomaten. 9 Befragte nannten Erdbeeren.“
+
+          Zum ersten Satz zum Beispiel: „In der Bücherei kann man bis zu drei Bücher vier Wochen lang behalten.“ Die Zahlen stimmen, die
           Wertung „viel zu wenig“ ist weg.

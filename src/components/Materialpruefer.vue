@@ -64,6 +64,9 @@ const props = defineProps<{
     morgenS: string;
     dummS: string;
     tollS: string;
+    alleS: string;
+    nurS: string;
+    ganzeS: string;
   };
   seed: number;
   checked: boolean;

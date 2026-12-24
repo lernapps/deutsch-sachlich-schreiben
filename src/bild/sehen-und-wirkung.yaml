@@ -25,7 +25,7 @@ blocks:
           - text: "Die drei Männer sind nach einer langen Jagd völlig erschöpft."
             correct: false
             info: "Erschöpfung und eine lange Jagd kannst du nicht zeigen, du denkst sie dir."
-          - text: "Die Jagd ist schlecht gelaufen, deshalb sind alle enttäuscht."
+          - text: "Die Jagd ist offenbar schlecht gelaufen, deshalb sind alle drei Männer enttäuscht."
             correct: false
             info: "Ob die Jagd gut oder schlecht war, steht nirgends im Bild."
           - text: "Drei Männer mit Spießen gehen, von hinten gesehen, durch den Schnee."
@@ -96,12 +96,12 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "feuer": "gesehen",
+                    "himmel": "gesehen",
+                    "spass": "gedeutet",
                     "vogel": "gesehen",
-                    "daecher": "gesehen",
+                    "hunde": "gesehen",
+                    "heimweh": "gedeutet",
                     "muede": "gedeutet",
-                    "enttaeuscht": "gedeutet",
-                    "kalt": "gedeutet",
                   },
               }
           rejected:
@@ -109,12 +109,12 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "feuer": "gedeutet",
+                    "himmel": "gedeutet",
+                    "spass": "gedeutet",
                     "vogel": "gesehen",
-                    "daecher": "gesehen",
+                    "hunde": "gesehen",
+                    "heimweh": "gedeutet",
                     "muede": "gedeutet",
-                    "enttaeuscht": "gedeutet",
-                    "kalt": "gedeutet",
                   },
               }
       - type: single-choice
@@ -124,7 +124,7 @@ blocks:
           - text: "Das Bild ist ganz eindeutig still und traurig, das sieht doch wirklich jeder sofort."
             correct: false
             info: "„Ist“ und „jeder“ tun so, als wäre der Eindruck eine Tatsache. Ein Grund fehlt."
-          - text: "Auf mich wirkt das Bild sehr schön und auch ein kleines bisschen besonders."
+          - text: "Auf mich wirkt das Bild sehr schön, weil es mir einfach gefällt und ganz besonders ist."
             correct: false
             info: "Gekennzeichnet ist es, aber du sagst nicht, woran der Eindruck liegt."
           - text: "Der Maler war beim Malen wohl traurig, weil er einen Winter gemalt hat."
