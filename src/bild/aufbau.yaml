@@ -88,7 +88,7 @@ blocks:
             frage: "Ordne die Sätze."
             hoch: "nach oben"
             runter: "nach unten"
-            falsch: "Schau auf diese Karte: {karte} {hinweis}"
+            falsch: "Schau auf diese Karte: {karte}. {hinweis}"
             unbeantwortet: "Ordne die Sätze."
         examples:
           accepted:
@@ -157,8 +157,14 @@ blocks:
         id: anfang-selbst
         task: |
           Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen.
-
-          Das Bild zeigt von hinten einen Mann auf einem Felsen. Vor ihm liegen Nebel, Felsen und Berge.
+        material:
+          - type: figure
+            image: images/wanderer-nebelmeer.webp
+            alt: "Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel."
+            caption: "Caspar David Friedrich: „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand, 94,8 cm hoch und 74,8 cm breit, Hamburger Kunsthalle. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg)"
+            source: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+            author: Caspar David Friedrich
+            licence: gemeinfrei
         points:
           - { text: "Ich nenne Künstler, Titel, Jahr und Art des Bildes.", source: /bild/aufbau/#regel }
           - {

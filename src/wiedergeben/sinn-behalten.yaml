@@ -76,7 +76,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Behält die neue Fassung den Sinn?"
-            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte} {hinweis}"
+            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte}. {hinweis}"
             unbeantwortet: "Ordne jede Karte zu."
             grenzfall: Grenzfall
         examples:

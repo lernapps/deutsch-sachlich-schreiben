@@ -205,9 +205,9 @@ blocks:
       - type: open-task
         id: zwei-sachen-verorten
         task: |
-          Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: die Männer mit den Spießen und die spitzen Berge.
+          Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: das Haus mit dem Schild und die Kirche.
         points:
           - { text: "Jeder Satz nennt Ebene und Seite.", source: /bild/verorten/#regel }
           - { text: "Links und rechts zählen von mir aus.", source: /bild/verorten/#regel }
         solution: |
-          Zum Beispiel: „Im Vordergrund links gehen drei Männer mit langen Spießen. Im Hintergrund rechts ragen spitze Berge auf.“
+          Zum Beispiel: „Links im Vordergrund steht ein Haus mit einem Schild. Rechts im Mittelgrund liegt eine Kirche.“

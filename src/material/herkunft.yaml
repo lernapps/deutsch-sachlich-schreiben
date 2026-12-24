@@ -130,7 +130,7 @@ blocks:
             morgenS: "Im nächsten Jahr werden noch mehr Befragte „{a}“ nennen."
             dummS: "„{a}“ zu nennen, ist eine schlechte Idee."
             tollS: "Toll, dass Befragte „{a}“ nennen!"
-            alleS: "Die meisten Kinder der ganzen Schule nannten „{a}“."
+            alleS: "Auch die anderen Kinder der Schule würden „{a}“ am häufigsten nennen."
             nurS: "Nur {n} Befragte nannten „{a}“."
             ganzeS: "Ganze {n} Befragte nannten „{a}“."
             besteS: "„{a}“ ist eindeutig die beste Wahl."

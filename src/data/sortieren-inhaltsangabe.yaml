@@ -77,16 +77,16 @@
       }
     - {
         id: niederlage,
-        text: "… um eine Niederlage im Finale.",
+        text: "… um Diebstahl am Schulkiosk.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
     - {
         id: streit,
-        text: "… um einen Streit auf dem Schulhof.",
+        text: "… um Streit um den Fensterplatz.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
-        grenzfall: "Ein einzelner Streit ist ein Ereignis. Erst „Streit und Versöhnung“ beschreibt, worum es im Ganzen geht.",
+        grenzfall: "Ein Streit um einen Platz ist ein einzelnes Ereignis. Erst „Streit und Versöhnung“ beschreibt, worum es im Ganzen geht.",
       }
     - {
         id: versoehnung,
@@ -102,25 +102,25 @@
       }
     - {
         id: zettel,
-        text: "… um ein Nein an der Haustür.",
+        text: "… um Klingeln an der Haustür.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
     - {
         id: verantwortung,
-        text: "… um Verantwortung.",
+        text: "… um eine Freundschaft, die sich bewähren muss.",
         fach: thema,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
     - {
         id: zaun,
-        text: "… um eine Flucht unter dem Zaun.",
+        text: "… um Flucht unter dem Gartenzaun.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
     - {
         id: fremd,
-        text: "… um das Fremdsein an einem neuen Ort.",
+        text: "… um ein Leben zwischen zwei Sprachen.",
         fach: thema,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }

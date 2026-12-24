@@ -23,4 +23,4 @@
     - { id: belege, text: "Ich suche zu jedem Satz die Stelle im Material.", stationen: [4] }
     - { id: meinung, text: "Ich streiche Wörter, die loben oder tadeln.", stationen: [4] }
     - { id: beispiel, text: "Ich entscheide, dass der Preis nur als Beispiel vorkommt.", stationen: [2] }
-    - { id: haelfte, text: "Ich zähle im Diagramm nach, ob „die Hälfte“ stimmt.", stationen: [4] }
+    - { id: haelfte, text: "Ich schaue nach, ob jeder Tag und jede Uhrzeit stimmt.", stationen: [4] }

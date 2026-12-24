@@ -8,7 +8,7 @@
     - "Bieten Sie an einem Freitag eine Führung an?"
     - "Mit freundlichen Grüßen"
   maengel:
-    - { frage: ton, satz: 1, text: "Wir brauchen dringend eine Führung!" }
+    - { frage: ton, satz: 1, text: "Ganz dringend: Führung gesucht!!!" }
     - { frage: ton, satz: 2, text: "Na, ihr alle," }
     - { frage: ton, satz: 3, text: "unsere Klasse hat mal wieder Bock auf einen Ausflug." }
     - { frage: ton, satz: 4, text: "Ich erwarte, dass Sie uns am Freitag führen." }
