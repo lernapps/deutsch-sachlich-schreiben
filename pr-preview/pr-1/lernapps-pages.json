@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "material/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/bericht",
+        "deutsch/diagramme-lesen",
+        "deutsch/quellen-pruefen"
+      ]
+    },
+    {
+      "path": "material/herkunft/",
+      "title": "Woher stammt der Satz?",
+      "competencies": [
+        "informierender-text-aus-material"
+      ]
+    }
+  ]
+}
