@@ -11,11 +11,11 @@
 - { id: chk.nicht-erfuellt, text: nicht erfüllt }
 - { id: chk.stelle.zeigen, text: "Wähle den Satz:" }
 - { id: chk.stellen.zeigen, text: "Wähle alle Sätze, die nicht passen:" }
+- { id: chk.fehlt, text: "Du hast richtig gewählt, aber noch nicht alles: Ein weiterer Satz passt nicht." }
 - {
-    id: chk.fehlt,
-    text: "Bei Frage {nr} hast du richtig gewählt, aber noch nicht alles: Ein weiterer Satz passt nicht.",
+    id: chk.stelle.falsch,
+    text: "Satz {satz} passt zum Ton, er ist in Ordnung. Wähle ihn wieder ab und lies die anderen Sätze noch einmal.",
   }
-- { id: chk.stelle.falsch, text: "Bei Frage {nr} passt Satz {satz}. Nimm ihn heraus und lies die anderen noch einmal." }
 - { id: chk.stelle.text, text: "Stelle: Satz {satz}" }
 - { id: chk.saetze, text: Der Text }
 - { id: chk.satz, text: "Satz {satz}" }
@@ -34,5 +34,20 @@
 - {
     id: chk.stelle,
     text: "Frage {nr} ist richtig als „nicht erfüllt“ beurteilt, aber nicht in Satz {satz}. Such den Mangel in einem anderen Satz.",
+  }
+- {
+    id: chk.alle.auftrag,
+    text: "Passt der Ton in jedem Satz? Es können zwei Sätze nicht passen, einer oder auch keiner.",
+  }
+- { id: chk.alle.erfuellt, text: passt überall }
+- { id: chk.alle.nicht-erfuellt, text: passt nicht überall }
+- { id: chk.alle.unanswered, text: "Passt der Ton überall? Wenn nicht, wähle alle Sätze, die nicht passen." }
+- {
+    id: chk.alle.uebersehen,
+    text: "Noch nicht alles passt. Lies jeden Satz so, als würdest du ihn zum Empfänger sagen.",
+  }
+- {
+    id: chk.alle.zuviel,
+    text: "Hier passt jeder Satz. Eine klare, höfliche Bitte oder ein kurzer Satz ist kein Fehler.",
   }
 - { id: chk.template, text: "Prüfe den Text mit der Checkliste der Sachlichkeit: {Text}" }

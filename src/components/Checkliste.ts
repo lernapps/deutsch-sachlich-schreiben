@@ -1,6 +1,7 @@
 // Kopie in lernapps/deutsch-sachlich-schreiben (E20) aus deutsch-schreiben-planen-beschreiben (work, Commit 006c1c7), src/components/Checkliste.ts.
 // Erweiterung dieser App (E20), Schalter `alle`: Eine Aufgabe hat 0, 1 oder 2 Mängel, auch zweimal zur selben Frage,
-// und bei „nicht erfüllt“ zeigt das Kind alle betroffenen Sätze. Ohne `alle` ist alles wie zuvor.
+// und bei „nicht erfüllt“ zeigt das Kind alle betroffenen Sätze. Ohne `alle` ist alles wie zuvor. Dazu: `varianten`
+// (weitere gute Fassungen eines Satzes, damit gute Sätze nicht wiedererkannt werden) und `hinweis` je Mangel.
 // K-02 Wachsende Checkliste. Kopie in lernapps/deutsch-schreiben-planen-beschreiben aus deutsch-satzzeichen (work,
 // Commit 4377148); zuerst gebaut in lernapps/deutsch-satzzeichen (src/components/Checkliste.ts), nach
 // docs/konzepte/K-02-checkliste.md im Branch konzepte/deutsch von lernapps/app-templates.
@@ -25,6 +26,8 @@ export interface Mangelstelle {
   neu?: boolean | undefined;
   /** Fragen, bei denen jedes Urteil über diesen Satz gilt. */
   offen?: string[] | undefined;
+  /** Sagt nach einem übersehenen Mangel, worauf zu achten ist. */
+  hinweis?: string | undefined;
 }
 export interface Vorlage {
   /** @verbatim */
@@ -35,6 +38,8 @@ export interface Vorlage {
   fragen: string[];
   saetze: string[];
   maengel: Mangelstelle[];
+  /** Weitere gute Fassungen einzelner Sätze (Stelle ab 1). */
+  varianten?: { satz: number; text: string }[] | undefined;
 }
 export interface PropsCheckliste {
   fragen: Frage[];
@@ -48,6 +53,7 @@ export interface PropsCheckliste {
 export interface Mangel {
   frage: string;
   satz: number;
+  hinweis?: string | undefined;
 }
 export interface Aufgabe {
   modus: string;
@@ -90,7 +96,11 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     frei = frei.filter((x) => (d.alle || x.frage !== m.frage) && x.satz !== m.satz);
   }
   // Ersetzen und Einfügen nach der Stelle im guten Text; die Nummern folgen dem fertigen Text.
-  const teile = vorlage.saetze.flatMap((satz, i) => {
+  const gut = vorlage.saetze.map((satz, i) => {
+    const andere = (vorlage.varianten ?? []).filter((v) => v.satz === i + 1);
+    return andere.length === 0 ? satz : ([satz, ...andere.map((v) => v.text)][ganz(andere.length + 1)] as string);
+  });
+  const teile = gut.flatMap((satz, i) => {
     const hier = gewaehlt.filter((m) => m.satz === i + 1);
     const ersatz = hier.find((m) => !m.neu);
     return [
@@ -107,7 +117,9 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     plan: vorlage.plan,
     saetze: teile.map((x) => x.text),
     fragen,
-    maengel: gewaehlt.map((m) => ({ frage: m.frage, satz: stelle(m) })).sort((a, b) => a.satz - b.satz),
+    maengel: gewaehlt
+      .map((m) => ({ frage: m.frage, satz: stelle(m), ...(m.hinweis ? { hinweis: m.hinweis } : {}) }))
+      .sort((a, b) => a.satz - b.satz),
     offen: gewaehlt.flatMap((m) =>
       (m.offen ?? []).filter((f) => fragen.some((x) => x.id === f)).map((frage) => ({ frage, satz: stelle(m) })),
     ),
@@ -180,23 +192,28 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: PropsCheck
     const u = answer[f.id] as Urteil;
     const werte = { nr: String(f.nr), hinweis: f.hinweis, satz: String(u.stelle ?? "") };
     if (strittig(task, f.id, u)) continue;
-    if (stellen.length === 0 && u.urteil === "nicht-erfuellt") return text(d, "chk.zuviel", werte);
-    if (stellen.length > 0 && u.urteil === "erfuellt") return text(d, "chk.uebersehen", werte);
+    if (stellen.length === 0 && u.urteil === "nicht-erfuellt")
+      return text(d, task.alle ? "chk.alle.zuviel" : "chk.zuviel", werte);
+    const tipp = task.maengel.find((m) => m.frage === f.id && !gezeigt(u).includes(m.satz))?.hinweis;
+    const mit = (s: string) => (tipp ? `${s} ${tipp}` : s);
+    if (stellen.length > 0 && u.urteil === "erfuellt")
+      return task.alle ? mit(text(d, "chk.alle.uebersehen", werte)) : text(d, "chk.uebersehen", werte);
     if (stellen.length > 0 && !trifft(task, u, stellen)) {
       if (!task.alle) return text(d, "chk.stelle", werte);
       const falsch = gezeigt(u).find((s) => !stellen.includes(s));
-      if (falsch === undefined) return text(d, "chk.fehlt", werte);
+      if (falsch === undefined) return mit(text(d, "chk.fehlt", werte));
       return text(d, "chk.stelle.falsch", { ...werte, satz: String(falsch) });
     }
   }
   return undefined;
 }
 
-export const unanswered = (d: PropsCheckliste, _lang?: string) => text(d, "chk.unanswered");
+export const unanswered = (d: PropsCheckliste, _lang?: string) =>
+  text(d, d.alle ? "chk.alle.unanswered" : "chk.unanswered");
 
 export function describe(task: Aufgabe, d: PropsCheckliste, _lang?: string) {
   const aufgabe = [
-    text(d, "chk.auftrag"),
+    text(d, task.alle ? "chk.alle.auftrag" : "chk.auftrag"),
     task.auftrag,
     ...(task.plan ? [`${text(d, "chk.plan")} ${task.plan}`] : []),
     ...task.saetze.map((s, i) => `Satz ${i + 1}: ${s}`),
@@ -223,7 +240,7 @@ export const show = (answer: Antwort, task: Aufgabe, _d?: PropsCheckliste, _lang
 
 export const about = {
   task: "Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.",
-  answer: "Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes.",
+  answer: "Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes (bei manchen Übungen alle Nummern).",
   correct:
     "Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.",
   mistakes: [

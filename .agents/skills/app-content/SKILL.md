@@ -42,7 +42,8 @@ erklären und als `definition` ins Glossar. Einfache Sprache.
 - Eine Frage (`single-choice`, `multiple-choice`, `matching`) je Seite als Pflichtübung; vier Optionen, plausible
   Ablenker aus demselben Satz oder Text, Position der richtigen Option wechselt.
 - `Checkliste` mit `alle: true` (in `brief-pruefen`): 0, 1 oder 2 Mängel, das Kind zeigt alle. Sonst immer 1 oder 2,
-  je Frage höchstens einer: Eine Übung mit nur einer Frage braucht `alle`.
+  je Frage höchstens einer: Eine Übung mit nur einer Frage braucht `alle`, dazu `varianten` (weitere gute Sätze, sonst
+  erkennt man die guten wieder und fast nie ist ein Text fehlerfrei) und je Mangel einen `hinweis`.
 - Komponenten mit generierten Aufgaben: `Materialpruefer`, `Bildraster`, `Wiedergabe`, `Basissatz`, `Checkliste`,
   `Schreibfahrplan`, `Sortieren`, `Ordnen`, `MarkingExercise` (Text in `src/texts/`). Daten in `src/data/`, je Kapitel
   eigene Dateien (`checktexte-<kapitel>.yaml`, `sortieren-<kapitel>.yaml`, `ordnen-`, `schreibformen-`); dazu

@@ -1,33 +1,146 @@
 - id: museum
-  auftrag: "Eine E-Mail an ein Museum. Betreff, Anrede und Grußformel zählen als eigene Sätze."
+  auftrag: "Eine E-Mail an ein Museum. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
   fragen: [ton]
   saetze:
-    - "Führung für unsere Klasse"
+    - "Betreff: Führung für unsere Klasse"
     - "Sehr geehrte Damen und Herren,"
     - "unsere Klasse möchte im Mai das Museum besuchen."
     - "Bieten Sie an einem Freitag eine Führung an?"
     - "Mit freundlichen Grüßen"
+  varianten:
+    - { satz: 1, text: "Betreff: Anfrage zu einer Führung im Mai" }
+    - { satz: 3, text: "wir würden gern im Mai mit unserer Klasse das Museum besuchen." }
+    - { satz: 4, text: "Bitte teilen Sie mir bis Freitag mit, ob eine Führung möglich ist." }
+    - { satz: 5, text: "Freundliche Grüße" }
   maengel:
-    - { frage: ton, satz: 1, text: "Ganz dringend: Führung gesucht!!!" }
-    - { frage: ton, satz: 2, text: "Na, ihr alle," }
-    - { frage: ton, satz: 3, text: "unsere Klasse hat mal wieder Bock auf einen Ausflug." }
-    - { frage: ton, satz: 4, text: "Ich erwarte, dass Sie uns am Freitag führen." }
-    - { frage: ton, satz: 4, text: "Sie machen dann am Freitag eine Führung für uns, okay?" }
-    - { frage: ton, satz: 5, text: "Liebe Grüße und bis bald" }
+    - {
+        frage: ton,
+        satz: 1,
+        text: "Betreff: Ganz dringend: Führung gesucht!!!",
+        hinweis: "Achte auf Ausrufezeichen und Drängen.",
+      }
+    - { frage: ton, satz: 2, text: "Hallo zusammen,", hinweis: "Sieh dir an, wie die Empfänger angesprochen werden." }
+    - {
+        frage: ton,
+        satz: 3,
+        text: "unsere Klasse hat mal wieder Bock auf einen Ausflug.",
+        hinweis: "Achte auf Umgangssprache.",
+      }
+    - {
+        frage: ton,
+        satz: 4,
+        text: "Sie machen dann am Freitag eine Führung für uns, okay?",
+        hinweis: "Wird hier gebeten oder bestimmt?",
+      }
+    - { frage: ton, satz: 5, text: "Liebe Grüße und bis bald", hinweis: "So verabschiedet man sich von Bekannten." }
 - id: halle
-  auftrag: "Eine E-Mail an das Sportamt. Betreff, Anrede und Grußformel zählen als eigene Sätze."
+  auftrag: "Eine E-Mail an das Sportamt. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
   fragen: [ton]
   saetze:
-    - "Defekte Lampen in der Sporthalle"
+    - "Betreff: Defekte Lampen in der Sporthalle"
     - "Sehr geehrter Herr Aydın,"
     - "in unserer Sporthalle sind seit zwei Wochen drei Lampen defekt."
     - "Beim Training am Abend ist es deshalb an einer Seite dunkel."
     - "Könnten Sie die Lampen bitte austauschen lassen?"
     - "Mit freundlichen Grüßen"
+  varianten:
+    - { satz: 1, text: "Betreff: Licht in der Sporthalle ausgefallen" }
+    - { satz: 3, text: "seit zwei Wochen brennen in unserer Sporthalle drei Lampen nicht." }
+    - { satz: 4, text: "Am Abend können wir an einer Seite kaum noch trainieren." }
+    - { satz: 5, text: "Bitte lassen Sie die Lampen bis zu den Ferien austauschen." }
   maengel:
-    - { frage: ton, satz: 2, text: "Na, Herr Aydın," }
-    - { frage: ton, satz: 3, text: "in unserer Halle sind seit Ewigkeiten drei Funzeln im Eimer." }
-    - { frage: ton, satz: 4, text: "Anscheinend ist es Ihnen völlig egal, dass wir im Dunkeln trainieren." }
-    - { frage: ton, satz: 5, text: "Es wäre schön, wenn sich endlich jemand darum kümmert." }
-    - { frage: ton, satz: 5, text: "Kümmern Sie sich gefälligst darum." }
-    - { frage: ton, satz: 6, text: "Viele liebe Grüße" }
+    - { frage: ton, satz: 1, text: "Betreff: Macht endlich das Licht an!", hinweis: "Ist das höflich gebeten?" }
+    - { frage: ton, satz: 2, text: "Hi Herr Aydın,", hinweis: "Sieh dir an, wie der Empfänger angesprochen wird." }
+    - {
+        frage: ton,
+        satz: 3,
+        text: "in unserer Halle sind seit Ewigkeiten drei Funzeln im Eimer.",
+        hinweis: "Achte auf Umgangssprache.",
+      }
+    - {
+        frage: ton,
+        satz: 4,
+        text: "Anscheinend ist es Ihnen völlig egal, dass wir im Dunkeln trainieren.",
+        hinweis: "Achte auf Vorwürfe.",
+      }
+    - {
+        frage: ton,
+        satz: 5,
+        text: "Könnt ihr die Lampen bitte austauschen lassen?",
+        hinweis: "Schau genau auf die Anrede im Satz.",
+      }
+    - { frage: ton, satz: 6, text: "Viele liebe Grüße", hinweis: "So verabschiedet man sich von Bekannten." }
+- id: buecherei
+  auftrag: "Eine E-Mail an die Leiterin einer Bücherei. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
+  fragen: [ton]
+  saetze:
+    - "Betreff: Verlängerung meines Büchereiausweises"
+    - "Sehr geehrte Frau Demir,"
+    - "mein Büchereiausweis läuft Ende des Monats ab."
+    - "Was muss ich tun, um ihn zu verlängern?"
+    - "Vielen Dank für Ihre Auskunft."
+    - "Mit freundlichen Grüßen"
+  varianten:
+    - { satz: 1, text: "Betreff: Frage zu meinem Ausweis" }
+    - { satz: 3, text: "Ende des Monats wird mein Büchereiausweis ungültig." }
+    - { satz: 4, text: "Bitte erklären Sie mir, wie ich ihn verlängern kann." }
+    - { satz: 5, text: "Über eine kurze Antwort freue ich mich." }
+  maengel:
+    - {
+        frage: ton,
+        satz: 1,
+        text: "Betreff: Hilfe!!! Mein Ausweis!!!",
+        hinweis: "Achte auf Ausrufezeichen und Drängen.",
+      }
+    - { frage: ton, satz: 2, text: "Liebe Aylin,", hinweis: "Sieh dir an, wie die Empfängerin angesprochen wird." }
+    - { frage: ton, satz: 3, text: "mein Ausweis ist bald für die Tonne.", hinweis: "Achte auf Umgangssprache." }
+    - {
+        frage: ton,
+        satz: 4,
+        text: "Sagen Sie mir sofort, wie das mit dem Verlängern geht.",
+        hinweis: "Wird hier gebeten oder befohlen?",
+      }
+    - { frage: ton, satz: 5, text: "Ich hoffe, diesmal antworten Sie auch wirklich.", hinweis: "Achte auf Vorwürfe." }
+    - { frage: ton, satz: 6, text: "Tschüss und bis dann", hinweis: "So verabschiedet man sich von Bekannten." }
+- id: schulleitung
+  auftrag: "Eine E-Mail an den Schulleiter. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
+  fragen: [ton]
+  saetze:
+    - "Betreff: Spielekiste für die Pause"
+    - "Sehr geehrter Herr Sommer,"
+    - "unsere Klasse wünscht sich eine Spielekiste für die große Pause."
+    - "Viele von uns möchten sich in der Pause mehr bewegen."
+    - "Dürfen wir Ihnen unseren Vorschlag vorstellen?"
+    - "Mit freundlichen Grüßen"
+  varianten:
+    - { satz: 1, text: "Betreff: Vorschlag für die große Pause" }
+    - { satz: 3, text: "wir aus der Klasse hätten gern eine Spielekiste für die große Pause." }
+    - { satz: 4, text: "Bisher gibt es auf dem Hof wenig, womit man spielen kann." }
+    - { satz: 5, text: "Bitte geben Sie uns bis Freitag einen Termin für ein kurzes Gespräch." }
+  maengel:
+    - {
+        frage: ton,
+        satz: 1,
+        text: "Betreff: WIR WOLLEN SPIELE!",
+        hinweis: "Achte darauf, ob der Betreff ruhig informiert.",
+      }
+    - { frage: ton, satz: 2, text: "Hey Herr Sommer,", hinweis: "Sieh dir an, wie der Empfänger angesprochen wird." }
+    - {
+        frage: ton,
+        satz: 3,
+        text: "eine Spielekiste wäre echt mega für die Pause.",
+        hinweis: "Achte auf Umgangssprache.",
+      }
+    - {
+        frage: ton,
+        satz: 4,
+        text: "An dieser Schule kümmert sich ja keiner um unsere Pausen.",
+        hinweis: "Achte auf Vorwürfe.",
+      }
+    - {
+        frage: ton,
+        satz: 5,
+        text: "Sie müssen uns die Kiste einfach erlauben.",
+        hinweis: "Wird hier gebeten oder bestimmt?",
+      }
+    - { frage: ton, satz: 6, text: "Also dann, macht’s gut", hinweis: "So verabschiedet man sich von Bekannten." }

@@ -19,7 +19,8 @@ const props = defineProps<{
     plan?: string;
     fragen: string[];
     saetze: string[];
-    maengel: { frage: string; satz: number; text: string; neu?: boolean; offen?: string[] }[];
+    maengel: { frage: string; satz: number; text: string; neu?: boolean; offen?: string[]; hinweis?: string }[];
+    varianten?: { satz: number; text: string }[];
   }[];
   /** Die Liste gilt bis zu diesem Kapitel; die Fragen des Kapitels sind „neu“. */
   bisKapitel: number;
@@ -82,7 +83,7 @@ watch(
 
 <template>
   <div class="checkliste">
-    <p class="cl-auftrag">{{ t("chk.auftrag") }}</p>
+    <p class="cl-auftrag">{{ t(alle ? "chk.alle.auftrag" : "chk.auftrag") }}</p>
     <p>{{ task.auftrag }}</p>
     <p v-if="task.plan" class="cl-plan">{{ t("chk.plan") }} {{ task.plan }}</p>
     <ol class="cl-saetze" :aria-label="t('chk.saetze')">
@@ -102,7 +103,7 @@ watch(
             :checked="urteile[f.id]?.urteil === 'erfuellt'"
             @change="waehle(f.id, 'erfuellt')"
           />
-          {{ t("chk.erfuellt") }}
+          {{ t(alle ? "chk.alle.erfuellt" : "chk.erfuellt") }}
         </label>
         <label class="cl-urteil" :class="{ 'cl-gewaehlt': urteile[f.id]?.urteil === 'nicht-erfuellt' }">
           <input
@@ -111,7 +112,7 @@ watch(
             :checked="urteile[f.id]?.urteil === 'nicht-erfuellt'"
             @change="waehle(f.id, 'nicht-erfuellt')"
           />
-          {{ t("chk.nicht-erfuellt") }}
+          {{ t(alle ? "chk.alle.nicht-erfuellt" : "chk.nicht-erfuellt") }}
         </label>
       </div>
       <div v-if="urteile[f.id]?.urteil === 'nicht-erfuellt'" class="cl-stelle">
@@ -140,7 +141,8 @@ watch(
 
 <style scoped>
 .cl-saetze {
-  padding-left: 1.5rem;
+  padding-left: 0;
+  list-style: none;
 }
 .cl-plan {
   padding: 0.3rem 0.6rem;
