@@ -55,7 +55,7 @@ So sieht die Rede aus:
 - sein, haben, können | er sei, er habe, er könne
 
 Bei „er“, „sie“ und „es“ endet der Konjunktiv I meist auf **-e**: er kommt → er komme, er gibt → er gebe. Eine
-Ausnahme ist „sei“. Sieht die Form wie der Indikativ (die normale Form wie „er kommt“) aus (sie haben), nimmt man den Konjunktiv II: sie hätten.
+Ausnahme ist „sei“. Manchmal sieht der Konjunktiv I genauso aus wie die normale Form (Indikativ): sie haben. Dann nimmt man den Konjunktiv II: sie hätten.
 
 Kurztest: Paul sagt: „Ich bin müde.“ Welche Fassung ist indirekte Rede im Konjunktiv I?
 - Paul sagt, er sei müde. ✓: „Sei“ ist der Konjunktiv I von „sein“.
@@ -72,7 +72,7 @@ Kurztest: Paul sagt: „Ich bin müde.“ Welche Fassung ist indirekte Rede im K
   - ✓ Der Bus komme etwas später. – „Komme“ statt „kommt“.
   - ✗ Der Bus kommt etwas später. – „Kommt“ ist der Indikativ.
   - ✓ Die Halle sei heute geschlossen. – „Sei“ statt „ist“.
-  - ✗ Die Halle wäre heute geschlossen. – „Wäre“ ist der Konjunktiv II.
-- Lösung: Der Bus komme etwas später.; Die Halle sei heute geschlossen.
+  - ✓ Die Trainerin habe heute keine Zeit. – „Habe“ statt „hat“.
+- Lösung: Der Bus komme etwas später.; Die Halle sei heute geschlossen.; Die Trainerin habe heute keine Zeit.
 - Erklärung: Der Konjunktiv I zeigt an, dass du weitergibst, was jemand anderes gesagt hat.
 - Link: [../?via=tutor#konjunktiv-erkennen](../?via=tutor#konjunktiv-erkennen)

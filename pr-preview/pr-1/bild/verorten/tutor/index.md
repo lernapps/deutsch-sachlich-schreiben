@@ -84,6 +84,12 @@ Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von h
 
 - Aufgabe `mittelgrund-rechts` (unten)
 
+Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm, auf der linken Bildseite steht neben ihr ein Hund. Bildunterschrift: Die Figur sieht dich an.
+
+- Aufgabe `figur-von-vorn` (unten)
+
+- Aufgabe `zwei-sachen-verorten` (unten)
+
 ### Aufgabe ballon-seite
 
 - Aufgabe: Welcher Satz gehört in deine Bildbeschreibung?
@@ -147,10 +153,7 @@ Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von h
   - Nr. 39: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 2 von links, Reihe 2 von oben. 1. Im Mittelgrund rechts liegt ein Ball. 2. Im Hintergrund in der Mitte steht ein Haus. 3. Im Mittelgrund rechts sitzt ein Hund. 4. Im Mittelgrund in der Mitte steht ein Zelt. → Lösung: 1. stimmt nicht 2. stimmt 3. stimmt 4. stimmt
   - Nr. 40: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist der Hund: Spalte 2 von links, Reihe 1 von oben. - Hier ist das Zelt: Spalte 3 von links, Reihe 1 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 2 von oben. - Hier ist der Schneemann: Spalte 2 von links, Reihe 3 von oben. 1. Im Vordergrund rechts liegt ein Ball. 2. Im Mittelgrund links steht ein Haus. 3. Im Mittelgrund in der Mitte sitzt ein Hund. 4. Im Hintergrund rechts steht ein Zelt. → Lösung: 1. stimmt 2. stimmt 3. stimmt nicht 4. stimmt
   - Nr. 41: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Schneemann: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Hund: Spalte 1 von links, Reihe 3 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. 1. Im Vordergrund rechts liegt ein Ball. 2. Im Mittelgrund in der Mitte steht ein Haus. 3. Im Mittelgrund links steht ein Schneemann. 4. Im Vordergrund links sitzt ein Hund. → Lösung: 1. stimmt 2. stimmt nicht 3. stimmt nicht 4. stimmt
-  - Nr. 42: Stimmen die Sätze zu dieser Zeichnung? - Hier ist die Bank: Spalte 2 von links, Reihe 1 von oben. - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 3 von oben. 1. Im Vordergrund links liegt ein Ball. 2. Im Vordergrund links steht ein Haus. 3. Im Hintergrund links steht ein Zelt. 4. Im Vordergrund in der Mitte steht ein Baum. → Lösung: 1. stimmt nicht 2. stimmt 3. stimmt 4. stimmt
-  - Nr. 43: Stimmen die Sätze zu dieser Zeichnung? - Hier ist die Bank: Spalte 2 von links, Reihe 3 von oben. - Hier ist der Baum: Spalte 1 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 2 von links, Reihe 2 von oben. - Hier ist der Ball: Spalte 2 von links, Reihe 1 von oben. - Hier ist das Zelt: Spalte 3 von links, Reihe 2 von oben. 1. Im Vordergrund links steht ein Baum. 2. Im Mittelgrund in der Mitte sitzt ein Hund. 3. Im Hintergrund in der Mitte steht eine Bank. 4. Im Mittelgrund rechts steht ein Zelt. → Lösung: 1. stimmt nicht 2. stimmt 3. stimmt nicht 4. stimmt
-  - Nr. 44: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Baum: Spalte 3 von links, Reihe 1 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 2 von oben. 1. Im Hintergrund rechts steht ein Baum. 2. Im Mittelgrund rechts liegt ein Ball. 3. Im Hintergrund rechts steht ein Zelt. 4. Im Hintergrund links steht ein Haus. → Lösung: 1. stimmt 2. stimmt nicht 3. stimmt nicht 4. stimmt nicht
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe dinge-verorten
 
@@ -202,9 +205,7 @@ Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von h
   - Nr. 39: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 2 von links, Reihe 2 von oben. - der Baum - der Hund - der Ball → Lösung: - Im Vordergrund in der Mitte steht ein Baum. - Im Mittelgrund rechts sitzt ein Hund. - Im Vordergrund rechts liegt ein Ball.
   - Nr. 40: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist der Hund: Spalte 2 von links, Reihe 1 von oben. - Hier ist das Zelt: Spalte 3 von links, Reihe 1 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 2 von oben. - Hier ist der Schneemann: Spalte 2 von links, Reihe 3 von oben. - das Zelt - der Schneemann - der Hund → Lösung: - Im Hintergrund rechts steht ein Zelt. - Im Vordergrund in der Mitte steht ein Schneemann. - Im Hintergrund in der Mitte sitzt ein Hund.
   - Nr. 41: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist der Schneemann: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Hund: Spalte 1 von links, Reihe 3 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. - das Zelt - der Hund - das Haus → Lösung: - Im Hintergrund links steht ein Zelt. - Im Vordergrund links sitzt ein Hund. - Im Vordergrund in der Mitte steht ein Haus.
-  - Nr. 42: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist die Bank: Spalte 2 von links, Reihe 1 von oben. - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 3 von oben. - das Haus - der Baum - der Ball → Lösung: - Im Vordergrund links steht ein Haus. - Im Vordergrund in der Mitte steht ein Baum. - Im Vordergrund rechts liegt ein Ball.
-  - Nr. 43: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist die Bank: Spalte 2 von links, Reihe 3 von oben. - Hier ist der Baum: Spalte 1 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 2 von links, Reihe 2 von oben. - Hier ist der Ball: Spalte 2 von links, Reihe 1 von oben. - Hier ist das Zelt: Spalte 3 von links, Reihe 2 von oben. - die Bank - das Zelt - der Ball → Lösung: - Im Vordergrund in der Mitte steht eine Bank. - Im Mittelgrund rechts steht ein Zelt. - Im Hintergrund in der Mitte liegt ein Ball.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe jaeger-verortet
 
@@ -213,9 +214,9 @@ Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von h
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Im Vordergrund links laufen viele Hunde durch den Schnee. – Die Hunde sind unten links, nah und groß.
   - ✓ Rechts oben im Hintergrund ragen spitze Berge auf. – Die Berge sind weit weg, oben rechts.
-  - ✗ Die großen Eisflächen liegen links im Bild. – Sieh von dir aus: Auf welcher Seite ist das Eis?
+  - ✓ Die zugefrorenen Teiche liegen rechts von den Männern. – Von dir aus gesehen ist das Eis auf der rechten Seite.
   - ✗ Die spitzen Berge stehen im Vordergrund. – Die Berge sind fern. Nah sind die Männer und die Hunde.
-- Lösung: Im Vordergrund links laufen viele Hunde durch den Schnee.; Rechts oben im Hintergrund ragen spitze Berge auf.
+- Lösung: Im Vordergrund links laufen viele Hunde durch den Schnee.; Rechts oben im Hintergrund ragen spitze Berge auf.; Die zugefrorenen Teiche liegen rechts von den Männern.
 - Erklärung: Eine gute Angabe nennt Ebene und Seite, beide vom Betrachter aus.
 - Link: [../?via=tutor#jaeger-verortet](../?via=tutor#jaeger-verortet)
 
@@ -231,3 +232,27 @@ Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von h
 - Lösung: zugefrorene Teiche mit vielen Menschen
 - Erklärung: Geh von vorn nach hinten: erst die Männer und Hunde, dann das Tal mit dem Eis, dann die Berge.
 - Link: [../?via=tutor#mittelgrund-rechts](../?via=tutor#mittelgrund-rechts)
+
+### Aufgabe figur-von-vorn
+
+- Aufgabe: Die Figur hält den Schirm in ihrer linken Hand. Welcher Satz gehört in deine Bildbeschreibung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Rechts im Bild hält die Figur einen Schirm. – Deine Seite zählt: Du siehst den Schirm rechts.
+  - ✗ Links im Bild hält die Figur einen Schirm. – Links ist es nur aus Sicht der Figur. Zeig mit dem Finger auf den Schirm.
+  - ✗ Unten im Bild hält die Figur einen Schirm. – Der Schirm ist oben, über der Hand.
+  - ✗ In der Mitte des Bildes hält die Figur einen Schirm. – In der Mitte steht die Figur, der Schirm ist daneben.
+- Lösung: Rechts im Bild hält die Figur einen Schirm.
+- Erklärung: Links und rechts zählen immer vom Betrachter aus, auch wenn die Figur dich ansieht.
+- Link: [../?via=tutor#figur-von-vorn](../?via=tutor#figur-von-vorn)
+
+### Aufgabe zwei-sachen-verorten
+
+- Aufgabe: Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: die Männer mit den Spießen und die spitzen Berge.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Jeder Satz nennt Ebene und Seite. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+  - P2 (Inhalt) Links und rechts zählen von mir aus. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+- Musterantwort: Zum Beispiel: „Im Vordergrund links gehen drei Männer mit langen Spießen. Im Hintergrund rechts ragen spitze Berge auf.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#zwei-sachen-verorten](../?via=tutor#zwei-sachen-verorten)

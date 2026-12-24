@@ -66,6 +66,8 @@ Kim Berger, Klasse 8a“
 
 - **Betreff**: Der Betreff ist eine kurze Zeile über der Anrede, die das Thema nennt. Er ist kein ganzer Satz.
 
+Anrede und Grußformel stehen in eigenen Zeilen. Nach der Grußformel steht kein Punkt.
+
 Bild: Ein Brief von oben nach unten: Absender, Ort und Datum, Empfänger, Betreff, Anrede, Text, Grußformel, Unterschrift. Bildunterschrift: So ist ein sachlicher Brief aufgebaut. Ort und Datum stehen oft auch neben oder unter dem Empfänger.
 
 Jeder Teil hat eine Aufgabe: Mit dem **Absender** kann man antworten, der **Empfänger** zeigt, für wen der Brief
