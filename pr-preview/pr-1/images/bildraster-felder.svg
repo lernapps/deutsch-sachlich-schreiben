@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" font-family="sans-serif" font-size="14">
+  <rect width="360" height="290" fill="#fff"/>
+  <g stroke="#1a1a1a" stroke-width="2" fill="none">
+    <rect x="4" y="4" width="352" height="222"/>
+    <path d="M4 78H356M4 152H356M121 4V226M239 4V226"/>
+  </g>
+  <g fill="#1a1a1a" text-anchor="middle">
+    <text x="62" y="38">Hintergrund</text><text x="62" y="56">links</text>
+    <text x="180" y="38">Hintergrund</text><text x="180" y="56">Mitte</text>
+    <text x="298" y="38">Hintergrund</text><text x="298" y="56">rechts</text>
+    <text x="62" y="112">Mittelgrund</text><text x="62" y="130">links</text>
+    <text x="180" y="112">Mittelgrund</text><text x="180" y="130">Mitte</text>
+    <text x="298" y="112">Mittelgrund</text><text x="298" y="130">rechts</text>
+    <text x="62" y="186">Vordergrund</text><text x="62" y="204">links</text>
+    <text x="180" y="186">Vordergrund</text><text x="180" y="204">Mitte</text>
+    <text x="298" y="186">Vordergrund</text><text x="298" y="204">rechts</text>
+    <text x="180" y="248" font-weight="bold">Du siehst von hier auf das Bild</text>
+  </g>
+</svg>
