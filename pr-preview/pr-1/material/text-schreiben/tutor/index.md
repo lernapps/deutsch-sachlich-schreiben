@@ -46,7 +46,7 @@ Plane, prüfe mit der Checkliste und schreib deinen eigenen informierenden Text.
 ### Plane deinen Weg
 
 Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Ordne die Schritte
-für den informierenden Text den Stationen zu.
+für den informierenden Text den Stationen zu: Tipp eine Karte an, dann eine Station.
 
 - Aufgabe `fahrplan-material` (unten)
 

@@ -45,7 +45,7 @@ Plane deine Nachricht mit dem Schreibfahrplan, prüfe den Ton und schreib eine e
 
 ### Plane deinen Weg
 
-Bevor du schreibst, ordnest du die Schritte den Stationen zu.
+Bevor du schreibst, ordnest du die Schritte den Stationen zu. Tipp eine Karte an, dann eine Station.
 
 - Aufgabe `fahrplan-brief` (unten)
 
@@ -156,15 +156,15 @@ weißt noch nicht, an welchem Tag trainiert wird. Die Jugendleiterin heißt Frau
 
 ```
 Nr. | Text | Lösung | F1 | F3
-1 | Satz 1: Führung für unsere Klasse Satz 2: Hallöchen zusammen, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 2 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
+1 | Satz 1: Führung für unsere Klasse Satz 2: Guten Tag zusammen, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 2 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
 2 | Satz 1: Führung für unsere Klasse Satz 2: Sehr geehrte Damen und Herren, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Sie machen dann am Freitag eine Führung für uns, okay? Satz 5: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 4 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
-3 | Satz 1: HILFE!!! Wir brauchen eine Führung!!! Satz 2: Sehr geehrte Damen und Herren, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 1 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 2
+3 | Satz 1: Wir brauchen dringend eine Führung! Satz 2: Sehr geehrte Damen und Herren, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 1 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 2
 4 | Satz 1: Defekte Lampen in der Sporthalle Satz 2: Sehr geehrter Herr Aydın, Satz 3: in unserer Halle sind seit Ewigkeiten drei Funzeln im Eimer. Satz 4: Beim Training am Abend ist es deshalb an einer Seite dunkel. Satz 5: Könnten Sie die Lampen bitte austauschen lassen? Satz 6: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 3 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
 5 | Satz 1: Defekte Lampen in der Sporthalle Satz 2: Na, Herr Aydın, Satz 3: in unserer Sporthalle sind seit zwei Wochen drei Lampen defekt. Satz 4: Beim Training am Abend ist es deshalb an einer Seite dunkel. Satz 5: Könnten Sie die Lampen bitte austauschen lassen? Satz 6: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 2 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
 6 | Satz 1: Führung für unsere Klasse Satz 2: Sehr geehrte Damen und Herren, Satz 3: unsere Klasse hat mal wieder Bock auf einen Ausflug. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 3 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
-7 | Satz 1: Defekte Lampen in der Sporthalle Satz 2: Sehr geehrter Herr Aydın, Satz 3: in unserer Sporthalle sind seit zwei Wochen drei Lampen defekt. Satz 4: Beim Training am Abend ist es deshalb an einer Seite dunkel. Satz 5: Könnten Sie die Lampen bitte austauschen lassen? Satz 6: Hau rein | Frage 1: nicht erfüllt, Satz 6 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
+7 | Satz 1: Defekte Lampen in der Sporthalle Satz 2: Sehr geehrter Herr Aydın, Satz 3: in unserer Sporthalle sind seit zwei Wochen drei Lampen defekt. Satz 4: Beim Training am Abend ist es deshalb an einer Seite dunkel. Satz 5: Könnten Sie die Lampen bitte austauschen lassen? Satz 6: Viele liebe Grüße | Frage 1: nicht erfüllt, Satz 6 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
 8 | Satz 1: Defekte Lampen in der Sporthalle Satz 2: Sehr geehrter Herr Aydın, Satz 3: in unserer Sporthalle sind seit zwei Wochen drei Lampen defekt. Satz 4: Anscheinend ist es Ihnen völlig egal, dass wir im Dunkeln trainieren. Satz 5: Könnten Sie die Lampen bitte austauschen lassen? Satz 6: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 4 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
-9 | Satz 1: Führung für unsere Klasse Satz 2: Sehr geehrte Damen und Herren, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Tschüssi und bis bald | Frage 1: nicht erfüllt, Satz 5 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
+9 | Satz 1: Führung für unsere Klasse Satz 2: Sehr geehrte Damen und Herren, Satz 3: unsere Klasse möchte im Mai das Museum besuchen. Satz 4: Bieten Sie an einem Freitag eine Führung an? Satz 5: Liebe Grüße und bis bald | Frage 1: nicht erfüllt, Satz 5 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
 10 | Satz 1: Defekte Lampen in der Sporthalle Satz 2: Sehr geehrter Herr Aydın, Satz 3: in unserer Sporthalle sind seit zwei Wochen drei Lampen defekt. Satz 4: Beim Training am Abend ist es deshalb an einer Seite dunkel. Satz 5: Kümmern Sie sich gefälligst darum. Satz 6: Mit freundlichen Grüßen | Frage 1: nicht erfüllt, Satz 5 | Frage 1: erfüllt | Frage 1: nicht erfüllt, Satz 1
 ```
 

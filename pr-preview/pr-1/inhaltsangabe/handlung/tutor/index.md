@@ -47,6 +47,8 @@ Lies eine Erzählung und hol die wichtigen Schritte der Handlung heraus, in der 
 
 Johann Peter Hebel erzählt „Der kluge Richter“ (1811). Lies die Geschichte ganz, dann markiere. „Beide
 bestunden auf“ heißt: Beide blieben dabei. „Versehrt“ heißt beschädigt.
+Weitere Wörter: „daselbst“ = dort, „beträchtlich“ = groß, „unbescholten“ = ehrlich, „Rechtschaffenheit“ =
+Ehrlichkeit, „das nämliche“ = dasselbe, „der Letztere“ = der zuletzt Genannte, „der Erstere“ = der zuerst Genannte.
 
 - Aufgabe `richter-markieren` (unten)
 

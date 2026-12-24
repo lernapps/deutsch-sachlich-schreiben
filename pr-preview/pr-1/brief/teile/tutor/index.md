@@ -157,8 +157,7 @@ Eine E-Mail ohne Betreff oder mit dem Betreff „Hallo“: Niemand sieht, worum 
   - Nr. 38: Kim meldet sich per E-Mail bei der Schulbücherei. Bau die Mail zusammen. - Mithelfen in der Bücherei - Mit freundlichen Grüßen - Sehr geehrte Frau Sommer, - ich würde gern mittwochs beim Einräumen helfen. - An: Adresse der Schulbücherei - Kim Berger, Klasse 8a → Lösung: 1. Mithelfen in der Bücherei 2. An: Adresse der Schulbücherei 3. Sehr geehrte Frau Sommer, 4. ich würde gern mittwochs beim Einräumen helfen. 5. Mit freundlichen Grüßen 6. Kim Berger, Klasse 8a
   - Nr. 39: Kim meldet sich per E-Mail bei der Schulbücherei. Bau die Mail zusammen. - Kim Berger, Klasse 8a - ich würde gern mittwochs beim Einräumen helfen. - Mithelfen in der Bücherei - Sehr geehrte Frau Sommer, - An: Adresse der Schulbücherei - Mit freundlichen Grüßen → Lösung: 1. Mithelfen in der Bücherei 2. An: Adresse der Schulbücherei 3. Sehr geehrte Frau Sommer, 4. ich würde gern mittwochs beim Einräumen helfen. 5. Mit freundlichen Grüßen 6. Kim Berger, Klasse 8a
   - Nr. 40: Kim meldet sich per E-Mail bei der Schulbücherei. Bau die Mail zusammen. - Mithelfen in der Bücherei - An: Adresse der Schulbücherei - Mit freundlichen Grüßen - Sehr geehrte Frau Sommer, - Kim Berger, Klasse 8a - ich würde gern mittwochs beim Einräumen helfen. → Lösung: 1. Mithelfen in der Bücherei 2. An: Adresse der Schulbücherei 3. Sehr geehrte Frau Sommer, 4. ich würde gern mittwochs beim Einräumen helfen. 5. Mit freundlichen Grüßen 6. Kim Berger, Klasse 8a
-  - Nr. 41: Kim meldet sich per E-Mail bei der Schulbücherei. Bau die Mail zusammen. - ich würde gern mittwochs beim Einräumen helfen. - Mithelfen in der Bücherei - An: Adresse der Schulbücherei - Kim Berger, Klasse 8a - Mit freundlichen Grüßen - Sehr geehrte Frau Sommer, → Lösung: 1. Mithelfen in der Bücherei 2. An: Adresse der Schulbücherei 3. Sehr geehrte Frau Sommer, 4. ich würde gern mittwochs beim Einräumen helfen. 5. Mit freundlichen Grüßen 6. Kim Berger, Klasse 8a
-- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe brief-ordnen
 
@@ -215,7 +214,7 @@ Eine E-Mail ohne Betreff oder mit dem Betreff „Hallo“: Niemand sieht, worum 
 
 - Aufgabe: Ein Brief ist angekommen, aber etwas fehlt. Welcher Teil ist es?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Bücherei weiß nicht, wohin sie antworten soll. – Absender; Niemand weiß, ob „nächste Woche“ schon vorbei ist. – Datum; Man muss alles lesen, um das Thema zu erfahren. – Betreff; Der Brief beginnt, ohne jemanden anzusprechen. – Anrede
+- Lösung: Die Bücherei weiß nicht, wohin sie antworten soll. – Absender; Niemand weiß, ob „nächste Woche“ schon vorbei ist. – Datum; Man muss alles lesen, um das Thema zu erfahren. – Betreff; Der Brief beginnt, ohne jemanden anzusprechen. – Anrede; Der Brief endet mitten im Anliegen, ohne Abschied. – Grußformel; Auf dem Umschlag steht nicht, wer den Brief bekommt. – Empfänger
 - Erklärung: Jeder Teil beantwortet eine Frage der Person, die den Brief liest. Fehlt er, bleibt die Frage offen.
 - Link: [../?via=tutor#was-fehlt](../?via=tutor#was-fehlt)
 

@@ -45,6 +45,9 @@ Schreib eine Inhaltsangabe zu einem Märchen und prüf zum Schluss einen Text in
 
 ### Die Geschichte
 
+Diese Wörter kommen vor: „Irden“ heißt aus Ton. „Schalt“ heißt schimpfte. Ein „Heller“ ist eine kleine Münze. Ein
+„Tröglein“ ist ein kleiner Futtertrog. „Alsofort“ heißt sofort.
+
 > Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm.
 > Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch, und es floss
 > ihm auch etwas wieder aus dem Mund. Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der
@@ -66,8 +69,7 @@ Schreib eine Inhaltsangabe zu einem Märchen und prüf zum Schluss einen Text in
 
 ### Plane
 
-„Irden“ heißt aus Ton. Ein „Tröglein“ ist ein kleiner Futtertrog. Ordne die Schritte den Stationen des
-Schreibfahrplans zu.
+Ordne die Schritte den Stationen des Schreibfahrplans zu. Tipp eine Karte an, dann eine Station.
 
 - Aufgabe `fahrplan-inhaltsangabe` (unten)
 
@@ -77,7 +79,7 @@ Schreibfahrplans zu.
 
 - Aufgabe `inhaltsangabe-grosvater` (unten)
 
-### Alle fünf Fragen
+### Prüfen mit der Checkliste
 
 Deine Checkliste der Sachlichkeit hat jetzt fünf Fragen. Prüfe zuerst einen Text über eine Geschichte.
 
@@ -92,7 +94,8 @@ Zum Schluss prüfst du eine Form, die noch nicht dran war: eine E-Mail an den Ve
 **Flyer des Vereins:** Vorlesenachmittag am Samstag, 16. Mai, ab 15 Uhr in der Stadtbücherei. Jede Gruppe liest
 höchstens zehn Minuten. Anmeldung bis 2. Mai. Auf dem Flyer ist ein Fuchs mit einem Buch gezeichnet.
 
-**Notiz:** Mira aus deiner Gruppe hat gesagt: „Die Geschichte dauert nur fünf Minuten.“
+**Notiz:** Deine Gruppe liest „Der alte Großvater und der Enkel“. Mira aus deiner Gruppe hat gesagt: „Die Geschichte
+dauert nur fünf Minuten.“
 
 - Aufgabe `email-pruefen` (unten)
 
@@ -150,11 +153,11 @@ höchstens zehn Minuten. Anmeldung bis 2. Mai. Auf dem Flyer ist ein Fuchs mit e
 - Aufgabe: Welcher Basissatz passt zu dieser Geschichte am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In dem Märchen der Brüder Grimm geht es um einen zerbrochenen Teller. – Ein Ereignis, das nur eine Stelle betrifft, und der Titel fehlt.
-  - ✗ In „Der alte Großvater und der Enkel“ geht es um ein Tröglein aus Holz. – Das Tröglein ist ein Ereignis. Textsorte, Verfasser und Jahr fehlen.
-  - ✓ In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt vor alten Menschen. – Alle Angaben stehen da, und am Ende ein Thema, das für die ganze Geschichte gilt.
-  - ✗ Die Brüder Grimm erzählen in ihrem Märchen von 1857 eine sehr traurige Geschichte über einen armen Opa. – „Sehr traurig“ und „arm“ sind Wertungen, der Titel fehlt, ein Thema auch.
-- Lösung: In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt vor alten Menschen.
+  - ✗ In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um eine zerbrochene kleine Schüssel. – Die Angaben stimmen, aber die Schüssel ist nur ein Ereignis, kein Thema.
+  - ✗ In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um ein Tröglein aus kleinen Brettern. – Das Tröglein ist ein Ereignis, kein Thema für die ganze Geschichte.
+  - ✓ In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um den Respekt vor alten Menschen. – Alle Angaben stehen da, und am Ende ein Thema, das für die ganze Geschichte gilt.
+  - ✗ In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um einen leider sehr armen alten Opa. – „Leider“ und „arm“ sind Wertungen, und ein Thema fehlt.
+- Lösung: In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm von 1857 geht es um den Respekt vor alten Menschen.
 - Erklärung: Der Basissatz nennt Textsorte, Titel, Verfasser, Jahr und Thema.
 - Link: [../?via=tutor#basissatz-grosvater](../?via=tutor#basissatz-grosvater)
 
@@ -211,7 +214,7 @@ Nr. | Text | Lösung | F1 | F2 | F3
 - Aufgabe: Ein Entwurf: „Hey Lesefüchse! Der Fuchs auf eurem Flyer freut sich bestimmt schon auf uns. Wir möchten am 26. Mai bei euch lesen. Die Geschichte dauert nur fünf Minuten. Es war ein alter Mann, dem zitterten die Knie, und das war echt traurig. Meldet euch!“ Prüfe den Entwurf mit allen fünf Fragen. Schreib zu jeder Frage den Mangel auf und dann eine bessere E-Mail.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Frage 1: Anrede, Ton und Gruß passen zu einem Verein. Quelle: [/brief/brief-pruefen/#regel](../../../brief/brief-pruefen/#regel)
+  - P1 (Inhalt) Frage 1: Betreff, Anrede, Ton und Gruß passen zu einem Verein. Quelle: [/brief/brief-pruefen/#regel](../../../brief/brief-pruefen/#regel)
   - P2 (Inhalt) Frage 2: Ich sage zuerst, worum es geht, und gebe nichts Gedeutetes als gesehen aus. Quelle: [/bild/sehen-und-wirkung/#regel](../../../bild/sehen-und-wirkung/#regel)
   - P3 (Inhalt) Frage 3: Datum und Angaben stimmen mit dem Flyer überein. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
   - P4 (Inhalt) Frage 4: Miras Aussage ist als fremde Aussage erkennbar. Quelle: [/wiedergeben/eigene-wiedergabe/#regel](../../../wiedergeben/eigene-wiedergabe/#regel)

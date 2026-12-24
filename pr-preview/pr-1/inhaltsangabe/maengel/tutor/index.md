@@ -163,10 +163,10 @@ Interaktiv: Die fünfte Frage: Steht mein Text über eine Geschichte im Präsens
 - Aufgabe: „Der Finder bringt das Tuch, das der Reiche ___.“ Was passt, weil das Verlieren vorher war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ verlieren wird – Das Futur liegt später, nicht vorher.
+  - ✗ verlor – Präteritum passt nicht in eine Inhaltsangabe.
   - ✓ verloren hat – Perfekt für das, was vor dem Bringen passiert ist.
-  - ✗ verliert gerade – Dann würde beides gleichzeitig passieren.
-  - ✗ verlieren kann – „Kann“ sagt, was möglich ist, nicht, was vorher war.
+  - ✗ verliert – Dann würde beides gleichzeitig passieren.
+  - ✗ verloren hatte – Das Plusquamperfekt gehört zum Erzählen im Präteritum.
 - Lösung: verloren hat
 - Erklärung: Erzählt ist im Präsens, Früheres im Perfekt.
 - Link: [../?via=tutor#perfekt-vorher](../?via=tutor#perfekt-vorher)
