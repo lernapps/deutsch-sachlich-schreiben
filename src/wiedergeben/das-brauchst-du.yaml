@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Die indirekte Rede mit dem Konjunktiv I kurz wiederholt.
+recap: [deutsch/indirekte-rede]
+scope: |
+  Wiederholung: indirekte Rede mit dem Konjunktiv I erkennen (er sei, sie habe, es komme) und von wörtlicher Rede und
+  dem Indikativ unterscheiden. Neue Formen bildet das Kind hier nicht.
+blocks:
+  - type: text
+    text: |
+      **Indirekte Rede** kennst du schon: Du kannst wörtliche Rede mit dem Konjunktiv I in indirekte Rede umwandeln.
+      Hier musst du diese Formen vor allem wiedererkennen.
+  - type: table
+    caption: So sieht die Rede aus
+    header: ["Art", "Beispiel"]
+    rows:
+      - ["wörtliche Rede", "Paul sagt: „Ich komme später.“"]
+      - ["indirekte Rede im Konjunktiv I", "Paul sagt, er komme später."]
+      - ["sein, haben, können", "er sei, er habe, er könne"]
+  - type: text
+    text: |
+      Bei „er“, „sie“ und „es“ endet der Konjunktiv I meist auf **-e**: er kommt → er komme, er gibt → er gebe. Eine
+      Ausnahme ist „sei“. Sieht die Form wie der Indikativ aus (sie haben), nimmt man den Konjunktiv II: sie hätten.
+  - type: self-test
+    question: "Paul sagt: „Ich bin müde.“ Welche Fassung ist indirekte Rede im Konjunktiv I?"
+    options:
+      - text: Paul sagt, er sei müde.
+        correct: true
+        info: "„Sei“ ist der Konjunktiv I von „sein“."
+      - text: Paul sagt, er ist müde.
+        correct: false
+        info: "Auch das gibt Pauls Aussage wieder, aber „ist“ steht im Indikativ."
+      - text: "Paul sagt: „Ich bin müde.“"
+        correct: false
+        info: Das ist wörtliche Rede in Anführungszeichen.
+  - type: multiple-choice
+    id: konjunktiv-erkennen
+    text: In welchen Sätzen steht ein Verb im Konjunktiv I?
+    options:
+      - text: "Der Bus komme etwas später."
+        correct: true
+        info: "„Komme“ statt „kommt“."
+      - text: "Der Bus kommt etwas später."
+        correct: false
+        info: "„Kommt“ ist der Indikativ."
+      - text: "Die Halle sei heute geschlossen."
+        correct: true
+        info: "„Sei“ statt „ist“."
+      - text: "Die Halle wäre heute geschlossen."
+        correct: false
+        info: "„Wäre“ ist der Konjunktiv II."
+    explanation: Der Konjunktiv I zeigt an, dass du weitergibst, was jemand anderes gesagt hat.

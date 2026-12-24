@@ -1,0 +1,65 @@
+- id: halle-bericht
+  auftrag: "Ein Bericht für die Klasse über ein Gespräch mit der Hausmeisterin."
+  plan: "Frau Lenz, die Hausmeisterin, sagt: „Die Turnhalle bleibt nächste Woche geschlossen. Der Boden wird neu lackiert. Ich finde, der alte Boden war zu rutschig. Ab übernächster Woche darf wieder Sport gemacht werden.“"
+  fragen: [ton, material, fremd]
+  saetze:
+    - "Frau Lenz hat uns erklärt, dass die Turnhalle in der kommenden Woche nicht benutzt werden kann."
+    - "Laut der Hausmeisterin bekommt der Boden eine neue Lackschicht."
+    - "Ihrer Ansicht nach war der frühere Boden zu glatt."
+    - "Wie sie weiter berichtet, ist ab der Woche danach wieder Sport möglich."
+  maengel:
+    - { frage: fremd, satz: 1, text: "Die Turnhalle bleibt nächste Woche geschlossen." }
+    - { frage: fremd, satz: 2, text: "Der Boden wird neu lackiert." }
+    - {
+        frage: material,
+        satz: 1,
+        text: "Frau Lenz hat uns erklärt, dass die Turnhalle in dieser Woche nicht benutzt werden kann.",
+      }
+    - { frage: material, satz: 2, text: "Laut der Hausmeisterin bekommt die Halle einen ganz neuen Boden." }
+    - { frage: material, satz: 4, text: "Wie sie weiter berichtet, ist erst in einem Monat wieder Sport möglich." }
+    - { frage: ton, satz: 3, text: "Ihrer Ansicht nach war der frühere Boden voll die Rutschbahn." }
+    - { frage: ton, satz: 1, text: "Frau Lenz hat uns gesteckt, dass die Turnhalle nächste Woche dicht ist." }
+    - { frage: fremd, satz: 4, text: "Ab übernächster Woche darf wieder Sport gemacht werden." }
+    - { frage: material, satz: 3, text: "Ihrer Ansicht nach war der frühere Boden viel zu dunkel." }
+- id: flohmarkt
+  auftrag: "Eine Nachricht für die Eltern über das Gespräch mit der Schülersprecherin."
+  plan: "Lea, die Schülersprecherin, sagt: „Wir veranstalten im Mai einen Flohmarkt auf dem Schulhof. Die Einnahmen gehen an das Tierheim. Ich glaube, dass sehr viele mitmachen werden. Man kann sich bis zum ersten April anmelden.“"
+  fragen: [ton, material, fremd]
+  saetze:
+    - "Lea berichtet, dass die Schülerschaft im Mai auf dem Pausenhof gebrauchte Sachen verkaufen will."
+    - "Wie sie sagt, bekommt das Tierheim das eingenommene Geld."
+    - "Sie vermutet, dass sich viele beteiligen."
+    - "Nach ihren Angaben ist die Anmeldung bis zum ersten April möglich."
+  maengel:
+    - { frage: fremd, satz: 2, text: "Die Einnahmen gehen an das Tierheim." }
+    - { frage: fremd, satz: 4, text: "Man kann sich bis zum ersten April anmelden." }
+    - {
+        frage: material,
+        satz: 1,
+        text: "Lea berichtet, dass die Schülerschaft im Juni auf dem Pausenhof gebrauchte Sachen verkaufen will.",
+      }
+    - { frage: material, satz: 3, text: "Sie weiß, dass sich alle beteiligen." }
+    - { frage: material, satz: 4, text: "Nach ihren Angaben ist die Anmeldung nur am ersten April möglich." }
+    - { frage: ton, satz: 2, text: "Wie sie sagt, sackt das Tierheim die ganze Kohle ein." }
+    - { frage: ton, satz: 1, text: "Lea hat erzählt, dass im Mai auf dem Pausenhof ein mega Flohmarkt steigt." }
+    - { frage: fremd, satz: 1, text: "Wir veranstalten im Mai einen Flohmarkt auf dem Schulhof." }
+    - { frage: material, satz: 2, text: "Wie sie sagt, bekommt die Schule das eingenommene Geld." }
+- id: handball
+  auftrag: "Ein Artikel für die Schülerzeitung über ein Gespräch mit dem Trainer."
+  plan: "Herr Demir, der Trainer, sagt: „Wir trainieren zweimal pro Woche. Im März haben wir ein Turnier. Unsere Abwehr ist, glaube ich, die stärkste in der Liga. Neue sind bei uns willkommen.“"
+  fragen: [ton, material, fremd]
+  saetze:
+    - "Herr Demir erzählt, dass seine Mannschaft an zwei Tagen in der Woche übt."
+    - "Nach seinen Worten steht im März ein Turnier an."
+    - "Er hält die Verteidigung des Teams für die beste der Liga."
+    - "Wer neu dazukommen möchte, ist laut Herrn Demir herzlich eingeladen."
+  maengel:
+    - { frage: fremd, satz: 2, text: "Im März haben wir ein Turnier." }
+    - { frage: fremd, satz: 4, text: "Neue sind bei uns willkommen." }
+    - { frage: material, satz: 1, text: "Herr Demir erzählt, dass seine Mannschaft an drei Tagen in der Woche übt." }
+    - { frage: material, satz: 3, text: "Er ist sicher, dass die Verteidigung des Teams die beste der Welt ist." }
+    - { frage: material, satz: 4, text: "Laut Herrn Demir nimmt das Team zurzeit niemanden mehr auf." }
+    - { frage: ton, satz: 1, text: "Herr Demir erzählt, dass seine Truppe zweimal die Woche ackert." }
+    - { frage: ton, satz: 4, text: "Wer Bock hat, kann laut Herrn Demir einfach vorbeischneien." }
+    - { frage: fremd, satz: 1, text: "Wir trainieren zweimal pro Woche." }
+    - { frage: material, satz: 2, text: "Nach seinen Worten steht im Mai ein Turnier an." }
