@@ -248,11 +248,11 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
 
 ### Aufgabe zwei-sachen-verorten
 
-- Aufgabe: Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: die Männer mit den Spießen und die spitzen Berge.
+- Aufgabe: Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: das Haus mit dem Schild und die Kirche.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Jeder Satz nennt Ebene und Seite. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
   - P2 (Inhalt) Links und rechts zählen von mir aus. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
-- Musterantwort: Zum Beispiel: „Im Vordergrund links gehen drei Männer mit langen Spießen. Im Hintergrund rechts ragen spitze Berge auf.“
+- Musterantwort: Zum Beispiel: „Links im Vordergrund steht ein Haus mit einem Schild. Rechts im Mittelgrund liegt eine Kirche.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zwei-sachen-verorten](../?via=tutor#zwei-sachen-verorten)

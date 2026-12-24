@@ -176,8 +176,7 @@ Und nun die Bereiche. In welcher Ebene ist das?
   - Nr. 26: Ordne die Dinge aus „Die Jäger im Schnee“ den Bildebenen zu. Vordergrund · Mittelgrund · Hintergrund - die Kirche im Dorf - die spitzen Felsberge - die winzige Stadt in der weiten Ebene - die Männer mit den Spießen - der Busch mit den gelbbraunen Blättern - die hohen kahlen Baumstämme → Lösung: - die Kirche im Dorf → Mittelgrund - die spitzen Felsberge → Hintergrund - die winzige Stadt in der weiten Ebene → Hintergrund - die Männer mit den Spießen → Vordergrund - der Busch mit den gelbbraunen Blättern → Vordergrund - die hohen kahlen Baumstämme → Vordergrund
   - Nr. 27: Ordne die Dinge aus „Die Jäger im Schnee“ den Bildebenen zu. Vordergrund · Mittelgrund · Hintergrund - die Teiche mit den Menschen auf dem Eis - der Wagen mit dem Pferd - die hohen kahlen Baumstämme - die spitzen Felsberge - die Kirche im Dorf - der Busch mit den gelbbraunen Blättern → Lösung: - die Teiche mit den Menschen auf dem Eis → Mittelgrund - der Wagen mit dem Pferd → Mittelgrund - die hohen kahlen Baumstämme → Vordergrund - die spitzen Felsberge → Hintergrund - die Kirche im Dorf → Mittelgrund - der Busch mit den gelbbraunen Blättern → Vordergrund
   - Nr. 28: Ordne die Dinge aus „Die Jäger im Schnee“ den Bildebenen zu. Vordergrund · Mittelgrund · Hintergrund - die Teiche mit den Menschen auf dem Eis - die winzige Stadt in der weiten Ebene - der Busch mit den gelbbraunen Blättern - die hohen kahlen Baumstämme - die Hunde - die Männer mit den Spießen → Lösung: - die Teiche mit den Menschen auf dem Eis → Mittelgrund - die winzige Stadt in der weiten Ebene → Hintergrund - der Busch mit den gelbbraunen Blättern → Vordergrund - die hohen kahlen Baumstämme → Vordergrund - die Hunde → Vordergrund - die Männer mit den Spießen → Vordergrund
-  - Nr. 29: Ordne die Dinge aus „Die Jäger im Schnee“ den Bildebenen zu. Vordergrund · Mittelgrund · Hintergrund - die spitzen Felsberge - der Wagen mit dem Pferd - die Teiche mit den Menschen auf dem Eis - die Kirche im Dorf - die Hunde - die hohen kahlen Baumstämme → Lösung: - die spitzen Felsberge → Hintergrund - der Wagen mit dem Pferd → Mittelgrund - die Teiche mit den Menschen auf dem Eis → Mittelgrund - die Kirche im Dorf → Mittelgrund - die Hunde → Vordergrund - die hohen kahlen Baumstämme → Vordergrund
-- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe farben-satz
 
@@ -194,7 +193,9 @@ Und nun die Bereiche. In welcher Ebene ist das?
 
 ### Aufgabe anfang-selbst
 
-- Aufgabe: Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen. Das Bild zeigt von hinten einen Mann auf einem Felsen. Vor ihm liegen Nebel, Felsen und Berge.
+- Aufgabe: Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen.
+- Material:
+  - Bild: Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel. Bildunterschrift: Caspar David Friedrich: „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand, 94,8 cm hoch und 74,8 cm breit, Hamburger Kunsthalle. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg)
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich nenne Künstler, Titel, Jahr und Art des Bildes. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
