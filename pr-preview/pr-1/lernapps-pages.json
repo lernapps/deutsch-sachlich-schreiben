@@ -18,6 +18,20 @@
       "competencies": [
         "informierender-text-aus-material"
       ]
+    },
+    {
+      "path": "material/material-ordnen/",
+      "title": "Erst ordnen, dann schreiben",
+      "competencies": [
+        "informierender-text-aus-material"
+      ]
+    },
+    {
+      "path": "material/text-schreiben/",
+      "title": "Du schreibst aus Material",
+      "competencies": [
+        "informierender-text-aus-material"
+      ]
     }
   ]
 }

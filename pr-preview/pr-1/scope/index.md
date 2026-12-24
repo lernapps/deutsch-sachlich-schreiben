@@ -17,6 +17,17 @@ Ein informierender Text enthält nur, was das Material hergibt. Jeder Satz hat e
 nicht drin, oder ist eine Wertung (lobt, tadelt oder rät). Nur belegte Sätze kommen in den Text, mit eigenen Worten.
 Aus Zahlen folgt, was genannt wurde, nicht was man tun sollte.
 
+### Erst ordnen, dann schreiben
+
+Bevor du schreibst, ordnest du die Angaben: nach Teilthemen (zum Beispiel wann und wo, was es gibt, wer mitmacht),
+nicht nach den Zetteln, auf denen sie stehen. Der Text beginnt mit dem, worum es geht, dann folgen die Teilthemen,
+am Schluss steht, was die Lesenden tun können.
+
+### Du schreibst aus Material
+
+Du schreibst aus drei Materialien einen informierenden Text und prüfst ihn mit der Checkliste der Sachlichkeit.
+Dritte Frage: Stammt jede Information aus der Vorlage, und ist sie richtig wiedergegeben?
+
 ## Gehört nicht dazu
 
 - Leserbrief
