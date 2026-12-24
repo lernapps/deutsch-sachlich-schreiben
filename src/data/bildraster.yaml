@@ -1,0 +1,8 @@
+# Die Dinge im Bildraster (Komponente Bildraster, E20). `figur` wählt die Zeichnung in Bildraster.vue.
+- { id: baum, der: der Baum, ein: ein Baum, tut: steht }
+- { id: haus, der: das Haus, ein: ein Haus, tut: steht }
+- { id: hund, der: der Hund, ein: ein Hund, tut: sitzt }
+- { id: ball, der: der Ball, ein: ein Ball, tut: liegt }
+- { id: bank, der: die Bank, ein: eine Bank, tut: steht }
+- { id: zelt, der: das Zelt, ein: ein Zelt, tut: steht }
+- { id: schneemann, der: der Schneemann, ein: ein Schneemann, tut: steht }

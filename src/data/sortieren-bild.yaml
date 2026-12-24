@@ -1,0 +1,94 @@
+- id: jaeger-bereiche
+  auftrag: "Ordne die Dinge aus „Die Jäger im Schnee“ den Bildebenen zu."
+  faecher:
+    - { id: vorn, name: Vordergrund }
+    - { id: mitte, name: Mittelgrund }
+    - { id: hinten, name: Hintergrund }
+  karten:
+    - { id: hunde, text: "die Hunde", fach: vorn, hinweis: "Sie sind groß und ganz unten." }
+    - { id: maenner, text: "die Männer mit den Spießen", fach: vorn, hinweis: "Sie sind groß und nah am unteren Rand." }
+    - {
+        id: busch,
+        text: "der Busch mit den gelbbraunen Blättern",
+        fach: vorn,
+        hinweis: "Er wächst ganz unten am Bildrand.",
+      }
+    - {
+        id: staemme,
+        text: "die hohen kahlen Baumstämme",
+        fach: vorn,
+        hinweis: "Schau, wo die Stämme unten den Boden berühren.",
+        grenzfall: "Die Äste reichen bis ganz oben, die Stämme stehen aber vorn im Schnee. Zählt, wo sie stehen.",
+      }
+    - {
+        id: eis,
+        text: "die Teiche mit den Menschen auf dem Eis",
+        fach: mitte,
+        hinweis: "Sie liegen unten im Tal, die Menschen sind klein.",
+      }
+    - {
+        id: kirche,
+        text: "die Kirche im Dorf",
+        fach: mitte,
+        hinweis: "Sie steht im Tal jenseits der Teiche, noch deutlich erkennbar.",
+      }
+    - {
+        id: wagen,
+        text: "der Wagen mit dem Pferd",
+        fach: mitte,
+        hinweis: "Er fährt neben dem Eis, die Figuren sind klein.",
+      }
+    - { id: berge, text: "die spitzen Felsberge", fach: hinten, hinweis: "Sie sind weit weg und blass." }
+    - {
+        id: stadt,
+        text: "die winzige Stadt in der weiten Ebene",
+        fach: hinten,
+        hinweis: "Sie ist fast so klein wie ein Punkt, weit weg am Horizont.",
+      }
+- id: jaeger-gesehen
+  auftrag: "Gesehen oder gedeutet? Ordne die Sätze zu „Die Jäger im Schnee“."
+  faecher:
+    - { id: gesehen, name: Das sehe ich }
+    - { id: gedeutet, name: Das deute ich }
+  karten:
+    - { id: baeume, text: "Die Bäume vorn tragen keine Blätter.", fach: gesehen, hinweis: "Kannst du darauf zeigen?" }
+    - {
+        id: feuer,
+        text: "Links brennt vor dem Haus ein Feuer.",
+        fach: gesehen,
+        hinweis: "Das Feuer ist im Bild gemalt.",
+      }
+    - {
+        id: vogel,
+        text: "Ein Vogel mit langem Schwanz fliegt über dem Tal.",
+        fach: gesehen,
+        hinweis: "Such den Vogel am Himmel.",
+      }
+    - { id: daecher, text: "Auf den Dächern liegt Schnee.", fach: gesehen, hinweis: "Du siehst die weißen Dächer." }
+    - { id: himmel, text: "Der Himmel ist graugrün.", fach: gesehen, hinweis: "Die Farbe kannst du am Bild prüfen." }
+    - {
+        id: enttaeuscht,
+        text: "Die Jäger sind enttäuscht über die Jagd.",
+        fach: gedeutet,
+        hinweis: "Kann man ein Gefühl ohne Gesicht sehen?",
+      }
+    - {
+        id: spass,
+        text: "Die Leute auf dem Eis haben großen Spaß.",
+        fach: gedeutet,
+        hinweis: "Du siehst Bewegungen, aber keine Gefühle.",
+      }
+    - {
+        id: muede,
+        text: "Die Jäger sind müde.",
+        fach: gedeutet,
+        hinweis: "Zeig mit dem Finger auf „müde“. Geht das?",
+        grenzfall: "Du siehst Männer, die leicht vorgebeugt durch den Schnee gehen. Dass sie müde sind, schließt du daraus. So darf es nur gekennzeichnet in den Text: „Sie wirken müde.“",
+      }
+    - {
+        id: kalt,
+        text: "Es ist bitterkalt.",
+        fach: gedeutet,
+        hinweis: "Kälte kann man nicht sehen. Was siehst du stattdessen?",
+        grenzfall: "Du siehst Schnee und Eis. „Bitterkalt“ ist ein Schluss daraus, und wie kalt es ist, zeigt kein Bild.",
+      }
