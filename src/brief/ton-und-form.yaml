@@ -42,12 +42,12 @@ blocks:
           - ["Schluss", "Bis dann", "Mit freundlichen Grüßen"]
       - type: definition
         term: Grußformel
-        explanation: "Die Grußformel ist die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“."
+        explanation: "Die Grußformel ist die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“."
       - type: text
         text: |
           Kennst du den Namen nicht, schreibst du „Sehr geehrte Damen und Herren,“.
 
-          Sachlich heißt auch: **kein Vorwurf** („Sie kümmert das ja nicht“), **kein Drängen** („endlich“, „sofort“) und
+          Sachlich heißt auch: **kein Vorwurf** („Ihnen ist das ja egal“), **kein Drängen** („endlich“, „sofort“) und
           **keine Ausrufezeichen** im Betreff.
 
           Für die Zeichen gilt:

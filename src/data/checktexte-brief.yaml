@@ -9,7 +9,7 @@
     - "Mit freundlichen Grüßen"
   varianten:
     - { satz: 1, text: "Betreff: Anfrage zu einer Führung im Mai" }
-    - { satz: 3, text: "wir würden gern im Mai mit unserer Klasse das Museum besuchen." }
+    - { satz: 3, text: "wir möchten im Mai mit der ganzen Klasse das Museum besuchen." }
     - { satz: 4, text: "Bitte teilen Sie mir bis Freitag mit, ob eine Führung möglich ist." }
     - { satz: 5, text: "Freundliche Grüße" }
   maengel:
@@ -19,7 +19,13 @@
         text: "Betreff: Ganz dringend: Führung gesucht!!!",
         hinweis: "Achte auf Ausrufezeichen und Drängen.",
       }
-    - { frage: ton, satz: 2, text: "Hallo zusammen,", hinweis: "Sieh dir an, wie die Empfänger angesprochen werden." }
+    - {
+        frage: ton,
+        satz: 2,
+        text: "Hallo zusammen,",
+        hinweis: "Sieh dir an, wie die Empfänger angesprochen werden.",
+        grund: "„Hallo zusammen“ ist zu locker für fremde Empfänger.",
+      }
     - {
         frage: ton,
         satz: 3,
@@ -32,7 +38,13 @@
         text: "Sie machen dann am Freitag eine Führung für uns, okay?",
         hinweis: "Wird hier gebeten oder bestimmt?",
       }
-    - { frage: ton, satz: 5, text: "Liebe Grüße und bis bald", hinweis: "So verabschiedet man sich von Bekannten." }
+    - {
+        frage: ton,
+        satz: 5,
+        text: "Liebe Grüße und bis bald",
+        hinweis: "So verabschiedet man sich von Bekannten.",
+        grund: "So verabschiedet man sich von Bekannten.",
+      }
 - id: halle
   auftrag: "Eine E-Mail an das Sportamt. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
   fragen: [ton]
@@ -47,10 +59,22 @@
     - { satz: 1, text: "Betreff: Licht in der Sporthalle ausgefallen" }
     - { satz: 3, text: "seit zwei Wochen brennen in unserer Sporthalle drei Lampen nicht." }
     - { satz: 4, text: "Am Abend können wir an einer Seite kaum noch trainieren." }
-    - { satz: 5, text: "Bitte lassen Sie die Lampen bis zu den Ferien austauschen." }
+    - { satz: 5, text: "Wir bitten Sie, die Lampen austauschen zu lassen." }
   maengel:
-    - { frage: ton, satz: 1, text: "Betreff: Macht endlich das Licht an!", hinweis: "Ist das höflich gebeten?" }
-    - { frage: ton, satz: 2, text: "Hi Herr Aydın,", hinweis: "Sieh dir an, wie der Empfänger angesprochen wird." }
+    - {
+        frage: ton,
+        satz: 1,
+        text: "Betreff: Macht endlich das Licht an!",
+        hinweis: "Ist das höflich gebeten?",
+        grund: "„Endlich“ drängt, und das Ausrufezeichen macht daraus einen Befehl.",
+      }
+    - {
+        frage: ton,
+        satz: 2,
+        text: "Hi Herr Aydın,",
+        hinweis: "Sieh dir an, wie der Empfänger angesprochen wird.",
+        grund: "„Hi“ sagt man zu Bekannten.",
+      }
     - {
         frage: ton,
         satz: 3,
@@ -69,7 +93,13 @@
         text: "Könnt ihr die Lampen bitte austauschen lassen?",
         hinweis: "Schau genau auf die Anrede im Satz.",
       }
-    - { frage: ton, satz: 6, text: "Viele liebe Grüße", hinweis: "So verabschiedet man sich von Bekannten." }
+    - {
+        frage: ton,
+        satz: 6,
+        text: "Viele liebe Grüße",
+        hinweis: "So verabschiedet man sich von Bekannten.",
+        grund: "So verabschiedet man sich von Bekannten.",
+      }
 - id: buecherei
   auftrag: "Eine E-Mail an die Leiterin einer Bücherei. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
   fragen: [ton]
@@ -92,16 +122,40 @@
         text: "Betreff: Hilfe!!! Mein Ausweis!!!",
         hinweis: "Achte auf Ausrufezeichen und Drängen.",
       }
-    - { frage: ton, satz: 2, text: "Liebe Aylin,", hinweis: "Sieh dir an, wie die Empfängerin angesprochen wird." }
-    - { frage: ton, satz: 3, text: "mein Ausweis ist bald für die Tonne.", hinweis: "Achte auf Umgangssprache." }
+    - {
+        frage: ton,
+        satz: 2,
+        text: "Liebe Aylin,",
+        hinweis: "Sieh dir an, wie die Empfängerin angesprochen wird.",
+        grund: "Vorname und „Liebe“ passen nur, wenn man sich duzt.",
+      }
+    - {
+        frage: ton,
+        satz: 3,
+        text: "mein Ausweis ist bald für die Tonne.",
+        hinweis: "Achte auf Umgangssprache.",
+        grund: "„Für die Tonne“ ist Umgangssprache.",
+      }
     - {
         frage: ton,
         satz: 4,
         text: "Sagen Sie mir sofort, wie das mit dem Verlängern geht.",
         hinweis: "Wird hier gebeten oder befohlen?",
       }
-    - { frage: ton, satz: 5, text: "Ich hoffe, diesmal antworten Sie auch wirklich.", hinweis: "Achte auf Vorwürfe." }
-    - { frage: ton, satz: 6, text: "Tschüss und bis dann", hinweis: "So verabschiedet man sich von Bekannten." }
+    - {
+        frage: ton,
+        satz: 5,
+        text: "Ich hoffe, diesmal antworten Sie auch wirklich.",
+        hinweis: "Achte auf Vorwürfe.",
+        grund: "Das unterstellt, dass sie sonst nicht antwortet: ein Vorwurf.",
+      }
+    - {
+        frage: ton,
+        satz: 6,
+        text: "Tschüss und bis dann",
+        hinweis: "So verabschiedet man sich von Bekannten.",
+        grund: "So verabschiedet man sich von Bekannten.",
+      }
 - id: schulleitung
   auftrag: "Eine E-Mail an den Schulleiter. Betreff, Anrede und Grußformel zählen als eigene Sätze. Der Name darunter fehlt hier."
   fragen: [ton]
@@ -114,9 +168,9 @@
     - "Mit freundlichen Grüßen"
   varianten:
     - { satz: 1, text: "Betreff: Vorschlag für die große Pause" }
-    - { satz: 3, text: "wir aus der Klasse hätten gern eine Spielekiste für die große Pause." }
+    - { satz: 3, text: "wir hätten in unserer Klasse gern eine Spielekiste für die große Pause." }
     - { satz: 4, text: "Bisher gibt es auf dem Hof wenig, womit man spielen kann." }
-    - { satz: 5, text: "Bitte geben Sie uns bis Freitag einen Termin für ein kurzes Gespräch." }
+    - { satz: 5, text: "Bitte nennen Sie uns einen Termin für ein kurzes Gespräch." }
   maengel:
     - {
         frage: ton,
@@ -124,7 +178,13 @@
         text: "Betreff: WIR WOLLEN SPIELE!",
         hinweis: "Achte darauf, ob der Betreff ruhig informiert.",
       }
-    - { frage: ton, satz: 2, text: "Hey Herr Sommer,", hinweis: "Sieh dir an, wie der Empfänger angesprochen wird." }
+    - {
+        frage: ton,
+        satz: 2,
+        text: "Hey Herr Sommer,",
+        hinweis: "Sieh dir an, wie der Empfänger angesprochen wird.",
+        grund: "„Hey“ sagt man zu Bekannten.",
+      }
     - {
         frage: ton,
         satz: 3,
@@ -143,4 +203,10 @@
         text: "Sie müssen uns die Kiste einfach erlauben.",
         hinweis: "Wird hier gebeten oder bestimmt?",
       }
-    - { frage: ton, satz: 6, text: "Also dann, macht’s gut", hinweis: "So verabschiedet man sich von Bekannten." }
+    - {
+        frage: ton,
+        satz: 6,
+        text: "Also dann, macht’s gut",
+        hinweis: "So verabschiedet man sich von Bekannten.",
+        grund: "So verabschiedet man sich von Bekannten.",
+      }

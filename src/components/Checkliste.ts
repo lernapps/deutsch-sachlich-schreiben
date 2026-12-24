@@ -28,6 +28,8 @@ export interface Mangelstelle {
   offen?: string[] | undefined;
   /** Sagt nach einem übersehenen Mangel, worauf zu achten ist. */
   hinweis?: string | undefined;
+  /** Sagt in der Lösung, warum der Satz nicht passt. */
+  grund?: string | undefined;
 }
 export interface Vorlage {
   /** @verbatim */
@@ -54,6 +56,7 @@ export interface Mangel {
   frage: string;
   satz: number;
   hinweis?: string | undefined;
+  grund?: string | undefined;
 }
 export interface Aufgabe {
   modus: string;
@@ -81,9 +84,11 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     .map((s) => s.trim())
     .filter(Boolean);
   const vorlagen = nur.length === 0 ? d.vorlagen : d.vorlagen.filter((v) => nur.includes(v.id));
-  const vorlage = vorlagen[ganz(vorlagen.length)] as Vorlage;
+  // Mit `alle` folgen Vorlage und Mängelzahl aus der Nummer: Die Runtime nimmt nur die ersten Nummern, sie sollen
+  // gleichmäßig verteilt sein.
+  const vorlage = vorlagen[d.alle ? (seed - 1) % vorlagen.length : ganz(vorlagen.length)] as Vorlage;
   const fragen = d.fragen.filter((f) => f.kapitel <= d.bisKapitel && vorlage.fragen.includes(f.id));
-  const wieviele = d.alle ? ganz(3) : 1 + ganz(2);
+  const wieviele = d.alle ? Math.floor((seed - 1) / vorlagen.length) % 3 : 1 + ganz(2);
   let frei = vorlage.maengel.filter((m) => fragen.some((f) => f.id === m.frage));
   const gewaehlt: Mangelstelle[] = [];
   while (gewaehlt.length < wieviele && frei.length > 0) {
@@ -91,7 +96,10 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     const ids = [...new Set(frei.map((m) => m.frage))];
     const id = ids[ganz(ids.length)] as string;
     const passend = frei.filter((m) => m.frage === id);
-    const m = passend[ganz(passend.length)] as Mangelstelle;
+    // Mit `alle` geht der erste Mangel reihum, damit jeder unter den ersten Nummern vorkommt.
+    const reihum = d.alle && gewaehlt.length === 0;
+    const runde = Math.floor((seed - 1) / (vorlagen.length * 3));
+    const m = (reihum ? frei[(runde * 2 + wieviele - 1) % frei.length] : passend[ganz(passend.length)]) as Mangelstelle;
     gewaehlt.push(m);
     frei = frei.filter((x) => (d.alle || x.frage !== m.frage) && x.satz !== m.satz);
   }
@@ -118,7 +126,12 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     saetze: teile.map((x) => x.text),
     fragen,
     maengel: gewaehlt
-      .map((m) => ({ frage: m.frage, satz: stelle(m), ...(m.hinweis ? { hinweis: m.hinweis } : {}) }))
+      .map((m) => ({
+        frage: m.frage,
+        satz: stelle(m),
+        ...(m.hinweis ? { hinweis: m.hinweis } : {}),
+        ...(m.grund ? { grund: m.grund } : {}),
+      }))
       .sort((a, b) => a.satz - b.satz),
     offen: gewaehlt.flatMap((m) =>
       (m.offen ?? []).filter((f) => fragen.some((x) => x.id === f)).map((frage) => ({ frage, satz: stelle(m) })),
@@ -211,6 +224,14 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: PropsCheck
 export const unanswered = (d: PropsCheckliste, _lang?: string) =>
   text(d, d.alle ? "chk.alle.unanswered" : "chk.unanswered");
 
+/** Mit `alle`: Urteil und Gründe in Sätzen. */
+function inWorten(task: Aufgabe, saetze: number[]): string {
+  if (saetze.length === 0) return "Jeder Satz passt.";
+  const kopf = `Satz ${saetze.join(" und ")} ${saetze.length === 1 ? "passt" : "passen"} nicht.`;
+  const gruende = task.maengel.filter((m) => saetze.includes(m.satz) && m.grund);
+  return [kopf, ...gruende.map((m) => `Satz ${m.satz}: ${m.grund}`)].join(" ");
+}
+
 export function describe(task: Aufgabe, d: PropsCheckliste, _lang?: string) {
   const aufgabe = [
     text(d, task.alle ? "chk.alle.auftrag" : "chk.auftrag"),
@@ -219,30 +240,40 @@ export function describe(task: Aufgabe, d: PropsCheckliste, _lang?: string) {
     ...task.saetze.map((s, i) => `Satz ${i + 1}: ${s}`),
     ...task.fragen.map((f) => `Frage ${f.nr}: ${f.text}`),
   ].join("\n");
-  const loesung = task.fragen
-    .map((f) => {
-      const s = stellenVon(task, f.id)[0];
-      return s === undefined
-        ? `Frage ${f.nr}: erfüllt`
-        : `Frage ${f.nr}: nicht erfüllt, Satz ${stellenVon(task, f.id).join(" und ")}`;
-    })
-    .join("; ");
+  const loesung = task.alle
+    ? inWorten(
+        task,
+        task.maengel.map((m) => m.satz),
+      )
+    : task.fragen
+        .map((f) => {
+          const s = stellenVon(task, f.id)[0];
+          return s === undefined
+            ? `Frage ${f.nr}: erfüllt`
+            : `Frage ${f.nr}: nicht erfüllt, Satz ${stellenVon(task, f.id).join(" und ")}`;
+        })
+        .join("; ");
   return { task: aufgabe, solution: loesung };
 }
 
 export const show = (answer: Antwort, task: Aufgabe, _d?: PropsCheckliste, _lang?: string): string =>
-  task.fragen
-    .map((f) => {
-      const u = answer[f.id];
-      return `Frage ${f.nr}: ${u?.urteil === "nicht-erfuellt" ? `nicht erfüllt, Satz ${gezeigt(u).join(" und ") || "?"}` : "erfüllt"}`;
-    })
-    .join("; ");
+  task.alle
+    ? inWorten(
+        task,
+        task.fragen.flatMap((f) => (answer[f.id]?.urteil === "nicht-erfuellt" ? gezeigt(answer[f.id] as Urteil) : [])),
+      )
+    : task.fragen
+        .map((f) => {
+          const u = answer[f.id];
+          return `Frage ${f.nr}: ${u?.urteil === "nicht-erfuellt" ? `nicht erfüllt, Satz ${gezeigt(u).join(" und ") || "?"}` : "erfüllt"}`;
+        })
+        .join("; ");
 
 export const about = {
   task: "Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.",
   answer: "Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes (bei manchen Übungen alle Nummern).",
   correct:
-    "Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.",
+    "Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht (bei manchen Übungen genau alle solchen Sätze).",
   mistakes: [
     "Einen Mangel übersehen und die Frage mit „erfüllt“ beantwortet.",
     "Aus Vorsicht „nicht erfüllt“ gewählt, obwohl die Frage erfüllt ist.",

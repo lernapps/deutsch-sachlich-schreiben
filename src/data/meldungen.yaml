@@ -44,7 +44,7 @@
 - { id: chk.alle.unanswered, text: "Passt der Ton überall? Wenn nicht, wähle alle Sätze, die nicht passen." }
 - {
     id: chk.alle.uebersehen,
-    text: "Noch nicht alles passt. Lies jeden Satz so, als würdest du ihn zum Empfänger sagen.",
+    text: "Nicht jeder Satz passt. Lies jeden Satz so, als würdest du ihn zum Empfänger sagen.",
   }
 - {
     id: chk.alle.zuviel,
