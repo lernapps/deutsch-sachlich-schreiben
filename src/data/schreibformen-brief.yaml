@@ -1,0 +1,21 @@
+- id: brief
+  name: Sachlicher Brief und E-Mail
+  checkliste: [Passt mein Ton zum Empfänger?]
+  auftraege:
+    - {
+        id: verein,
+        anlass: "Du möchtest in einer Gruppe des Sportvereins zur Probe mitmachen.",
+        adressat: "die Jugendleiterin des Vereins",
+        schreibform: E-Mail,
+      }
+  karten:
+    - { id: leser, text: "Ich überlege, wer die Mail liest und ob wir uns kennen.", stationen: [1] }
+    - { id: ziel, text: "Ich lege fest, was ich erreichen will.", stationen: [1] }
+    - { id: angaben, text: "Ich sammle, was die Leiterin wissen muss.", stationen: [2] }
+    - { id: folge, text: "Ich lege die Reihenfolge meiner Fragen fest.", stationen: [2] }
+    - { id: betreff, text: "Ich schreibe den Betreff und die Anrede.", stationen: [3] }
+    - { id: bitte, text: "Ich formuliere meine Bitte in ganzen Sätzen.", stationen: [3] }
+    - { id: ton, text: "Ich suche Sätze, die zu locker oder zu schroff klingen.", stationen: [4] }
+    - { id: zeichen, text: "Ich prüfe Komma, Punkt und das große „Sie“.", stationen: [4] }
+    - { id: frist, text: "Ich schaue nach, bis wann ich eine Antwort brauche.", stationen: [2] }
+    - { id: ohr, text: "Ich stelle mir vor, wie das für jemanden klingt, der mich nicht kennt.", stationen: [4] }

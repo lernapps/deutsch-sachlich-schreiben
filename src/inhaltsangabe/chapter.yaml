@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Basissatz und Inhaltsangabe
+summary: Du gibst eine Erzählung knapp und sachlich wieder, für alle, die sie nicht kennen.
+pages: [das-brauchst-du, basissatz, handlung, maengel, schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /inhaltsangabe/basissatz/#basissatz-bauen
+        - /inhaltsangabe/basissatz/#basissatz-pruefen
+        - /inhaltsangabe/handlung/#richter-markieren
+    - exercises:
+        - /inhaltsangabe/maengel/#richter-sortieren
+        - /inhaltsangabe/maengel/#perfekt-vorher
+        - /inhaltsangabe/schreiben/#schluss-pruefen

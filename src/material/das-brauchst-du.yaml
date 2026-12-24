@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Bericht, Diagramme lesen und Quellen prüfen kurz wiederholt.
+recap: [deutsch/bericht, deutsch/diagramme-lesen, deutsch/quellen-pruefen]
+recapTitles:
+  deutsch/bericht: Bericht
+  deutsch/diagramme-lesen: Diagramme lesen
+  deutsch/quellen-pruefen: Quellen prüfen
+scope: |
+  Wiederholung: Bericht (W-Fragen, sachlich), Diagramme lesen (Titel, dann Zahlen), Quellen prüfen (Wer, wann, wozu,
+  womit belegt).
+blocks:
+  - type: text
+    text: |
+      Drei Dinge kennst du schon. Du brauchst sie für den informierenden Text.
+  - type: table
+    caption: Was du für dieses Kapitel mitbringst
+    header: ["Das kannst du", "So geht es kurz"]
+    rows:
+      - [
+          "**Bericht:** über ein Ereignis sachlich und in zeitlicher Reihenfolge berichten",
+          "Beantworte die W-Fragen: Wer? Was? Wann? Wo? Wie? Warum? Schreib ohne deine Meinung.",
+        ]
+      - [
+          "**Tabellen und Diagramme lesen:** ihnen Informationen entnehmen",
+          "Lies zuerst den Titel: Wer wurde gefragt, und was wurde gezählt? Lies dann die Zahlen.",
+        ]
+      - ["**Quellen prüfen:** ob eine Seite verlässlich ist", "Frag: Wer hat es geschrieben? Wann? Wozu? Womit belegt?"]
+  - type: self-test
+    question: "Du suchst die heutigen Öffnungszeiten der Bücherei. Seite A nennt Autorin und Datum, ist aber fünf Jahre alt. Seite B ist die Seite der Schule und nennt den Stand von diesem Monat. Welche nimmst du?"
+    options:
+      - text: Seite B, weil sie aktuell ist und von der Schule kommt.
+        correct: true
+        info: Für Öffnungszeiten zählen Wann und Wer. Beides spricht für B.
+      - text: Seite A, weil sie eine Autorin nennt.
+        correct: false
+        info: Eine Autorin ist gut, aber fünf Jahre alte Zeiten können längst anders sein.
+      - text: Beide, und ich nehme die längere Zeitangabe.
+        correct: false
+        info: Wenn sich Quellen widersprechen, prüfst du, welche gilt, und wählst nicht nach Länge.

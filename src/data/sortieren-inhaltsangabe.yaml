@@ -1,0 +1,126 @@
+- id: richter-saetze
+  auftrag: "Jemand fasst „Der kluge Richter“ zusammen. Prüfe jeden Satz: Passt er, oder was stimmt nicht?"
+  faecher:
+    - { id: passt, name: Passt }
+    - { id: zeit, name: Falsche Zeit }
+    - { id: rede, name: Wörtliche Rede }
+    - { id: wertung, name: Wertung oder Spannung }
+  karten:
+    - {
+        id: verlust,
+        text: "Ein reicher Mann verliert eine Summe Geld.",
+        fach: passt,
+        hinweis: "Prüfe die Zeit, die Zeichen und die Wörter.",
+      }
+    - {
+        id: finder,
+        text: "Ein ehrlicher Mann bringt ihm das Geld, das er gefunden hat.",
+        fach: passt,
+        hinweis: "Das Finden liegt früher als das Bringen.",
+        grenzfall: "„Gefunden hat“ ist richtig: Das Finden ist vor dem Bringen passiert, also Perfekt.",
+      }
+    - {
+        id: richter,
+        text: "Vor dem Richter bleiben beide bei ihrer Behauptung.",
+        fach: passt,
+        hinweis: "Prüfe die Zeit, die Zeichen und die Wörter.",
+      }
+    - { id: ging, text: "Der Finder brachte das Geld zurück.", fach: zeit, hinweis: "In welcher Zeit steht „brachte“?" }
+    - { id: zaehlte, text: "Der Reiche zählte das Geld.", fach: zeit, hinweis: "Lies das Verb: Wann ist das?" }
+    - {
+        id: sagte,
+        text: "Der Reiche sagt: „Es fehlen 100 Taler.“",
+        fach: rede,
+        hinweis: "Achte auf die Anführungszeichen.",
+      }
+    - {
+        id: komm,
+        text: "Der Finder ruft: „Nimm dein Eigentum zurück!“",
+        fach: rede,
+        hinweis: "Achte auf die Anführungszeichen.",
+      }
+    - {
+        id: gemein,
+        text: "Der gemeine Reiche lügt ganz frech.",
+        fach: wertung,
+        hinweis: "Welche Wörter sagen, wie du es findest?",
+      }
+    - {
+        id: ploetzlich,
+        text: "Und dann kommt das Unglaubliche: Der Richter entscheidet!",
+        fach: wertung,
+        hinweis: "So wird etwas angekündigt, um Spannung zu machen.",
+      }
+    - {
+        id: tuch,
+        text: "Der Richter gibt das Tuch dem Finder.",
+        fach: passt,
+        hinweis: "Prüfe die Zeit, die Zeichen und die Wörter.",
+      }
+    - {
+        id: verlor,
+        text: "Der Reiche hatte das Tuch verloren.",
+        fach: zeit,
+        hinweis: "Welche Zeitform ist „hatte verloren“?",
+      }
+- id: thema-ereignis
+  auftrag: "Diese Satzenden stehen in Basissätzen. Nennt das Ende ein Thema oder nur ein Ereignis?"
+  faecher:
+    - { id: thema, name: Thema }
+    - { id: ereignis, name: Ereignis }
+  karten:
+    - {
+        id: zus,
+        text: "… um Zusammenhalt.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: niederlage,
+        text: "… um Diebstahl am Schulkiosk.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: streit,
+        text: "… um Streit um den Fensterplatz.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+        grenzfall: "Ein Streit um einen Platz ist ein einzelnes Ereignis. Erst „Streit und Versöhnung“ beschreibt, worum es im Ganzen geht.",
+      }
+    - {
+        id: versoehnung,
+        text: "… um Streit und Versöhnung.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: mut,
+        text: "… um den Mut, Nein zu sagen.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: zettel,
+        text: "… um Klingeln an der Haustür.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: verantwortung,
+        text: "… um eine Freundschaft, die sich bewähren muss.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: zaun,
+        text: "… um Flucht unter dem Gartenzaun.",
+        fach: ereignis,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }
+    - {
+        id: fremd,
+        text: "… um ein Leben zwischen zwei Sprachen.",
+        fach: thema,
+        hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
+      }

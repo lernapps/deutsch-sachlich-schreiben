@@ -1,0 +1,167 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das gehört nicht hinein
+description: Du findest, was in einer Inhaltsangabe falsch ist, und machst es besser.
+competencies: [inhaltsangabe]
+scope: |
+  Eine Inhaltsangabe steht im Präsens; was vor dem erzählten Zeitpunkt passiert ist, steht im Perfekt. Sie enthält keine
+  wörtliche Rede (höchstens indirekte Rede), keine Wertung und keine Spannung und erzählt nicht jede Einzelheit nach.
+  Fünfte Frage der Checkliste: Präsens, Basissatz, ohne wörtliche Rede und ohne Wertung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was stört?
+    blocks:
+      - type: text
+        text: |
+          Jemand schreibt über eine Geschichte für eine Klasse, die sie nicht kennt.
+      - type: single-choice
+        id: passender-satz
+        text: Welcher Satz passt in eine Inhaltsangabe?
+        options:
+          - text: "Plötzlich rief Ida: „Ich habe ihn!“"
+            correct: false
+            info: "Präteritum, Spannung und wörtliche Rede."
+          - text: "Ida hilft ihrem Bruder bei der Suche."
+            correct: true
+            info: "Präsens, sachlich, ohne Rede und ohne Urteil."
+          - text: "Zum Glück hilft ihm seine tolle Schwester."
+            correct: false
+            info: "„Zum Glück“ und „toll“ sind Wertungen."
+          - text: "Ida half ihrem Bruder bei der Suche."
+            correct: false
+            info: "Der Inhalt ist gut, aber das Präteritum passt nicht."
+        explanation: Sachlich heißt hier Präsens, ohne wörtliche Rede und ohne Urteil.
+  - type: section
+    id: regel
+    title: Vier Regeln
+    blocks:
+      - type: table
+        caption: So prüfst du jeden Satz
+        header: ["Regel", "Statt", "Besser"]
+        rows:
+          - ["Präsens", "Er verlor das Geld.", "Er verliert das Geld."]
+          - ["Früheres im Perfekt", "Er bringt, was er fand.", "Er bringt, was er gefunden hat."]
+          - ["Keine wörtliche Rede", "Er sagt: „Ich habe es.“", "Er sagt, er habe es."]
+          - ["Keine Wertung, keine Spannung", "Der gemeine Mann lügt!", "Der Mann behauptet etwas Falsches."]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Du erzählst wie in der Geschichte: „Da kam ein Mann.“ Eine Inhaltsangabe **berichtet**, was in ihr
+              passiert: „Ein Mann kommt.“
+  - type: section
+    id: uebung
+    title: Finde die Fehler
+    blocks:
+      - type: vue-component
+        id: richter-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-inhaltsangabe }
+          auswahl: richter-saetze
+          anzahl: 6
+          texte:
+            karte: "Was trifft auf den Satz zu?"
+            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte}. {hinweis}"
+            unbeantwortet: "Ordne jede Karte einem Fach zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "zaehlte": "zeit",
+                    "komm": "rede",
+                    "verlor": "zeit",
+                    "richter": "passt",
+                    "finder": "passt",
+                    "gemein": "wertung",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "zaehlte": "rede",
+                    "komm": "rede",
+                    "verlor": "zeit",
+                    "richter": "passt",
+                    "finder": "passt",
+                    "gemein": "wertung",
+                  },
+              }
+      - type: single-choice
+        id: indirekt
+        text: "Der Mann sagt: „Ich finde nur 700 Taler.“ Wie steht das in deiner Inhaltsangabe?"
+        options:
+          - text: "Der Mann behauptet, er fand nur 700 Taler."
+            correct: false
+            info: "„Fand“ ist Präteritum und macht aus der Rede eine Tatsache von früher."
+          - text: "Der Mann behauptet, ich finde nur 700 Taler."
+            correct: false
+            info: "„Ich“ meint jetzt dich. Aus „ich“ wird „er“."
+          - text: "Der Mann behauptet, er finde nur 700 Taler."
+            correct: true
+            info: "Konjunktiv I und „er“: So bleibt klar, dass es seine Behauptung ist."
+          - text: "Der Mann behauptet: „Ich finde nur 700 Taler.“"
+            correct: false
+            info: "Das ist noch immer wörtliche Rede."
+        explanation: Gib Gesagtes in indirekter Rede oder mit deinen Worten wieder.
+      - type: single-choice
+        id: perfekt-vorher
+        text: "„Der Finder bringt das Tuch, das der Reiche ___.“ Was passt, weil das Verlieren vorher war?"
+        options:
+          - text: verlor
+            correct: false
+            info: "Präteritum passt nicht in eine Inhaltsangabe."
+          - text: verloren hat
+            correct: true
+            info: "Perfekt für das, was vor dem Bringen passiert ist."
+          - text: verliert
+            correct: false
+            info: "Dann würde beides gleichzeitig passieren."
+          - text: verloren hatte
+            correct: false
+            info: "Das Plusquamperfekt gehört zum Erzählen im Präteritum."
+        explanation: "Erzählt ist im Präsens, Früheres im Perfekt."
+      - type: text
+        text: "Deine Checkliste bekommt die fünfte Frage, für Texte über Geschichten."
+      - type: vue-component
+        id: liste-5
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        nojs: |
+          Die fünfte Frage: Steht mein Text über eine Geschichte im Präsens, mit Basissatz, ohne wörtliche Rede und ohne
+          Wertung?
+      - type: vue-component
+        id: inhalt-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-inhaltsangabe }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { material: { urteil: erfuellt }, praesens: { urteil: nicht-erfuellt, stelle: 3 } } }
+          rejected:
+            - { seed: 1, answer: { material: { urteil: erfuellt }, praesens: { urteil: erfuellt } } }
+      - type: open-task
+        id: umschreiben-maengel
+        task: |
+          Jetzt du. Schreib diese zwei Sätze so um, dass sie in eine Inhaltsangabe passen:
+
+          „Da kam endlich der ehrliche Mann und rief: ‚Hier ist dein Geld!‘ Der fiese Reiche log sofort.“
+        points:
+          - { text: "Beide Sätze stehen im Präsens.", source: /inhaltsangabe/maengel/#regel }
+          - { text: "Es gibt keine wörtliche Rede mehr.", source: /inhaltsangabe/maengel/#regel }
+          - { text: "Kein Wort wertet oder macht Spannung.", source: /inhaltsangabe/maengel/#regel }
+        solution: |
+          Zum Beispiel: „Ein ehrlicher Mann bringt dem Reichen sein Geld zurück. Der Reiche behauptet daraufhin, dass ein
+          Teil fehle.“

@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer sagt das?
+description: Du zeigst deinen Lesern, dass eine Aussage nicht von dir stammt.
+competencies: [paraphrasieren]
+scope: |
+  Fremde Aussagen kennzeichnen: mit einem Redeeinleitungssatz (Die Trainerin sagt, dass …), mit „laut“, „nach Angaben“
+  oder „zufolge“ oder mit dem Konjunktiv I. Ohne Zeichen klingt ein Satz wie die eigene Behauptung. Gekennzeichnet allein
+  reicht nicht: Der Sinn muss stimmen. Konjunktiv I wird erkannt, nicht neu gebildet. Indirekte Rede steht ohne
+  Anführungszeichen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Meine Meinung oder ihre?
+    blocks:
+      - type: text
+        text: |
+          Du schreibst einen Bericht für die Klasse. Die Klassensprecherin hat dir gesagt, dass sie die neue Pausenregel
+          unfair findet. Du selbst hast keine Meinung dazu.
+      - type: single-choice
+        id: wessen-meinung
+        text: In welchem Satz ist klar, dass nur die Klassensprecherin die Regel unfair findet?
+        options:
+          - text: "Die neue Pausenregel ärgert die Sprecherin, denn sie ist unfair."
+            correct: false
+            info: "„Denn sie ist unfair“ behauptest du selbst."
+          - text: "Die neue Pausenregel ist unfair, sagt auch die Sprecherin."
+            correct: false
+            info: "„Auch“ heißt: Du findest das ebenfalls."
+          - text: "Die Regel, die die Sprecherin nennt, ist unfair."
+            correct: false
+            info: "Nur das Nennen gehört zu ihr, das Urteil „unfair“ ist deines."
+          - text: "Nach Ansicht der Sprecherin ist die neue Regel unfair."
+            correct: true
+            info: "„Nach Ansicht der Sprecherin“ gilt für den ganzen Satz."
+        explanation: Ein Zeichen wie „nach Ansicht der Sprecherin“ sagt, wessen Meinung der ganze Satz wiedergibt.
+  - type: section
+    id: regel
+    title: Drei Zeichen
+    blocks:
+      - type: text
+        text: |
+          Deine Leser verwechseln sonst fremde Aussagen mit deinen eigenen. Deshalb bekommt jede fremde Aussage ein
+          **Zeichen**. Am besten nennst du dabei, von wem sie stammt.
+      - type: definition
+        term: Redeeinleitungssatz
+        explanation: Ein **Redeeinleitungssatz** sagt, wer spricht, zum Beispiel „Die Trainerin sagt“ oder „Er erklärt“.
+      - type: table
+        caption: So zeigst du fremde Rede
+        header: ["Zeichen", "Beispiel"]
+        rows:
+          - ["Redeeinleitungssatz", "Die Trainerin sagt, dass das Training ausfällt."]
+          - ["„laut“, „nach Angaben“, „zufolge“", "Laut der Trainerin fällt das Training aus."]
+          - ["Konjunktiv I", "Die Trainerin ist nicht da. Sie sei krank."]
+      - type: text
+        text: |
+          Zeichen lassen sich verbinden: „Die Trainerin sagt, sie sei krank.“ Indirekte Rede steht **ohne Anführungszeichen**. Vor dem Nebensatz steht ein Komma. Im laufenden Bericht zeigt
+          auch der Konjunktiv I allein: „Die Halle sei gesperrt.“
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Nach einem gekennzeichneten Satz geht es ohne Zeichen weiter: „Die Trainerin sagt, sie sei krank. Das
+              Training fällt aus.“ Der zweite Satz klingt wie deine Behauptung.
+  - type: section
+    id: uebung
+    title: Zeichen finden, Fassungen prüfen
+    blocks:
+      - type: vue-component
+        id: zeichen-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-wiedergeben }
+          auswahl: signal
+          anzahl: 6
+          texte:
+            karte: "Woran erkennt man die fremde Rede?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    k-komme: konjunktiv,
+                    n-training: keines,
+                    l-angaben: laut,
+                    l-laut: laut,
+                    e-meint: einleitung,
+                    n-halle: keines,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    k-komme: keines,
+                    n-training: keines,
+                    l-angaben: laut,
+                    l-laut: laut,
+                    e-meint: einleitung,
+                    n-halle: keines,
+                  },
+              }
+      - type: text
+        text: |
+          Jetzt prüfst du beides: Stimmt der Sinn, und sieht man, dass jemand anderes spricht?
+      - type: vue-component
+        id: fassungen-pruefen
+        component: Wiedergabe
+        props:
+          aussagen: { data: wiedergabe }
+          texte:
+            auftrag: "Beurteile jede Fassung."
+            sagt: "{sprecher} sagt:"
+            fassung: "Fassung {n}"
+            korrekt: korrekt wiedergegeben
+            unmarkiert: nicht als fremd erkennbar
+            veraendert: Sinn verändert
+            unbeantwortet: "Wähle bei jeder Fassung ein Urteil."
+            falschZeichen: "Noch nicht richtig (Anzahl: {zahl}). Zu Fassung {n}: Such nach einem Zeichen: Redeeinleitung, „laut“ oder ein Verb wie „sei“ oder „habe“."
+            falschSinn: "Noch nicht richtig (Anzahl: {zahl}). Zu Fassung {n}: Vergleiche mit der Aussage: wann, wie oft, wie viele, sicher oder nur möglich?"
+            falschOhne: "Noch nicht richtig (Anzahl: {zahl}). Zu Fassung {n}: Stell dir vor, du liest nur diesen Satz. Woran merkst du, dass jemand anderes spricht?"
+        examples:
+          accepted:
+            - { seed: 1, answer: { f1: unmarkiert, f2: korrekt, f3: unmarkiert, f4: veraendert } }
+          rejected:
+            - { seed: 1, answer: { f1: unmarkiert, f2: korrekt, f3: unmarkiert, f4: korrekt } }
+      - type: multiple-choice
+        id: urheber-erkennbar
+        text: "Der Hausmeister findet: Die Fahrräder stehen im Weg. In welchen Sätzen erkennt man, dass er das sagt und nicht du?"
+        options:
+          - text: "Die Räder stehen, wie jeder sieht, dem Hausmeister im Weg."
+            correct: false
+            info: "Das behauptest du selbst als Tatsache."
+          - text: "Die Räder stehen im Weg, das sieht auch der Hausmeister."
+            correct: false
+            info: "Zuerst behauptest du es selbst, „auch“ bestätigt es nur."
+          - text: "Der Hausmeister beklagt, die Räder stünden im Weg."
+            correct: true
+            info: "„Beklagt“ leitet ein, „stünden“ zeigt fremde Rede."
+          - text: "Die Räder stehen dem Hausmeister schon wieder im Weg."
+            correct: false
+            info: "Kein Zeichen: Du sagst es als deine Beobachtung."
+        explanation: "Die Quelle muss so im Satz stehen, dass klar ist: Das ist ihre Aussage."
+      - type: open-task
+        id: zwei-fassungen
+        task: |
+          Jetzt du. Herr Sommer sagt: „Die Leseecke ist nachmittags oft voll.“
+
+          Schreib zwei Fassungen, in denen man erkennt, dass das von Herrn Sommer kommt: eine mit „laut“ und eine mit
+          Redeeinleitungssatz.
+        points:
+          - {
+              text: "In beiden Fassungen steht, dass die Aussage von Herrn Sommer stammt.",
+              source: /wiedergeben/kennzeichnen/#regel,
+            }
+          - {
+              text: "Die eine nutzt „laut“, die andere einen Redeeinleitungssatz.",
+              source: /wiedergeben/kennzeichnen/#regel,
+            }
+          - { text: "„Oft“ und „nachmittags“ bleiben im Sinn erhalten.", source: /wiedergeben/sinn-behalten/#regel }
+          - {
+              text: "Keine Anführungszeichen, und vor dem Nebensatz steht ein Komma.",
+              source: /wiedergeben/kennzeichnen/#regel,
+            }
+        solution: |
+          Zum Beispiel: „Laut Herrn Sommer ist in der Leseecke am Nachmittag häufig kein Platz frei.“ und „Herr Sommer
+          erzählt, dass in der Leseecke nachmittags oft viele Leute sitzen.“

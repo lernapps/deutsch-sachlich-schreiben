@@ -1,0 +1,121 @@
+- id: sinn
+  auftrag: "Oben steht, was jemand gesagt hat, nach dem Pfeil eine neue Fassung. Behält sie den Sinn?"
+  faecher:
+    - { id: gleich, name: gleicher Sinn }
+    - { id: anders, name: anderer Sinn }
+  karten:
+    - {
+        id: chor,
+        text: "„Ich übe fast jeden Tag.“ → Er übt beinahe täglich.",
+        fach: gleich,
+        hinweis: "Vergleiche, wie oft geübt wird.",
+      }
+    - {
+        id: bahn,
+        text: "„Der Zug fährt heute nicht.“ → Heute fällt der Zug aus.",
+        fach: gleich,
+        hinweis: "Überleg, ob beide Sätze denselben Ausgang beschreiben.",
+      }
+    - {
+        id: eintritt,
+        text: "„Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei.",
+        fach: gleich,
+        hinweis: "Prüfe, ob jemand nach beiden Sätzen bezahlen muss.",
+        grenzfall: "„Keinen Eintritt“ und „frei“ sagen dasselbe, auch wenn ein „kein“ verschwindet.",
+      }
+    - {
+        id: helm,
+        text: "„Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren.",
+        fach: gleich,
+        hinweis: "Frag: Was passiert jemandem ohne Helm nach beiden Sätzen?",
+      }
+    - {
+        id: hund,
+        text: "„Manche Hunde bellen nachts.“ → Alle Hunde bellen nachts.",
+        fach: anders,
+        hinweis: "Achte darauf, für wie viele die Aussage gilt.",
+      }
+    - {
+        id: party,
+        text: "„Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest.",
+        fach: anders,
+        hinweis: "Wie sicher ist die erste Aussage, wie sicher die zweite?",
+      }
+    - {
+        id: schwimmen,
+        text: "„Das Bad ist nur am Sonntag offen.“ → Das Bad ist auch am Sonntag offen.",
+        fach: anders,
+        hinweis: "Vergleiche die kleinen Wörter.",
+      }
+    - {
+        id: aufgabe,
+        text: "„Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen.",
+        fach: anders,
+        hinweis: "Vergleiche den zweiten Teil des ersten Satzes.",
+      }
+    - {
+        id: film,
+        text: "„Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen.",
+        fach: anders,
+        hinweis: "Achte auf das Wort vor „gefallen“.",
+      }
+- id: signal
+  auftrag: "Jemand schreibt auf, was die Trainerin gesagt hat. Woran erkennt man das im Satz?"
+  faecher:
+    - { id: einleitung, name: Redeeinleitungssatz }
+    - { id: laut, name: "„laut“ und Ähnliches" }
+    - { id: konjunktiv, name: nur Konjunktiv I }
+    - { id: keines, name: kein Zeichen }
+  karten:
+    - {
+        id: e-sagt,
+        text: "Die Trainerin sagt, dass das Training um vier beginnt.",
+        fach: einleitung,
+        hinweis: "Such den Teil, der nennt, wer spricht und was diese Person tut.",
+      }
+    - {
+        id: e-meint,
+        text: "Die Trainerin meint, das Team spielt gut zusammen.",
+        fach: einleitung,
+        hinweis: "Such den Teil vor dem Komma.",
+        grenzfall: "Ohne „dass“ bleibt „Die Trainerin meint,“ eine Redeeinleitung.",
+      }
+    - {
+        id: l-laut,
+        text: "Laut der Trainerin beginnt das Training um vier.",
+        fach: laut,
+        hinweis: "Such ein kurzes Wort, das die Quelle nennt.",
+      }
+    - {
+        id: l-angaben,
+        text: "Nach Angaben der Trainerin ist die Halle frei.",
+        fach: laut,
+        hinweis: "Die Quelle steht in einer Wortgruppe am Anfang.",
+      }
+    - {
+        id: l-zufolge,
+        text: "Der Trainerin zufolge gewinnt das Team häufig.",
+        fach: laut,
+        hinweis: "Die Quelle steht in einer Wortgruppe am Anfang.",
+      }
+    - {
+        id: k-komme,
+        text: "Außerdem komme die neue Halle im Herbst.",
+        fach: konjunktiv,
+        hinweis: "Sieh dir die Form des Verbs genau an.",
+        grenzfall: "„Komme“ statt „kommt“ zeigt fremde Rede, auch ohne Redeeinleitung.",
+      }
+    - {
+        id: k-sei,
+        text: "Das Spielfeld sei auch gestrichen worden.",
+        fach: konjunktiv,
+        hinweis: "Sieh dir die Form des Verbs genau an.",
+      }
+    - { id: n-training, text: "Das Training beginnt um vier.", fach: keines, hinweis: "Liest man hier, wer das sagt?" }
+    - {
+        id: n-halle,
+        text: "Die neue Halle ist viel besser.",
+        fach: keines,
+        hinweis: "Liest man hier, wer das sagt?",
+        grenzfall: "Auch eine Meinung ohne Zeichen klingt wie die Meinung des Schreibenden.",
+      }

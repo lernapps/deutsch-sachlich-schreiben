@@ -1,0 +1,38 @@
+- id: jaeger-klasse
+  auftrag: "Eine Beschreibung von „Die Jäger im Schnee“ für eine Klasse, die das Bild nicht kennt."
+  plan: "Aufbau: Angaben und Überblick, dann Vordergrund, Mittelgrund, Hintergrund, am Schluss die Wirkung."
+  fragen: [ton, ordnung]
+  saetze:
+    - "Pieter Bruegels Gemälde „Die Jäger im Schnee“ von 1565 zeigt eine verschneite Winterlandschaft."
+    - "Im Vordergrund links gehen drei Männer mit Spießen und vielen Hunden durch den Schnee."
+    - "Im Mittelgrund bewegen sich viele Menschen auf zugefrorenen Teichen."
+    - "Im Hintergrund rechts ragen spitze Berge auf."
+    - "Auf mich wirkt das Bild still, weil die Männer vom Betrachter weggehen."
+  maengel:
+    - { frage: ordnung, satz: 1, text: "Ganz links hängt an einem Haus ein schiefes Schild." }
+    - { frage: ordnung, satz: 2, text: "Die Männer links sind erschöpft und enttäuscht von der Jagd.", offen: [ton] }
+    - { frage: ordnung, satz: 3, text: "Die Menschen auf dem Eis sind glücklich und haben Ferien.", offen: [ton] }
+    - { frage: ordnung, satz: 5, text: "Das Bild ist traurig.", offen: [ton] }
+    - { frage: ton, satz: 2, text: "Vorn latschen drei Typen mit ihren Kötern durch den Schnee.", offen: [ordnung] }
+    - { frage: ton, satz: 4, text: "Hinten sind übrigens megakrasse Berge, echt.", offen: [ordnung] }
+- id: schulfest
+  auftrag: "Eine Beschreibung eines Fotos vom Schulfest für die Schulhomepage."
+  plan: "Aufbau: Überblick, dann Vordergrund, Mittelgrund, Hintergrund, am Schluss die Wirkung."
+  fragen: [ton, ordnung]
+  saetze:
+    - "Das Foto zeigt den Schulhof beim Sommerfest mit vielen Menschen und Ständen."
+    - "Im Vordergrund rechts steht ein Tisch mit Kuchen und Bechern."
+    - "Im Mittelgrund werfen zwei Kinder Bälle auf eine Wand aus Dosen."
+    - "Im Hintergrund sieht man das Schulgebäude mit bunten Wimpeln."
+    - "Auf mich wirkt das Foto fröhlich, weil viele Menschen lachen."
+  maengel:
+    - { frage: ordnung, satz: 1, text: "Ein Becher auf dem Tisch ist umgefallen." }
+    - {
+        frage: ordnung,
+        satz: 3,
+        text: "Die zwei Kinder sind total ehrgeizig und wollen unbedingt gewinnen.",
+        offen: [ton],
+      }
+    - { frage: ordnung, satz: 5, text: "Das Fest war wunderbar gelungen.", offen: [ton] }
+    - { frage: ton, satz: 2, text: "Rechts vorn gibt's massig Kuchen, greift zu!", offen: [ordnung] }
+    - { frage: ton, satz: 4, text: "Hinten steht unsere olle Schule rum, aber immerhin mit Deko.", offen: [ordnung] }

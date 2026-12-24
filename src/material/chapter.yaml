@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Informierender Text aus Material
+summary: Du schreibst aus Texten und Diagrammen. Jede Angabe muss aus dem Material stammen.
+pages: [das-brauchst-du, herkunft, material-ordnen, text-schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /material/herkunft/#saetze-am-text
+        - /material/herkunft/#saetze-am-diagramm
+    - exercises:
+        - /material/material-ordnen/#karten-sortieren
+        - /material/material-ordnen/#saetze-ordnen
+        - /material/text-schreiben/#text-pruefen

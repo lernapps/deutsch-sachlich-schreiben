@@ -1,0 +1,45 @@
+- id: jaeger
+  auftrag: "Ordne die Sätze zu einer Beschreibung von „Die Jäger im Schnee“."
+  saetze:
+    - {
+        id: angaben,
+        platz: 1,
+        text: "„Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565.",
+        hinweis: "Zuerst muss man wissen, um welches Bild es geht.",
+      }
+    - {
+        id: gesamt,
+        platz: 2,
+        text: "Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal.",
+        hinweis: "Der Überblick kommt nach den Angaben und vor den Einzelheiten.",
+      }
+    - {
+        id: vorn,
+        platz: 3,
+        text: "Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee.",
+        hinweis: "Die Bereiche beginnen vorn, nach dem Überblick.",
+      }
+    - {
+        id: mitte,
+        platz: 4,
+        text: "Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen.",
+        hinweis: "„Dahinter“ braucht einen Bereich davor.",
+      }
+    - {
+        id: hinten,
+        platz: 5,
+        text: "Ganz hinten rechts ragen spitze Berge auf.",
+        hinweis: "Der fernste Bereich kommt nach dem Mittelgrund.",
+      }
+    - {
+        id: farben,
+        platz: 6,
+        text: "In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor.",
+        hinweis: "„In allen drei Bereichen“ braucht, dass man die Bereiche schon kennt.",
+      }
+    - {
+        id: wirkung,
+        platz: 7,
+        text: "Auf mich wirkt das Bild dadurch kalt und still.",
+        hinweis: "Die Wirkung steht am Schluss, und „dadurch“ braucht die Farben davor.",
+      }

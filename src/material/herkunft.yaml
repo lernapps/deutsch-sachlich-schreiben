@@ -1,0 +1,269 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woher stammt der Satz?
+description: Du prüfst jeden Satz am Material, bevor er in deinen Text kommt.
+competencies: [informierender-text-aus-material]
+scope: |
+  Ein informierender Text enthält nur, was das Material hergibt. Jeder Satz hat eine Herkunft: Er steht im Material
+  (man kann auf die Stelle oder die Zahl zeigen), widerspricht dem Material (Zahl, Tag, Ort oder Person anders), steht
+  nicht drin, oder ist eine Wertung (lobt, tadelt oder rät). Nur belegte Sätze kommen in den Text, mit eigenen Worten.
+  Aus Zahlen folgt, was genannt wurde, nicht was man tun sollte.
+blocks:
+  - type: section
+    id: einstieg
+    title: Darf das in den Artikel?
+    blocks:
+      - type: text
+        text: |
+          Du schreibst für die Schülerzeitung über die Theater-AG. Dein Material ist nur dieser Zettel:
+
+          „Die Theater-AG probt freitags in der Aula. Im Juni spielt sie ein neues Stück.“
+      - type: single-choice
+        id: artikel-satz
+        text: Welcher Satz darf so in deinen Artikel?
+        options:
+          - text: "Die Proben der Theater-AG sind sehr lustig."
+            correct: false
+            info: "Ob etwas lustig ist, findet jeder anders. Der Zettel sagt darüber nichts."
+          - text: "Das Stück im Juni hat eine Lehrerin geschrieben."
+            correct: false
+            info: "Der Zettel sagt „ein neues Stück“, aber nicht, wer es geschrieben hat."
+          - text: "Die Theater-AG führt im Juni etwas Neues auf."
+            correct: true
+            info: "Alles daran steht auf dem Zettel, nur mit anderen Worten: Juni, Theater-AG, neues Stück."
+          - text: "Die Theater-AG probt am Freitag im Musikraum."
+            correct: false
+            info: "Auf dem Zettel steht die Aula, nicht der Musikraum."
+        explanation: In einen informierenden Text kommt nur, was das Material hergibt, mit deinen Worten und ohne deine Meinung.
+  - type: section
+    id: regel
+    title: Vier Herkünfte
+    blocks:
+      - type: text
+        text: |
+          Ein **informierender Text** sagt seinen Lesern, was sie wissen müssen, ohne deine Meinung. Sie kennen das Material
+          nicht und verlassen sich darauf, dass alles stimmt. Deshalb fragst du bei jedem Satz: **Woher weiß ich das?**
+          Die Antwort ist die **Herkunft** des Satzes.
+      - type: table
+        caption: Die vier Antworten auf „Woher weiß ich das?“
+        header: ["Herkunft", "So erkennst du sie", "In deinen Text?"]
+        rows:
+          - [
+              "steht im Material",
+              "Du kannst auf die Stelle oder die Zahl zeigen. Dann ist der Satz **belegt**.",
+              "ja, mit eigenen Worten",
+            ]
+          - [
+              "widerspricht dem Material",
+              "Die Stelle sagt etwas anderes: eine Zahl, ein Tag, ein Ort, eine Person.",
+              "nein",
+            ]
+          - ["steht nicht drin", "Du findest keine Stelle.", "nein"]
+          - ["ist eine Wertung", "Der Satz lobt, tadelt oder rät.", "nein"]
+      - type: table
+        caption: Zahlen aus einem Diagramm in Worten
+        header: ["Du siehst", "Du schreibst"]
+        rows:
+          - ["Der längste Balken", "„… wurde am häufigsten genannt.“"]
+          - ["14 bei 28 Befragten", "„Die Hälfte der Befragten nannte …“"]
+          - ["16 bei 28 Befragten", "„Mehr als die Hälfte nannte …“"]
+          - ["9 bei 28 Befragten", "„9 von 28 Befragten nannten …“"]
+      - type: definition
+        term: Wertung
+        explanation: "Eine Wertung lobt, tadelt oder rät: Sie sagt, wie jemand etwas findet, zum Beispiel mit „schön“, „leider“ oder „sollte“. Ein Satz mit Lob oder Tadel ist eine Wertung, auch wenn der Rest stimmt."
+      - type: example
+        title: Am Zettel der Theater-AG
+        blocks:
+          - type: text
+            text: |
+              „Die AG probt in der Aula.“ Das steht im Material.
+
+              „Die AG hat zwölf Mitglieder.“ Das klingt möglich, steht aber nirgends. **Möglich** ist nicht **belegt**.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Du weißt etwas und schreibst es auf, obwohl es nicht im Material steht. Frag dich: Kann ich die Stelle
+              zeigen?
+  - type: section
+    id: uebung
+    title: Prüfe die Sätze
+    blocks:
+      - type: text
+        text: |
+          Wähle zu jedem Satz die Herkunft. Bei „steht im Material“ wählst du auch die Zeile.
+      - type: vue-component
+        id: saetze-am-text
+        component: Materialpruefer
+        props:
+          themen: { data: material }
+          art: text
+          texte: &mp
+            auftrag: Woher stammt jeder Satz?
+            steht: steht im Material
+            widerspricht: widerspricht dem Material
+            fehlt: steht nicht drin
+            wertung: ist eine Wertung
+            herkunft: Herkunft
+            stelle: Welche Zeile?
+            zeile: "Z. {z}"
+            diagramm: Diagramm
+            anzahlSpalte: Anzahl
+            kategorieSpalte: Antwort
+            befragte: "({gesamt} Befragte, erfundene Zahlen)"
+            satz: "Satz {n}"
+            unbeantwortet: Wähle bei jedem Satz eine Herkunft, bei „steht im Material“ auch die Zeile.
+            falschSteht: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Such im Material nach dem, was der Satz sagt. Vielleicht steht es dort mit anderen Worten."
+            falschWiderspricht: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Lies {ort} und vergleiche Wort für Wort: Tag, Zahl, Ort, Personen."
+            falschFehlt: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kannst du auf eine Stelle zeigen, die das sagt? Oder weißt du es von woanders?"
+            falschWertung: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kann man das nachprüfen? Achte auf Wörter, die loben, tadeln oder raten."
+            falschZeile: "Satz {n}: Die Herkunft stimmt, die Zeile nicht. Such die Zeile, die genau das sagt."
+            falschDiagramm: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Lies die Zahlen bei {balken} und vergleiche sie mit dem Satz."
+            haeufigsteS: "Am häufigsten wurde „{a}“ genannt."
+            haeufigerS: "„{a}“ wurde häufiger genannt als „{b}“."
+            vonS: "{n} von {gesamt} Befragten nannten „{a}“."
+            wenigerHaelfteS: "Weniger als die Hälfte der Befragten nannte „{a}“."
+            mehrHaelfteS: "Mehr als die Hälfte der Befragten nannte „{a}“."
+            grundS: "Wer „{a}“ nannte, tat das, weil die Eltern das wollen."
+            frueherS: "Im letzten Jahr nannten weniger Befragte „{a}“."
+            wohnenS: "Wer „{a}“ nannte, wohnt nahe an der Schule."
+            morgenS: "Im nächsten Jahr werden noch mehr Befragte „{a}“ nennen."
+            dummS: "„{a}“ zu nennen, ist eine schlechte Idee."
+            tollS: "Toll, dass Befragte „{a}“ nennen!"
+            alleS: "Auch die anderen Kinder der Schule würden „{a}“ am häufigsten nennen."
+            nurS: "Nur {n} Befragte nannten „{a}“."
+            ganzeS: "Ganze {n} Befragte nannten „{a}“."
+            besteS: "„{a}“ ist eindeutig die beste Wahl."
+            schadeS: "Leider nannten zu viele Befragte „{a}“."
+            alterS: "Wer „{a}“ nannte, ist meistens jünger als zwölf Jahre."
+            lehrerS: "Auch die Lehrkräfte würden „{a}“ nennen."
+            klugS: "Es ist klug, „{a}“ zu nennen."
+            freudeS: "Über die Antwort „{a}“ kann man sich freuen."
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "wertung" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht", "z": 4 },
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "fehlt" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht", "z": 4 },
+                  },
+              }
+      - type: text
+        text: |
+          Jetzt ein Diagramm. Frag bei jedem Satz: Was davon kann ich an den Zahlen ablesen?
+      - type: vue-component
+        id: saetze-am-diagramm
+        component: Materialpruefer
+        props:
+          themen: { data: material }
+          art: diagramm
+          texte: *mp
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "wertung" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht" },
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "s1": { "h": "fehlt" },
+                    "s2": { "h": "widerspricht" },
+                    "s3": { "h": "widerspricht" },
+                    "s4": { "h": "steht" },
+                  },
+              }
+      - type: single-choice
+        id: belegt-oder-moeglich
+        text: |
+          Im Material steht: „Der Kiosk verkauft seit März auch Obst.“ Welcher Satz ist belegt?
+        options:
+          - text: "Seit März essen die Kinder gesünder."
+            correct: false
+            info: "Verkauft ist noch nicht gegessen, und über Gesundheit steht nichts da."
+          - text: "Am Kiosk gibt es seit dem Frühjahr auch Obst."
+            correct: true
+            info: "März liegt im Frühjahr. Der Satz sagt dasselbe mit anderen Worten."
+          - text: "Der Kiosk verkauft seit März nur noch Obst."
+            correct: false
+            info: "„Auch“ heißt: zusätzlich. „Nur noch“ widerspricht dem Material."
+          - text: "Seit März kommt das Obst am Kiosk aus der Region."
+            correct: false
+            info: "Woher das Obst kommt, steht nicht im Material."
+        explanation: Achte auf kleine Wörter wie „auch“ und „nur“. Sie ändern, was belegt ist.
+      - type: multiple-choice
+        id: wertung-finden
+        text: Ein Bericht über das Sportfest. Welche Sätze enthalten eine Wertung?
+        options:
+          - text: "240 Jugendliche nahmen am Sportfest teil."
+            correct: false
+            info: "Eine Zahl, die man nachzählen kann."
+          - text: "Nur 240 Jugendliche nahmen am Sportfest teil."
+            correct: true
+            info: "„Nur“ sagt, dass jemand mehr erwartet hat."
+          - text: "Die Siegerehrung dauerte vierzig Minuten."
+            correct: false
+            info: "Die Dauer kann man messen."
+          - text: "Die Siegerehrung dauerte ganze vierzig Minuten."
+            correct: true
+            info: "„Ganze“ sagt, dass jemand das lang fand."
+        explanation: Ein einziges kleines Wort wie „nur“ oder „ganze“ macht aus einer Angabe eine Wertung.
+      - type: single-choice
+        id: umfrage-schluss
+        text: |
+          Umfrage: Tomaten 14, Erdbeeren 9, Möhren 3, Kräuter 2. Jemand schreibt: „Die meisten wollen Tomaten, also
+          sollte die AG nur Tomaten anbauen.“ Wie darf der Satz in den Artikel?
+        options:
+          - text: "Am häufigsten wurden Tomaten genannt, nämlich 14-mal."
+            correct: true
+            info: "Das sagt nur, was die Zahlen zeigen: die meisten Nennungen, ohne Rat."
+          - text: "Mehr als die Hälfte der Befragten will Tomaten anbauen."
+            correct: false
+            info: "Zähl alle zusammen: 28. Die Hälfte davon sind 14, mehr als die Hälfte sind es nicht."
+          - text: "Die AG sollte Tomaten anbauen, denn 14 Befragte wollen das."
+            correct: false
+            info: "„Sollte“ ist ein Rat. Die Zahlen sagen nicht, was die AG tun soll."
+          - text: "Die AG baut im nächsten Jahr Tomaten an."
+            correct: false
+            info: "Ein Wunsch in einer Umfrage ist noch kein Plan. Das steht nirgends."
+        explanation: Aus Zahlen folgt, was genannt wurde. Was man daraus machen sollte, ist schon eine Meinung.
+      - type: open-task
+        id: umschreiben
+        task: |
+          Jetzt formulierst du selbst, erst zu einem Satz, dann zu Zahlen. Im Material steht: „Jede Person darf drei Bücher für vier Wochen ausleihen.“
+
+          Jemand schreibt: „Drei Bücher sind viel zu wenig.“ Schreib daraus einen Satz, der in den Artikel darf.
+
+          Schreib dann zwei Sätze zu dieser Umfrage mit 28 Befragten: Tomaten 14, Erdbeeren 9, Möhren 3, Kräuter 2.
+        points:
+          - { text: "Mein Satz sagt nur, was im Material steht.", source: /material/herkunft/#regel }
+          - { text: "Kein Wort lobt, tadelt oder rät.", source: /material/herkunft/#regel }
+          - { text: "Meine Zahlenwörter passen zu den Zahlen der Umfrage.", source: /material/herkunft/#regel }
+          - { text: "Ich habe mit eigenen Worten formuliert, nicht abgeschrieben.", source: /material/herkunft/#regel }
+        solution: |
+          Zur Umfrage zum Beispiel: „Die Hälfte der 28 Befragten nannte Tomaten. 9 Befragte nannten Erdbeeren.“
+
+          Zum ersten Satz zum Beispiel: „In der Bücherei kann man bis zu drei Bücher vier Wochen lang behalten.“ Die Zahlen stimmen, die
+          Wertung „viel zu wenig“ ist weg.

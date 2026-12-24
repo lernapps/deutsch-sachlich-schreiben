@@ -1,0 +1,41 @@
+- id: schulkiosk
+  auftrag: "Alle Angaben gehören in einen Artikel über den Schulkiosk. Ordne jede Karte einem Abschnitt zu."
+  faecher:
+    - { id: zeit, name: Wann und wo }
+    - { id: angebot, name: Was es gibt }
+    - { id: team, name: Wer mitmacht }
+  karten:
+    - {
+        id: pause,
+        text: "in der ersten großen Pause",
+        fach: zeit,
+        hinweis: "Die Karte sagt, wann der Kiosk offen ist.",
+      }
+    - { id: ort, text: "neben dem Eingang zur Aula", fach: zeit, hinweis: "Die Karte nennt einen Ort." }
+    - { id: tage, text: "montags bis donnerstags", fach: zeit, hinweis: "Die Karte nennt Tage." }
+    - {
+        id: broetchen,
+        text: "Brötchen mit Käse",
+        fach: angebot,
+        hinweis: "Die Karte nennt etwas, das man kaufen kann.",
+      }
+    - {
+        id: obst,
+        text: "seit März auch Obst",
+        fach: angebot,
+        hinweis: "„Seit März“ klingt nach Zeit, gemeint ist aber das neue Angebot.",
+      }
+    - { id: preis, text: "ein Apfel kostet 30 Cent", fach: angebot, hinweis: "Preise gehören zum Angebot." }
+    - { id: klasse, text: "Klasse 9b verkauft", fach: team, hinweis: "Die Karte sagt, wer arbeitet." }
+    - {
+        id: hilfe,
+        text: "Frau Aydın hilft beim Einkaufen",
+        fach: team,
+        hinweis: "Die Karte nennt eine Person, die mitmacht.",
+      }
+    - {
+        id: melden,
+        text: "Helfende melden sich im Sekretariat",
+        fach: team,
+        hinweis: "Es geht darum, wie man Teil des Teams wird.",
+      }

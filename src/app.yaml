@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/schreiben
+title: Sachlich schreiben
+intro: |
+  Sachlich schreiben heißt: Du hältst dich an das, was im Material, im Bild oder im Text steht. Fremde Aussagen
+  kennzeichnest du, und deine Meinung lässt du weg, wo sie nicht gefragt ist.
+
+  Du übst das am Brief, an der Bildbeschreibung, am informierenden Text, an der Wiedergabe fremder Aussagen und an der
+  Inhaltsangabe. Dabei sammelst du fünf Fragen, mit denen du jeden sachlichen Text prüfen kannst.
+languages: [de]
+chapters: [brief, bild, material, wiedergeben, inhaltsangabe]
+scope:
+  text: |
+    Sachliches Schreiben: sachlicher Brief und E-Mail, Bildbeschreibung, informierender Text aus Material,
+    Paraphrasieren, Basissatz und Inhaltsangabe. Jede Schreibform wird an der Checkliste der Sachlichkeit geprüft.
+  out:
+    - Leserbrief
+    - Bewerbungsschreiben
+    - Sachtext zusammenfassen
+    - Konjunktiv I neu bilden

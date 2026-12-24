@@ -1,0 +1,176 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Ganzen zum Teil
+description: Du baust eine Bildbeschreibung auf, von den Angaben über die Bereiche zur Wirkung.
+competencies: [bildbeschreibung]
+scope: |
+  Aufbau einer Bildbeschreibung: Angaben (Künstler, Titel, Jahr, Art), Gesamteindruck, Bereiche von vorn nach hinten,
+  Farben, am Schluss die Wirkung. Beispiel: Pieter Bruegel der Ältere, „Die Jäger im Schnee“, 1565, Ölgemälde auf Holz,
+  117 cm hoch und 162 cm breit, Kunsthistorisches Museum Wien.
+blocks:
+  - type: section
+    id: einstieg
+    title: Womit fängst du an?
+    blocks:
+      - type: figure
+        image: images/jaeger-im-schnee.webp
+        alt: "Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von hinten gesehen, mit vielen Hunden durch den Schnee, zwischen hohen kahlen Bäumen. Ganz links ein Haus mit einem Wirtshausschild, davor Menschen an einem Feuer. Rechts unten liegt ein Tal mit zwei zugefrorenen Teichen, auf denen kleine Menschen laufen und spielen, dazu Häuser und eine Kirche. Hinten rechts ragen spitze Berge auf. Der Himmel ist graugrün."
+        caption: "Pieter Bruegel der Ältere: „Die Jäger im Schnee“, 1565. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg)"
+        source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+        author: Pieter Bruegel der Ältere
+        licence: gemeinfrei
+      - type: single-choice
+        id: erster-satz
+        text: Deine Klasse sieht das Bild nicht. Welcher Satz gehört an den Anfang?
+        options:
+          - text: "Ganz links steht ein hohes Haus aus Ziegeln, und an seiner Wand hängt ein schiefes Schild."
+            correct: false
+            info: "Ein Einzelteil. Wer das hört, weiß noch nicht, worum es im Bild geht."
+          - text: "Unten links läuft eine ganze Meute von Hunden langsam durch den tiefen Schnee hinter den drei Männern her."
+            correct: false
+            info: "Ein schönes Detail für später, aber noch kein Überblick."
+          - text: "Das Gemälde „Die Jäger im Schnee“ zeigt eine verschneite Landschaft mit Jägern und einem Dorf."
+            correct: true
+            info: "Titel und das, was man auf den ersten Blick sieht: So hat die Klasse ein Bild vor Augen."
+          - text: "Mir gefällt dieses Bild sehr gut, weil ich den Winter mag und gerne im Schnee spiele."
+            correct: false
+            info: "Deine Meinung gehört nicht an den Anfang einer Beschreibung."
+        explanation: "Zuerst das Ganze: Angaben und Gesamteindruck. Dann erst die Teile."
+  - type: section
+    id: regel
+    title: Fünf Schritte
+    blocks:
+      - type: definition
+        term: Gesamteindruck
+        explanation: "Ein oder zwei Sätze über das, was man auf den ersten Blick sieht."
+      - type: table
+        caption: In dieser Reihenfolge
+        header: ["Schritt", "Was hinein gehört"]
+        rows:
+          - ["1. Angaben", "Titel, Künstler, Jahr, Art des Bildes, wenn du sie kennst"]
+          - ["2. Gesamteindruck", "Was sieht man auf einen Blick?"]
+          - ["3. Bereiche", "Vordergrund, Mittelgrund, Hintergrund, mit links und rechts"]
+          - ["4. Farben", "Welche herrschen vor, welche fallen auf?"]
+          - ["5. Wirkung", "Wie wirkt das Bild, und woran liegt das?"]
+      - type: example
+        title: Die Angaben zu unserem Bild
+        blocks:
+          - type: text
+            text: |
+              „Die Jäger im Schnee“ ist ein Ölgemälde auf Holz von Pieter Bruegel dem Älteren aus dem Jahr 1565. Es ist
+              117 cm hoch und 162 cm breit und hängt im Kunsthistorischen Museum in Wien.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Du springst im Bild hin und her: erst ein Hund, dann ein Berg, dann wieder ein Jäger. Niemand kann sich
+              so ein Bild vorstellen.
+  - type: section
+    id: uebung
+    title: Ordnen und auswählen
+    blocks:
+      - type: figure
+        image: images/jaeger-im-schnee.webp
+        alt: "Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von hinten gesehen, mit vielen Hunden durch den Schnee, zwischen hohen kahlen Bäumen. Ganz links ein Haus mit einem Wirtshausschild, davor Menschen an einem Feuer. Rechts unten liegt ein Tal mit zwei zugefrorenen Teichen, auf denen kleine Menschen laufen und spielen, dazu Häuser und eine Kirche. Hinten rechts ragen spitze Berge auf. Der Himmel ist graugrün."
+        caption: "Pieter Bruegel der Ältere: „Die Jäger im Schnee“, 1565. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg)"
+        source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+        author: Pieter Bruegel der Ältere
+        licence: gemeinfrei
+      - type: text
+        text: Ordne die Sätze zu einer Beschreibung. Schau dabei auf das Gemälde. Du kannst es groß ansehen.
+      - type: vue-component
+        id: beschreibung-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen-bild }
+          auswahl: jaeger
+          texte:
+            frage: "Ordne die Sätze."
+            hoch: "nach oben"
+            runter: "nach unten"
+            falsch: "Schau auf diese Karte: {karte}. {hinweis}"
+            unbeantwortet: "Ordne die Sätze."
+        examples:
+          accepted:
+            - { "seed": 1, "answer": ["angaben", "gesamt", "vorn", "mitte", "hinten", "farben", "wirkung"] }
+          rejected:
+            - { "seed": 1, "answer": ["vorn", "gesamt", "wirkung", "farben", "hinten", "mitte", "angaben"] }
+      - type: text
+        text: Und nun die Bereiche. In welcher Ebene ist das?
+      - type: vue-component
+        id: bereiche-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-bild }
+          auswahl: jaeger-bereiche
+          anzahl: 6
+          texte:
+            karte: "Zu welcher Bildebene gehört das?"
+            falsch: "„{karte}“ gehört nicht zum {gewaehlt}. {hinweis}"
+            unbeantwortet: "Ordne jede Karte einer Ebene zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "stadt": "hinten",
+                    "maenner": "vorn",
+                    "busch": "vorn",
+                    "kirche": "mitte",
+                    "staemme": "vorn",
+                    "berge": "hinten",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "stadt": "vorn",
+                    "maenner": "vorn",
+                    "busch": "vorn",
+                    "kirche": "mitte",
+                    "staemme": "vorn",
+                    "berge": "hinten",
+                  },
+              }
+      - type: single-choice
+        id: farben-satz
+        text: Welcher Satz beschreibt die Farben des Gemäldes richtig und sachlich?
+        options:
+          - text: "Die Farben sind herrlich winterlich und machen richtig Lust auf Schnee und Eis."
+            correct: false
+            info: "„Herrlich“ und „Lust machen“ sind deine Meinung, keine Farbe."
+          - text: "Weiß, Graugrün und dunkles Braun herrschen vor, nur wenige Stellen sind rötlich oder gelb."
+            correct: true
+            info: "Das kannst du am Bild zeigen: Schnee, Himmel und Eis, Bäume, Jacke und Feuer."
+          - text: "Das Bild ist sehr bunt, vor allem ein leuchtendes Blau, ein sattes Grün und ein kräftiges Rot fallen auf."
+            correct: false
+            info: "Schau auf den Himmel und die Kleider: Leuchtendes Blau kommt nicht vor."
+          - text: "Der Himmel ist hellblau, und die Sonne wirft lange Schatten über den ganzen Schnee."
+            correct: false
+            info: "Der Himmel ist graugrün, und lange Schatten sind nicht zu sehen."
+        explanation: "Farben nennst du so, dass man sie am Bild überprüfen kann."
+      - type: open-task
+        id: anfang-selbst
+        task: |
+          Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen.
+        material:
+          - type: figure
+            image: images/wanderer-nebelmeer.webp
+            alt: "Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel."
+            caption: "Caspar David Friedrich: „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand, 94,8 cm hoch und 74,8 cm breit, Hamburger Kunsthalle. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg)"
+            source: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+            author: Caspar David Friedrich
+            licence: gemeinfrei
+        points:
+          - { text: "Ich nenne Künstler, Titel, Jahr und Art des Bildes.", source: /bild/aufbau/#regel }
+          - {
+              text: "Danach sage ich, was man auf den ersten Blick sieht, noch ohne Einzelheiten.",
+              source: /bild/aufbau/#regel,
+            }
+          - { text: "Ich bewerte nicht.", source: /bild/aufbau/#regel }
+        solution: |
+          Zum Beispiel: „‚Wanderer über dem Nebelmeer‘ ist ein Ölgemälde von Caspar David Friedrich aus der Zeit um 1817. Es zeigt einen Mann, der von einem Felsen auf eine weite Landschaft im Nebel blickt.“

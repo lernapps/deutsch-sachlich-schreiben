@@ -1,0 +1,212 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der richtige Ton und die richtige Form
+description: Anrede, Wortwahl und Gruß passend zum Empfänger wählen und die Zeichen richtig setzen.
+competencies: [formeller-brief]
+scope: |
+  Ton zum Empfänger: An eine fremde oder amtliche Stelle schreibt man sachlich, mit „Sie“, ohne Umgangssprache, mit
+  Bitten statt Befehlen. Form: Komma nach der Anrede, danach klein weiter (außer bei Nomen, Namen und „Sie“, „Ihr“,
+  „Ihnen“); kein Punkt nach Betreff und Grußformel; die Höflichkeitsanrede „Sie“ groß.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie sprichst du sie an?
+    blocks:
+      - type: single-choice
+        id: anrede-waehlen
+        text: Du schreibst an die Leiterin der Stadtbücherei, Aylin Demir. Du kennst sie nicht. Welche Anrede passt?
+        options:
+          - text: "Hallo Frau Demir!"
+            correct: false
+            info: "„Hallo“ klingt wie unter Bekannten. Sie kennt dich nicht."
+          - text: "Sehr geehrte Frau Demir,"
+            correct: true
+            info: "Höflich, mit Anrede „Frau“ und Nachnamen: so schreibt man an eine fremde Person."
+          - text: "Liebe Aylin,"
+            correct: false
+            info: "Vorname und „Liebe“ passen zu Menschen, die man duzt."
+          - text: "Guten Morgen, liebe Leute,"
+            correct: false
+            info: "Gemeint ist eine bestimmte Person, keine Gruppe. „Liebe Leute“ klingt locker."
+        explanation: "Ton und Anrede richten sich danach, wer liest: wie gut ihr euch kennt und worum es geht."
+  - type: section
+    id: regel
+    title: Sachlich im Ton, genau in der Form
+    blocks:
+      - type: table
+        caption: Wie sich der Ton mit dem Empfänger ändert
+        header: ["Merkmal", "an eine Freundin", "an eine fremde Stelle"]
+        rows:
+          - ["Anrede", "Hi Mo,", "Sehr geehrter Herr Kaya,"]
+          - ["Du oder Sie", "du", "Sie"]
+          - ["Wunsch", "Schick mal!", "Könnten Sie mir … schicken?"]
+          - ["Schluss", "Bis dann", "Mit freundlichen Grüßen"]
+      - type: definition
+        term: Grußformel
+        explanation: "Die Grußformel ist die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“."
+      - type: text
+        text: |
+          Kennst du den Namen nicht, schreibst du „Sehr geehrte Damen und Herren,“.
+
+          Sachlich heißt auch: **kein Vorwurf** („Ihnen ist das ja egal“), **kein Drängen** („endlich“, „sofort“) und
+          **keine Ausrufezeichen** im Betreff.
+
+          Für die Zeichen gilt:
+
+          - Nach der Anrede steht ein **Komma**. Danach schreibst du **klein** weiter, außer bei Nomen und Namen.
+          - Nach **Betreff** und **Grußformel** steht **kein Punkt**: Sie stehen frei in einer eigenen Zeile.
+          - **Sie, Ihnen, Ihr** schreibst du groß, wenn du die Person damit ansprichst.
+      - type: example
+        title: So sieht es richtig aus
+        blocks:
+          - type: text
+            text: |
+              Anmeldung zur Schach-AG
+
+              Sehr geehrter Herr Kaya,
+
+              ich möchte mich anmelden. Könnten Sie mir den Termin nennen?
+
+              Mit freundlichen Grüßen
+
+              Lio Hartmann
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Sehr geehrter Herr Kaya, Ich möchte …“: Die Anrede endet mit Komma, der Satz geht weiter. Also „ich“.
+  - type: section
+    id: uebung
+    title: Ton und Form prüfen
+    blocks:
+      - type: vue-component
+        id: ton-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-brief }
+          auswahl: ton
+          anzahl: 6
+          texte: &st
+            karte: "Wohin gehört die Zeile?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "fuehrung": "passt",
+                    "termin": "passt",
+                    "lg": "nicht",
+                    "smiley": "nicht",
+                    "bitte-termin": "passt",
+                    "wochenende": "nicht",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "fuehrung": "nicht",
+                    "termin": "passt",
+                    "lg": "nicht",
+                    "smiley": "nicht",
+                    "bitte-termin": "passt",
+                    "wochenende": "nicht",
+                  },
+              }
+      - type: vue-component
+        id: form-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-brief }
+          auswahl: form
+          anzahl: 6
+          texte: *st
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    gruss: richtig,
+                    betreff: richtig,
+                    sieklein: fehler,
+                    nomen: richtig,
+                    grusspunkt: fehler,
+                    ohnekomma: fehler,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    gruss: fehler,
+                    betreff: richtig,
+                    sieklein: fehler,
+                    nomen: richtig,
+                    grusspunkt: fehler,
+                    ohnekomma: fehler,
+                  },
+              }
+      - type: single-choice
+        id: briefanfang
+        text: Welcher Briefanfang ist richtig geschrieben? Der Schrägstrich zeigt eine neue Zeile.
+        options:
+          - text: "Sehr geehrte Frau Roth, / Ich habe eine Frage an sie."
+            correct: false
+            info: "Nach dem Komma geht es klein weiter, und die höfliche Anrede „Sie“ ist groß."
+          - text: "Sehr geehrte Frau Roth / ich habe eine Frage an Sie."
+            correct: false
+            info: "Hinter „Roth“ fehlt das Komma."
+          - text: "Sehr geehrte Frau Roth, / ich habe eine Frage an sie."
+            correct: false
+            info: "„sie“ klein meint eine dritte Person. Angesprochen ist Frau Roth: „Sie“."
+          - text: "Sehr geehrte Frau Roth, / ich habe eine Frage an Sie."
+            correct: true
+            info: "Komma, dann klein weiter, „Sie“ groß."
+        explanation: "Komma nach der Anrede, klein weiter, „Sie“ groß."
+      - type: single-choice
+        id: satz-ersetzen
+        text: |
+          In einer Mail an das Sportamt steht: „Ey, die Dusche in der Halle ist seit Wochen kaputt, das nervt echt!“
+          Welcher Satz ersetzt das sachlich?
+        options:
+          - text: "Leider kriegt die Stadt anscheinend nicht mal eine Dusche hin."
+            correct: false
+            info: "Höflich klingende Wörter, aber ein Vorwurf an die Stadt."
+          - text: "Die Dusche ist total hinüber, bitte sofort reparieren!"
+            correct: false
+            info: "„Total hinüber“ ist Umgangssprache, „sofort“ mit Ausrufezeichen ein Befehl."
+          - text: "Seit drei Wochen ist die Dusche in der Sporthalle defekt."
+            correct: true
+            info: "Der Satz nennt, was kaputt ist, wo und seit wann, ohne Ärger."
+          - text: "Mit der Dusche in der Halle stimmt irgendwie etwas nicht."
+            correct: false
+            info: "Ruhig im Ton, aber ungenau: Das Amt erfährt weder was noch seit wann."
+        explanation: "Sachlich heißt: genau sagen, was los ist, ohne Vorwurf und Umgangssprache."
+      - type: open-task
+        id: umschreiben
+        task: |
+          Jetzt formulierst du selbst. Jemand will an den Leiter eines Jugendzentrums, Herrn Novak, schreiben: „hey, wann
+          habt ihr eigentlich offen? will mal vorbeikommen lg“. Schreib daraus eine sachliche Nachricht mit Anrede,
+          zwei Sätzen und Gruß. Unterschreib mit „Alex Muster“.
+        points:
+          - { text: "Anrede und Gruß passen zu jemandem, den ich nicht kenne.", source: /brief/ton-und-form/#regel }
+          - { text: "Ich frage in der Sie-Form, ohne Umgangssprache.", source: /brief/ton-und-form/#regel }
+          - {
+              text: "Nach der Anrede steht ein Komma und es geht klein weiter; nach dem Gruß steht kein Punkt.",
+              source: /brief/ton-und-form/#regel,
+            }
+        solution: |
+          Sehr geehrter Herr Novak,
+
+          ich würde gern einmal ins Jugendzentrum kommen. Könnten Sie mir sagen, wann es geöffnet ist?
+
+          Mit freundlichen Grüßen
+
+          Alex Muster

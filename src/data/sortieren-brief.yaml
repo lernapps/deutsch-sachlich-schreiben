@@ -1,0 +1,128 @@
+- id: ton
+  auftrag: "Du schreibst an die Leitung eines Museums. Welche Zeile passt, welche klingt zu privat oder unhöflich?"
+  faecher:
+    - { id: passt, name: passt ans Museum }
+    - { id: nicht, name: passt nicht }
+  karten:
+    - {
+        id: geehrte,
+        text: "Sehr geehrte Damen und Herren,",
+        fach: passt,
+        hinweis: "So spricht man Unbekannte höflich an.",
+      }
+    - {
+        id: fuehrung,
+        text: "Bieten Sie Führungen für Klassen an?",
+        fach: passt,
+        hinweis: "Eine klare Frage in der Sie-Form.",
+      }
+    - { id: dank, text: "Vielen Dank für Ihre Auskunft.", fach: passt, hinweis: "Ein höflicher, ruhiger Dank." }
+    - {
+        id: termin,
+        text: "Wir kommen am liebsten an einem Freitag.",
+        fach: passt,
+        hinweis: "Ein Wunsch, sachlich gesagt.",
+      }
+    - { id: hi, text: "Hi ihr da im Museum,", fach: nicht, hinweis: "So spricht man Freunde an." }
+    - {
+        id: krass,
+        text: "Eure Dinos sind ja voll krass.",
+        fach: nicht,
+        hinweis: "Achte auf die Wortwahl und auf „eure“.",
+      }
+    - {
+        id: sofort,
+        text: "Antworten Sie bis morgen, klar?",
+        fach: nicht,
+        hinweis: "Die Sie-Form allein macht noch nicht höflich.",
+        grenzfall: "„Sie“ steht da, aber der Satz ist ein Befehl und das „klar?“ drängt.",
+      }
+    - { id: lg, text: "LG und bis denne", fach: nicht, hinweis: "Abkürzungen und lockere Grüße gehören in Chats." }
+    - {
+        id: smiley,
+        text: "Ich freue mich schon riesig!!! :-)",
+        fach: nicht,
+        hinweis: "Achte auf Ausrufezeichen und Zeichengesichter.",
+      }
+    - {
+        id: erwarte,
+        text: "Ich erwarte Ihre Antwort bis Freitag.",
+        fach: nicht,
+        hinweis: "Höfliche Wörter fehlen. Wie klingt „Ich erwarte“?",
+      }
+    - {
+        id: endlich,
+        text: "Es wäre schön, wenn sich endlich jemand darum kümmert.",
+        fach: nicht,
+        hinweis: "Achte auf das Wort „endlich“.",
+        grenzfall: "Klingt höflich, ist aber ein Vorwurf.",
+      }
+    - {
+        id: wochenende,
+        text: "Danke schon mal und schönes Weekend!",
+        fach: nicht,
+        hinweis: "Achte auf „schon mal“ und „Weekend“.",
+      }
+    - {
+        id: bitte-termin,
+        text: "Bitte teilen Sie mir den Termin bis Freitag mit.",
+        fach: passt,
+        hinweis: "Eine klare Bitte mit „Bitte“ und „Sie“.",
+        grenzfall: "Klingt knapp, ist aber eine höfliche Bitte mit klarer Frist.",
+      }
+- id: form
+  auftrag: "Richtig geschrieben oder nicht? Der Schrägstrich zeigt eine neue Zeile."
+  faecher:
+    - { id: richtig, name: richtig geschrieben }
+    - { id: fehler, name: enthält einen Fehler }
+  karten:
+    - {
+        id: kleinweiter,
+        text: "Sehr geehrter Herr Novak, / vielen Dank für Ihre Mail.",
+        fach: richtig,
+        hinweis: "Komma, dann klein weiter, „Ihre“ groß.",
+      }
+    - {
+        id: nomen,
+        text: "Sehr geehrte Frau Lang, / Freitag passt mir gut.",
+        fach: richtig,
+        hinweis: "Sieh dir an, welche Wortart nach dem Komma steht.",
+        grenzfall: "„Freitag“ ist ein Nomen und bleibt auch nach dem Komma groß.",
+      }
+    - {
+        id: gruss,
+        text: "Mit freundlichen Grüßen / Sam Peters",
+        fach: richtig,
+        hinweis: "Nach der Grußformel steht kein Zeichen.",
+      }
+    - { id: betreff, text: "Anmeldung zum Ferienkurs", fach: richtig, hinweis: "Ein Betreff braucht keinen Punkt." }
+    - {
+        id: grossweiter,
+        text: "Sehr geehrte Frau Lang, / Mein Name ist Sam.",
+        fach: fehler,
+        hinweis: "Sieh dir das erste Wort nach dem Komma an.",
+      }
+    - {
+        id: grusspunkt,
+        text: "Mit freundlichen Grüßen. / Sam Peters",
+        fach: fehler,
+        hinweis: "Sieh dir das Ende der Grußzeile an.",
+      }
+    - {
+        id: betreffpunkt,
+        text: "Betreff: Frage zum Ferienkurs.",
+        fach: fehler,
+        hinweis: "Die Zeile steht frei. Braucht sie ein Schlusszeichen?",
+      }
+    - {
+        id: sieklein,
+        text: "Können sie mir den Termin nennen, Herr Novak?",
+        fach: fehler,
+        hinweis: "Wer ist mit „sie“ angesprochen?",
+      }
+    - {
+        id: ohnekomma,
+        text: "Sehr geehrter Herr Novak / ich habe eine Frage.",
+        fach: fehler,
+        hinweis: "Sieh dir das Ende der Anrede an.",
+      }

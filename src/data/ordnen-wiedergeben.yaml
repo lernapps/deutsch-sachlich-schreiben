@@ -1,0 +1,33 @@
+- id: paraphrase
+  auftrag: "Jemand hat dir etwas erzählt, und du willst es wiedergeben. In welcher Reihenfolge gehst du vor?"
+  saetze:
+    - {
+        id: lesen,
+        platz: 1,
+        text: "Ich höre zu oder lese, bis ich die Aussage verstehe.",
+        hinweis: "Wiedergeben kannst du nur, was du verstanden hast.",
+      }
+    - {
+        id: decken,
+        platz: 2,
+        text: "Ich decke den Wortlaut zu und sage mir den Inhalt selbst.",
+        hinweis: "Erst wenn du verstanden hast, lässt du den Wortlaut los.",
+      }
+    - {
+        id: eigen,
+        platz: 3,
+        text: "Ich schreibe ihn mit eigenen Worten auf.",
+        hinweis: "Zum Aufschreiben brauchst du zuerst den Inhalt im Kopf.",
+      }
+    - {
+        id: wer,
+        platz: 3,
+        text: "Ich schreibe dazu, von wem die Aussage stammt.",
+        hinweis: "Zum Aufschreiben brauchst du zuerst den Inhalt im Kopf.",
+      }
+    - {
+        id: pruefen,
+        platz: 4,
+        text: "Ich vergleiche mit dem Wortlaut: Zahlen, „nicht“, „vielleicht“.",
+        hinweis: "Vergleichen kannst du erst, wenn deine Fassung steht.",
+      }

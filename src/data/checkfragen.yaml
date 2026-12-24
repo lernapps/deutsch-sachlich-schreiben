@@ -1,0 +1,27 @@
+# Die Checkliste der Sachlichkeit (K-02, E20, lernapps/apps#1495): fünf Fragen, eine je Kapitel. Die Fragen der
+# Schreib-Checkliste aus E10 (Adressat, Plan, Gliederung, Verständlichkeit) gelten daneben weiter und zählen nicht mit.
+- id: ton
+  nr: 1
+  kapitel: 1
+  text: Passt mein Ton zum Empfänger?
+  hinweis: "Beim Brief: Anrede, Betreff, Wortwahl und Grußformel. Würdest du mit diesem Menschen so sprechen?"
+- id: ordnung
+  nr: 2
+  kapitel: 2
+  text: Ordne ich vom Ganzen zum Teil, und trenne ich Gesehenes von Gedeutetem?
+  hinweis: "Beim Bild: erst der Gesamteindruck, dann die Bereiche, die Wirkung am Schluss und als Wirkung gekennzeichnet."
+- id: material
+  nr: 3
+  kapitel: 3
+  text: Stammt jede Information aus der Vorlage, und gebe ich sie richtig wieder?
+  hinweis: "Kannst du auf die Stelle im Material, im Bild oder im Text zeigen? Stimmen Zahlen, Orte und Namen?"
+- id: fremd
+  nr: 4
+  kapitel: 4
+  text: Gebe ich fremde Aussagen mit eigenen Worten wieder, und erkennt man, dass sie fremd sind?
+  hinweis: "Wer sagt das? Fehlt ein Redeeinleitungssatz, „laut“ oder der Konjunktiv?"
+- id: praesens
+  nr: 5
+  kapitel: 5
+  text: Steht mein Text über eine Geschichte im Präsens, mit Basissatz, ohne wörtliche Rede und ohne Wertung?
+  hinweis: "Bei der Inhaltsangabe: Präteritum, Anführungszeichen und „spannend“ oder „leider“ suchen. Vorzeitiges steht im Perfekt. Der Basissatz nennt am Ende ein Thema, kein einzelnes Ereignis."

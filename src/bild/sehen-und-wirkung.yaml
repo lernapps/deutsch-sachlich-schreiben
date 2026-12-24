@@ -1,0 +1,193 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sehen oder deuten
+description: Du trennst, was zu sehen ist, von dem, was du dir denkst, und kennzeichnest die Wirkung.
+competencies: [bildbeschreibung]
+scope: |
+  Gesehenes (man kann es am Bild zeigen) und Gedeutetes (Gefühle, Gründe, was vorher oder nachher geschah) trennen.
+  Die Wirkung steht am Schluss, ist als Wirkung gekennzeichnet („wirkt“, „scheint“, „auf mich“) und wird am Bild
+  begründet. Zweite Frage der Checkliste: vom Ganzen zum Teil und Gesehenes von Gedeutetem trennen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Kannst du darauf zeigen?
+    blocks:
+      - type: figure
+        image: images/jaeger-vorn.webp
+        alt: "Ausschnitt: Drei Männer mit langen Spießen, von hinten, gehen mit vielen Hunden durch den Schnee. Links sitzen und stehen Menschen an einem Feuer."
+        caption: "Ausschnitt aus „Die Jäger im Schnee“, unten links."
+        source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+        author: Pieter Bruegel der Ältere
+        licence: gemeinfrei
+      - type: single-choice
+        id: nur-gesehen
+        text: Welcher Satz beschreibt nur, was zu sehen ist?
+        options:
+          - text: "Die drei Männer sind nach einer langen Jagd völlig erschöpft."
+            correct: false
+            info: "Erschöpfung und eine lange Jagd kannst du nicht zeigen, du denkst sie dir."
+          - text: "Die Jagd ist offenbar schlecht gelaufen, deshalb sind alle drei Männer enttäuscht."
+            correct: false
+            info: "Ob die Jagd gut oder schlecht war, steht nirgends im Bild."
+          - text: "Drei Männer mit Spießen gehen, von hinten gesehen, durch den Schnee."
+            correct: true
+            info: "Männer, Spieße, Schnee und Rücken: Auf alles kannst du zeigen."
+          - text: "Die Hunde freuen sich schon sehr auf ihr warmes Zuhause."
+            correct: false
+            info: "Was ein Hund fühlt und wohin er will, siehst du nicht."
+        explanation: "Gesehen ist, worauf du zeigen kannst. Gedeutet ist, was du dir dazu denkst."
+  - type: section
+    id: regel
+    title: Gesehen, gedeutet, Wirkung
+    blocks:
+      - type: table
+        caption: Drei Arten von Sätzen
+        header: ["Art", "So klingt sie", "Wann?"]
+        rows:
+          - ["Gesehen", "„Ein Mann trägt einen Spieß.“", "im Hauptteil"]
+          - ["Gedeutet", "„Der Mann ist wohl müde.“", "nur gekennzeichnet"]
+          - ["Wirkung", "„Auf mich wirkt das Bild still, weil …“", "am Schluss"]
+      - type: definition
+        term: Wirkung
+        explanation: "Der Eindruck, den ein Bild auf dich macht. Du sagst, dass es dein Eindruck ist, und zeigst, woran er liegt."
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Die Jäger sind müde.“ Müde kann man nicht sehen. Besser: „Auf mich wirken die Männer müde, weil sie
+              leicht vorgebeugt durch den Schnee gehen.“
+      - type: text
+        text: Zur Checkliste der Sachlichkeit kommt die zweite Frage dazu.
+      - type: vue-component
+        id: liste-2
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 2
+          texte: { data: meldungen }
+        nojs: |
+          Die zweite Frage: Ordne ich vom Ganzen zum Teil, und trenne ich Gesehenes von Gedeutetem?
+  - type: section
+    id: uebung
+    title: Trennen und prüfen
+    blocks:
+      - type: figure
+        image: images/jaeger-im-schnee.webp
+        alt: "Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von hinten gesehen, mit vielen Hunden durch den Schnee, zwischen hohen kahlen Bäumen. Ganz links ein Haus mit einem Wirtshausschild, davor Menschen an einem Feuer. Rechts unten liegt ein Tal mit zwei zugefrorenen Teichen, auf denen kleine Menschen laufen und spielen, dazu Häuser und eine Kirche. Hinten rechts ragen spitze Berge auf. Der Himmel ist graugrün."
+        caption: "Pieter Bruegel der Ältere: „Die Jäger im Schnee“, 1565. [Ganzes Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg)"
+        source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+        author: Pieter Bruegel der Ältere
+        licence: gemeinfrei
+      - type: vue-component
+        id: gesehen-oder-gedeutet
+        component: Sortieren
+        props:
+          runden: { data: sortieren-bild }
+          auswahl: jaeger-gesehen
+          anzahl: 6
+          texte:
+            karte: "Gesehen oder gedeutet?"
+            falsch: "„{karte}“ ist nicht „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "himmel": "gesehen",
+                    "spass": "gedeutet",
+                    "vogel": "gesehen",
+                    "hunde": "gesehen",
+                    "heimweh": "gedeutet",
+                    "muede": "gedeutet",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "himmel": "gedeutet",
+                    "spass": "gedeutet",
+                    "vogel": "gesehen",
+                    "hunde": "gesehen",
+                    "heimweh": "gedeutet",
+                    "muede": "gedeutet",
+                  },
+              }
+      - type: single-choice
+        id: wirkung-satz
+        text: Welcher Schlusssatz kennzeichnet die Wirkung und begründet sie?
+        options:
+          - text: "Das Bild ist ganz eindeutig still und traurig, das sieht doch wirklich jeder sofort."
+            correct: false
+            info: "„Ist“ und „jeder“ tun so, als wäre der Eindruck eine Tatsache. Ein Grund fehlt."
+          - text: "Auf mich wirkt das Bild sehr schön, weil es mir einfach gefällt und ganz besonders ist."
+            correct: false
+            info: "Gekennzeichnet ist es, aber du sagst nicht, woran der Eindruck liegt."
+          - text: "Der Maler war beim Malen wohl traurig, weil er einen Winter gemalt hat."
+            correct: false
+            info: "Über die Gefühle des Malers sagt das Bild nichts."
+          - text: "Auf mich wirkt das Bild still, weil die Männer von mir weggehen und die Farben gedämpft sind."
+            correct: true
+            info: "„Auf mich wirkt“ kennzeichnet den Eindruck, und nach „weil“ steht, was man sieht."
+        explanation: "Eine Wirkung nennst du als deinen Eindruck und begründest sie mit etwas, das zu sehen ist."
+      - type: vue-component
+        id: beschreibung-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-bild }
+          bisKapitel: 2
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer": { "ton": { "urteil": "nicht-erfuellt", "stelle": 2 }, "ordnung": { "urteil": "erfuellt" } },
+              }
+          rejected:
+            - { "seed": 1, "answer": { "ton": { "urteil": "erfuellt" }, "ordnung": { "urteil": "erfuellt" } } }
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Deine Klasse kennt dieses Bild nicht. Beschreibe es so, dass sie es sich vorstellen kann.
+      - type: open-task
+        id: wanderer-beschreiben
+        task: |
+          Schreib eine Bildbeschreibung mit acht bis zwölf Sätzen zu „Wanderer über dem Nebelmeer“ von Caspar David
+          Friedrich (um 1817). Prüf sie danach mit den beiden Fragen der Checkliste.
+        material:
+          - type: figure
+            image: images/wanderer-nebelmeer.webp
+            alt: "Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel."
+            caption: "Caspar David Friedrich: „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand, 94,8 cm hoch und 74,8 cm breit, Hamburger Kunsthalle. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg)"
+            source: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+            author: Caspar David Friedrich
+            licence: gemeinfrei
+        points:
+          - {
+              text: "Ich nenne zuerst Titel, Künstler und Jahr und sage, was man auf einen Blick sieht.",
+              source: /bild/aufbau/#regel,
+            }
+          - {
+              text: "Ich gehe geordnet von vorn nach hinten, und links und rechts zählen von mir aus.",
+              source: /bild/verorten/#regel,
+            }
+          - { text: "Im Hauptteil steht nur, was zu sehen ist.", source: /bild/sehen-und-wirkung/#regel }
+          - {
+              text: "Die Wirkung steht am Schluss, als mein Eindruck gekennzeichnet und begründet.",
+              source: /bild/sehen-und-wirkung/#regel,
+            }
+        solution: |
+          Zum Beispiel: „Das Ölgemälde ‚Wanderer über dem Nebelmeer‘ malte Caspar David Friedrich um 1817. Es zeigt einen
+          Mann, der von einem Felsen aus über eine Landschaft im Nebel blickt. Im Vordergrund sieht man dunkle Felsen. Darauf
+          steht in der Mitte der Mann, von hinten gesehen. Er trägt einen dunkelgrünen Mantel und stützt sich rechts auf
+          einen Stock. Sein Haar ist rötlich blond. Im Mittelgrund ragen links und rechts Felsen aus dem Nebel, auf den
+          rechten wachsen Bäume. Im Hintergrund erheben sich links ein hoher Berg und rechts ein Felsblock. Unten ist das Bild
+          dunkel, oben hell und bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur eine weite, menschenleere Landschaft im Nebel liegt.“

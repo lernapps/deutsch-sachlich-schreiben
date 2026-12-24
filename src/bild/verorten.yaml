@@ -1,0 +1,213 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wo ist was?
+description: Du sagst genau, wo etwas im Bild ist, mit drei Ebenen und links, Mitte, rechts.
+competencies: [bildbeschreibung]
+scope: |
+  Verorten in einem Bild: Vordergrund (unten, nah, groß), Mittelgrund, Hintergrund (oben, fern, klein). Links, Mitte und
+  rechts zählen vom Betrachter aus, nicht aus Sicht der Figuren im Bild.
+blocks:
+  - type: section
+    id: einstieg
+    title: Rechts ist nicht immer rechts
+    blocks:
+      - type: text
+        text: |
+          Du beschreibst deiner Klasse ein Bild, das sie nicht sieht. Alle sollen es nachzeichnen können. Dafür müssen sie
+          wissen, **wo** etwas ist.
+      - type: figure
+        image: images/ballon.svg
+        alt: Eine Figur sieht dich an. In ihrer rechten Hand hält sie die Schnur eines roten Ballons.
+        caption: Die Figur sieht dich an und hält den Ballon in ihrer rechten Hand.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: single-choice
+        id: ballon-seite
+        text: Welcher Satz gehört in deine Bildbeschreibung?
+        options:
+          - text: "Der Ballon ist links im Bild."
+            correct: true
+            info: "Du siehst ihn links. Deine Klasse zeichnet ihn auch links."
+          - text: "Der Ballon ist rechts im Bild."
+            correct: false
+            info: "Das ist die rechte Hand der Figur. Beim Zeichnen sieht man sie aber von vorn."
+          - text: "Der Ballon ist in der Mitte des Bildes."
+            correct: false
+            info: "In der Mitte steht die Figur. Der Ballon ist daneben."
+          - text: "Der Ballon ist am unteren Bildrand."
+            correct: false
+            info: "Der Ballon schwebt oben, unten ist der Boden."
+        explanation: "Links und rechts zählen in einer Bildbeschreibung von dir aus, also von dem, der das Bild ansieht."
+  - type: section
+    id: regel
+    title: Drei Ebenen, drei Seiten
+    blocks:
+      - type: text
+        text: |
+          Ein Bild hat **Tiefe**. Was unten und groß ist, wirkt nah. Was weiter oben und kleiner ist, wirkt fern.
+      - type: definition
+        term: Bildebenen
+        explanation: |
+          **Vordergrund:** ganz nah, meist unten. **Mittelgrund:** dahinter. **Hintergrund:** weit weg, meist oben.
+      - type: figure
+        image: images/bildraster-felder.svg
+        alt: "Ein Bild, geteilt in neun Felder: unten Vordergrund, in der Mitte Mittelgrund, oben Hintergrund, jeweils links, Mitte und rechts. Du siehst von unten auf das Bild."
+        caption: So teilst du ein Bild in Gedanken ein. Links und rechts sind deine Seiten.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: example
+        title: Genau oder ungefähr?
+        blocks:
+          - type: text
+            text: |
+              Genau: „Im Vordergrund links steht eine Bank.“
+
+              Ungenau: „Irgendwo ist eine Bank.“ Deine Klasse weiß nicht, wohin sie die Bank zeichnen soll.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Du versetzt dich in eine Figur und schreibst „rechts“, obwohl du es links siehst.
+  - type: section
+    id: uebung
+    title: Verorten
+    blocks:
+      - type: vue-component
+        id: saetze-zum-raster
+        component: Bildraster
+        props:
+          dinge: { data: bildraster }
+          art: pruefen
+          texte: &br
+            auftragPruefen: "Stimmen die Sätze zu dieser Zeichnung?"
+            auftragLegen: "Wähle zu jedem Ding die Ebene und die Seite."
+            satz: "Im {ebene} {seite} {tut} {ein}."
+            nummer: "Satz {n}"
+            stimmt: stimmt
+            falsch: stimmt nicht
+            vorn: Vordergrund
+            mitte: Mittelgrund
+            hinten: Hintergrund
+            links: links
+            zentral: in der Mitte
+            rechts: rechts
+            ebene: Ebene
+            seite: Seite
+            wo: "Wo ist {der}?"
+            bildName: "Zeichnung mit fünf Dingen."
+            inWorten: Bild in Worten
+            lage: "Hier ist {der}: Spalte {spalte} von links, Reihe {reihe} von oben."
+            unbeantwortet: Beantworte alle Teile der Aufgabe.
+            falschSatz: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Prüfe zuerst, wie weit hinten das Ding ist, dann die Seite."
+            falschSpiegel: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Links und rechts zählen von dir aus. Zeig mit dem Finger darauf."
+            falschEbene: "Prüf noch einmal, wo {der} ist. Die Ebene stimmt nicht: unten und groß ist nah, oben und klein ist fern."
+            falschSeite: "Prüf noch einmal, wo {der} ist. Die Seite stimmt nicht: links und rechts zählen von dir aus."
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "s1": "ja", "s2": "ja", "s3": "nein", "s4": "ja" } }
+          rejected:
+            - { "seed": 1, "answer": { "s1": "nein", "s2": "ja", "s3": "nein", "s4": "ja" } }
+      - type: vue-component
+        id: dinge-verorten
+        component: Bildraster
+        props:
+          dinge: { data: bildraster }
+          art: legen
+          texte: *br
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "baum": { "e": "hinten", "s": "links" },
+                    "haus": { "e": "vorn", "s": "zentral" },
+                    "schneemann": { "e": "mitte", "s": "zentral" },
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "baum": { "e": "vorn", "s": "links" },
+                    "haus": { "e": "vorn", "s": "zentral" },
+                    "schneemann": { "e": "mitte", "s": "zentral" },
+                  },
+              }
+      - type: text
+        text: |
+          Jetzt ein echtes Gemälde. Sieh es dir in Ruhe an, am besten auch groß.
+      - type: figure
+        image: images/jaeger-im-schnee.webp
+        alt: "Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von hinten gesehen, mit vielen Hunden durch den Schnee, zwischen hohen kahlen Bäumen. Ganz links ein Haus mit einem Wirtshausschild, davor Menschen an einem Feuer. Rechts unten liegt ein Tal mit zwei zugefrorenen Teichen, auf denen kleine Menschen laufen und spielen, dazu Häuser und eine Kirche. Hinten rechts ragen spitze Berge auf. Der Himmel ist graugrün."
+        caption: "Pieter Bruegel der Ältere: „Die Jäger im Schnee“, 1565. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg)"
+        source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+        author: Pieter Bruegel der Ältere
+        licence: gemeinfrei
+      - type: multiple-choice
+        id: jaeger-verortet
+        text: Welche Sätze über das Gemälde verorten richtig?
+        options:
+          - text: "Im Vordergrund links laufen viele Hunde durch den Schnee."
+            correct: true
+            info: "Die Hunde sind unten links, nah und groß."
+          - text: "Rechts oben im Hintergrund ragen spitze Berge auf."
+            correct: true
+            info: "Die Berge sind weit weg, oben rechts."
+          - text: "Die zugefrorenen Teiche liegen rechts von den Männern."
+            correct: true
+            info: "Von dir aus gesehen ist das Eis auf der rechten Seite."
+          - text: "Die spitzen Berge stehen im Vordergrund."
+            correct: false
+            info: "Die Berge sind fern. Nah sind die Männer und die Hunde."
+        explanation: "Eine gute Angabe nennt Ebene und Seite, beide vom Betrachter aus."
+      - type: single-choice
+        id: mittelgrund-rechts
+        text: Was liegt im Mittelgrund rechts?
+        options:
+          - text: "eine Meute Hunde hinter den Männern"
+            correct: false
+            info: "Die Hunde sind nah, ganz vorn und links."
+          - text: "zugefrorene Teiche mit vielen Menschen"
+            correct: true
+            info: "Hinter dem Abhang liegt das Tal mit dem Eis, auf der rechten Seite."
+          - text: "eine Kette spitzer, verschneiter Felsberge"
+            correct: false
+            info: "Die Berge sind ganz hinten."
+          - text: "ein Haus aus Ziegeln mit einem Schild"
+            correct: false
+            info: "Dieses Haus steht am linken Bildrand."
+        explanation: "Geh von vorn nach hinten: erst die Männer und Hunde, dann das Tal mit dem Eis, dann die Berge."
+      - type: figure
+        image: images/schirm.svg
+        alt: "Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm, auf der linken Bildseite steht neben ihr ein Hund."
+        caption: Die Figur sieht dich an.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: single-choice
+        id: figur-von-vorn
+        text: "Die Figur hält den Schirm in ihrer linken Hand. Welcher Satz gehört in deine Bildbeschreibung?"
+        options:
+          - text: "Rechts im Bild hält die Figur einen Schirm."
+            correct: true
+            info: "Deine Seite zählt: Du siehst den Schirm rechts."
+          - text: "Links im Bild hält die Figur einen Schirm."
+            correct: false
+            info: "Links ist es nur aus Sicht der Figur. Zeig mit dem Finger auf den Schirm."
+          - text: "Unten im Bild hält die Figur einen Schirm."
+            correct: false
+            info: "Der Schirm ist oben, über der Hand."
+          - text: "In der Mitte des Bildes hält die Figur einen Schirm."
+            correct: false
+            info: "In der Mitte steht die Figur, der Schirm ist daneben."
+        explanation: "Links und rechts zählen immer vom Betrachter aus, auch wenn die Figur dich ansieht."
+      - type: open-task
+        id: zwei-sachen-verorten
+        task: |
+          Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: das Haus mit dem Schild und die Kirche.
+        points:
+          - { text: "Jeder Satz nennt Ebene und Seite.", source: /bild/verorten/#regel }
+          - { text: "Links und rechts zählen von mir aus.", source: /bild/verorten/#regel }
+        solution: |
+          Zum Beispiel: „Links im Vordergrund steht ein Haus mit einem Schild. Rechts im Mittelgrund liegt eine Kirche.“
