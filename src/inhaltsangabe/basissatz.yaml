@@ -55,7 +55,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „In der Erzählung „Der zweite Schlüssel“ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter
+              „In der Erzählung ‚Der zweite Schlüssel‘ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter
               Geschwistern.“
       - type: note
         title: Typischer Fehler
@@ -163,4 +163,4 @@ blocks:
           - { text: "Am Ende steht ein Thema, kein Ereignis.", source: /inhaltsangabe/basissatz/#regel }
           - { text: "Mein Satz bewertet nicht.", source: /inhaltsangabe/basissatz/#regel }
         solution: |
-          Zum Beispiel: „In der Erzählung „Zwei Tickets“ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“
+          Zum Beispiel: „In der Erzählung ‚Zwei Tickets‘ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“

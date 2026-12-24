@@ -236,11 +236,11 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Ja, die übrigen Seiten folgen diesem Muster. Am Ende der Seite einen Schritt ergänzen, in dem das Kind selbst formuliert.
 - [x] Gemeinsames kopieren: Checkliste, Sortieren, Ordnen, Schreibfahrplan, K-16-Hüllen, Daten der fünf Fragen.
-- [ ] Kapitel brief bauen: Recap, teile, ton-und-form, brief-pruefen.
-- [ ] Kapitel bild bauen: Recap, verorten (Bildraster), aufbau, sehen-und-wirkung; Gemälde mit Nachweis.
-- [ ] Kapitel material fertigstellen: Recap, material-ordnen, text-schreiben.
-- [ ] Kapitel wiedergeben bauen: Recap, sinn-behalten, kennzeichnen (Wiedergabe), eigene-wiedergabe.
-- [ ] Kapitel inhaltsangabe bauen: Recap, basissatz (Basissatz), handlung (K-16), maengel, schreiben.
+- [x] Kapitel brief bauen: Recap, teile, ton-und-form, brief-pruefen.
+- [x] Kapitel bild bauen: Recap, verorten (Bildraster), aufbau, sehen-und-wirkung; Gemälde mit Nachweis.
+- [x] Kapitel material fertigstellen: Recap, material-ordnen, text-schreiben.
+- [x] Kapitel wiedergeben bauen: Recap, sinn-behalten, kennzeichnen (Wiedergabe), eigene-wiedergabe.
+- [x] Kapitel inhaltsangabe bauen: Recap, basissatz (Basissatz), handlung (K-16), maengel, schreiben.
 - [ ] Zwei Prüfer (Kind Klasse 7-8, fachlich Deutsch mit Regelwerk), Funde beheben; danach Fable-Prüfer, Funde beheben.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

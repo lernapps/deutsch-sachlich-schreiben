@@ -123,7 +123,7 @@ blocks:
           - text: "Der Maler war beim Malen wohl traurig, weil er einen Winter gemalt hat."
             correct: false
             info: "Über die Gefühle des Malers sagt das Bild nichts."
-          - text: "Auf mich wirkt das Bild still, weil die Männer von mir weg gehen und die Farben gedämpft sind."
+          - text: "Auf mich wirkt das Bild still, weil die Männer von mir weggehen und die Farben gedämpft sind."
             correct: true
             info: "„Auf mich wirkt“ kennzeichnet den Eindruck, und nach „weil“ steht, was man sieht."
         explanation: "Eine Wirkung nennst du als deinen Eindruck und begründest sie mit etwas, das zu sehen ist."
@@ -183,5 +183,4 @@ blocks:
           steht in der Mitte der Mann, von hinten gesehen. Er trägt einen dunkelgrünen Mantel und stützt sich rechts auf
           einen Stock. Sein Haar ist rötlich blond. Im Mittelgrund ragen links und rechts Felsen aus dem Nebel, auf den
           rechten wachsen Bäume. Im Hintergrund erheben sich links ein hoher Berg und rechts ein Felsblock. Unten ist das Bild
-          dunkel, oben hell und bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur
-          Nebel und Himmel liegen.“
+          dunkel, oben hell und bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur eine weite, menschenleere Landschaft im Nebel liegt.“

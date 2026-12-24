@@ -52,8 +52,8 @@ eingenähet. Ich finde aber
 nur noch 700 Taler. Ihr
 werdet also wohl eine Naht
 aufgetrennt und eure 100
-Taler Belohnung schon heraus
-genommen haben. Da habt ihr
+Taler Belohnung schon herausgenommen
+ haben. Da habt ihr
 wohl daran getan. Ich danke
 euch.“
 
@@ -98,7 +98,7 @@ Päcklein mit 700 Taler
 gefunden hat, so kann auch
 das Geld des Letztern nicht
 das nämliche sein, auf
-welches der erstere ein Recht
+welches der Erstere ein Recht
 hat. Du, ehrlicher Freund,
 nimmst also das Geld, welches
 du gefunden hast, wieder

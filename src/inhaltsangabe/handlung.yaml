@@ -34,7 +34,7 @@ blocks:
             - task: Markiere die Stelle im Urteil, die den Streit entscheidet.
               category: Entscheidung
               passages:
-                - so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der erstere ein Recht hat
+                - so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der Erstere ein Recht hat
         examples:
           accepted:
             - seed: 1
@@ -45,7 +45,7 @@ blocks:
                 - quote: es waren eigentlich 800 Taler in dem Tuch eingenähet. Ich finde aber nur noch 700 Taler
             - seed: 3
               answer:
-                - quote: so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der erstere ein Recht hat
+                - quote: so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der Erstere ein Recht hat
           rejected:
             - { seed: 1, answer: [{ quote: Das war nicht schön }] }
             - { seed: 2, answer: [{ quote: Dein Geld habe ich gefunden }] }
@@ -88,7 +88,7 @@ blocks:
             frage: "Ordne die Schritte."
             hoch: "nach oben"
             runter: "nach unten"
-            falsch: "Schau auf „{karte}“: {hinweis}"
+            falsch: "Schau auf diese Karte: {karte} {hinweis}"
             unbeantwortet: "Ordne die Schritte."
         examples:
           accepted:

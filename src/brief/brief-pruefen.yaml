@@ -29,7 +29,7 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
             vorrat: Schritte
-            station: "Station {nr}, {name}, {n} Karten"
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: hier ablegen
             gelegt: "„{karte}“ liegt an Station {ziel}"
             zurueck: "„{karte}“ liegt wieder unten"

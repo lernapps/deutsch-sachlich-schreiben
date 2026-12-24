@@ -62,7 +62,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Was trifft auf den Satz zu?"
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte} {hinweis}"
             unbeantwortet: "Ordne jede Karte einem Fach zu."
             grenzfall: Grenzfall
         examples:

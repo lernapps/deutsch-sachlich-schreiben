@@ -41,7 +41,7 @@
     - { frage: material, satz: 3, text: "Sie weiß, dass sich alle beteiligen." }
     - { frage: material, satz: 4, text: "Nach ihren Angaben ist die Anmeldung nur am ersten April möglich." }
     - { frage: ton, satz: 2, text: "Wie sie sagt, sackt das Tierheim die ganze Kohle ein." }
-    - { frage: ton, satz: 1, text: "Lea hat erzählt, dass im Mai auf dem Pausenhof ein mega Flohmarkt steigt." }
+    - { frage: ton, satz: 1, text: "Lea hat erzählt, dass im Mai auf dem Pausenhof ein Megaflohmarkt steigt." }
     - { frage: fremd, satz: 1, text: "Wir veranstalten im Mai einen Flohmarkt auf dem Schulhof." }
     - { frage: material, satz: 2, text: "Wie sie sagt, bekommt die Schule das eingenommene Geld." }
 - id: handball

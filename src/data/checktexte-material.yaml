@@ -12,7 +12,7 @@
     - { frage: material, satz: 2, text: "Die Wand ist acht Meter hoch." }
     - { frage: material, satz: 4, text: "Die Kletter-AG trifft sich dienstags in der siebten Stunde." }
     - { frage: material, satz: 5, text: "Zum Klettern bekommt man Kletterschuhe von der Schule geliehen." }
-    - { frage: ton, satz: 1, text: "Hey Leute, checkt mal unsere mega Kletterwand!" }
+    - { frage: ton, satz: 1, text: "Hey Leute, checkt mal unsere Megakletterwand!" }
     - { frage: ton, satz: 3, text: "Ohne Lehrkraft gibt’s Stress, also lasst es einfach." }
 - id: chor
   auftrag: "Eine Information für die Eltern über den Schulchor."
@@ -28,5 +28,5 @@
     - { frage: material, satz: 2, text: "Die Proben finden in der Aula statt." }
     - { frage: material, satz: 4, text: "Am 21. Dezember singt der Chor beim Winterkonzert." }
     - { frage: material, satz: 5, text: "Anmeldungen kosten fünf Euro und sind bis Ende September möglich." }
-    - { frage: ton, satz: 3, text: "Der supernette Herr Novak hat den Chor voll im Griff." }
+    - { frage: ton, satz: 3, text: "Der supernette Herr Novak hat den Chor voll im Griff.", offen: [material] }
     - { frage: ton, satz: 1, text: "Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei." }

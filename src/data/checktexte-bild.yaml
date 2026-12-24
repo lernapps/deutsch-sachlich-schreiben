@@ -7,14 +7,14 @@
     - "Im Vordergrund links gehen drei Männer mit Spießen und vielen Hunden durch den Schnee."
     - "Im Mittelgrund bewegen sich viele Menschen auf zugefrorenen Teichen."
     - "Im Hintergrund rechts ragen spitze Berge auf."
-    - "Auf mich wirkt das Bild still, weil die Männer vom Betrachter weg gehen."
+    - "Auf mich wirkt das Bild still, weil die Männer vom Betrachter weggehen."
   maengel:
     - { frage: ordnung, satz: 1, text: "Ganz links hängt an einem Haus ein schiefes Schild." }
     - { frage: ordnung, satz: 2, text: "Die Männer links sind erschöpft und enttäuscht von der Jagd.", offen: [ton] }
     - { frage: ordnung, satz: 3, text: "Die Menschen auf dem Eis sind glücklich und haben Ferien.", offen: [ton] }
     - { frage: ordnung, satz: 5, text: "Das Bild ist traurig.", offen: [ton] }
     - { frage: ton, satz: 2, text: "Vorn latschen drei Typen mit ihren Kötern durch den Schnee.", offen: [ordnung] }
-    - { frage: ton, satz: 4, text: "Hinten sind übrigens mega krasse Berge, echt.", offen: [ordnung] }
+    - { frage: ton, satz: 4, text: "Hinten sind übrigens megakrasse Berge, echt.", offen: [ordnung] }
 - id: schulfest
   auftrag: "Eine Beschreibung eines Fotos vom Schulfest für die Schulhomepage."
   plan: "Aufbau: Überblick, dann Vordergrund, Mittelgrund, Hintergrund, am Schluss die Wirkung."

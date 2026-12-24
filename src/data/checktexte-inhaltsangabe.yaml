@@ -12,8 +12,8 @@
     - { frage: material, satz: 2, text: "Ein reicher Mann verliert Geld und verspricht dem Finder ein Pferd." }
     - { frage: material, satz: 4, text: "Der Reiche behauptet, dass das ganze Geld fehle, weil er nicht zahlen will." }
     - { frage: praesens, satz: 3, text: "Ein ehrlicher Mann fand das Tuch und brachte es zurück." }
-    - { frage: praesens, satz: 4, text: "Leider lügt der gierige Reiche, dass Geld fehle." }
-    - { frage: praesens, satz: 5, text: "Der Richter sagt: „Das Geld gehört nicht dir!“" }
+    - { frage: praesens, satz: 4, text: "Leider lügt der gierige Reiche, dass Geld fehle.", offen: [material] }
+    - { frage: praesens, satz: 5, text: "Der Richter sagt: „Das Geld gehört nicht dir!“", offen: [material] }
 - id: schluessel-zusammenfassung
   auftrag: "Jemand hat die Erzählung „Der zweite Schlüssel“ zusammengefasst."
   plan: "Werkkarte: Erzählung „Der zweite Schlüssel“ von Mira Solt, 2019. Jonas lässt den Hausschlüssel in einen Gully fallen. Ida verrät ihn nicht und sucht mit ihm, bis es dunkel wird."

@@ -81,7 +81,7 @@ blocks:
             frage: "Ordne die Sätze."
             hoch: "nach oben"
             runter: "nach unten"
-            falsch: "Schau auf „{karte}“: {hinweis}"
+            falsch: "Schau auf diese Karte: {karte} {hinweis}"
             unbeantwortet: "Ordne die Sätze."
         examples:
           accepted:

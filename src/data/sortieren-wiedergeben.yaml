@@ -6,7 +6,7 @@
   karten:
     - {
         id: chor,
-        text: "„Ich übe fast jeden Tag.“ → Er übt an den meisten Tagen.",
+        text: "„Ich übe fast jeden Tag.“ → Er übt beinahe täglich.",
         fach: gleich,
         hinweis: "Vergleiche, wie oft geübt wird.",
       }

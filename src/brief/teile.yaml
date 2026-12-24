@@ -146,7 +146,7 @@ blocks:
         points:
           - { text: "Mein Betreff nennt in wenigen Wörtern das Anliegen.", source: /brief/teile/#regel }
           - { text: "Meine Anrede spricht Frau Demir mit Nachnamen an.", source: /brief/teile/#einstieg }
-          - { text: "Ich habe eine Grußformel geschrieben, noch ohne Text dazwischen.", source: /brief/teile/#regel }
+          - { text: "Meine Grußformel steht in einer eigenen Zeile, ohne Punkt.", source: /brief/teile/#regel }
         solution: |
           Besuch unserer Klasse in der Bücherei
 

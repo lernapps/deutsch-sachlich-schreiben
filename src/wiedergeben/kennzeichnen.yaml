@@ -121,9 +121,9 @@ blocks:
             unmarkiert: nicht als fremd erkennbar
             veraendert: Sinn verändert
             unbeantwortet: "Wähle bei jeder Fassung ein Urteil."
-            falschZeichen: "Noch nicht richtig: {zahl}. Zu Fassung {n}: Such nach einem Zeichen: Redeeinleitung, „laut“ oder ein Verb wie „sei“ oder „habe“."
-            falschSinn: "Noch nicht richtig: {zahl}. Zu Fassung {n}: Vergleiche mit der Aussage: wann, wie oft, wie viele, sicher oder nur möglich?"
-            falschOhne: "Noch nicht richtig: {zahl}. Zu Fassung {n}: Stell dir vor, du liest nur diesen Satz. Woran merkst du, dass jemand anderes spricht?"
+            falschZeichen: "Noch nicht richtig (Anzahl: {zahl}). Zu Fassung {n}: Such nach einem Zeichen: Redeeinleitung, „laut“ oder ein Verb wie „sei“ oder „habe“."
+            falschSinn: "Noch nicht richtig (Anzahl: {zahl}). Zu Fassung {n}: Vergleiche mit der Aussage: wann, wie oft, wie viele, sicher oder nur möglich?"
+            falschOhne: "Noch nicht richtig (Anzahl: {zahl}). Zu Fassung {n}: Stell dir vor, du liest nur diesen Satz. Woran merkst du, dass jemand anderes spricht?"
         examples:
           accepted:
             - { seed: 1, answer: { f1: unmarkiert, f2: korrekt, f3: unmarkiert, f4: veraendert } }

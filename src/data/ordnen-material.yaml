@@ -16,8 +16,8 @@
     - {
         id: angebot,
         platz: 3,
-        text: "Dort kann man belegte Brötchen kaufen und seit März auch Obst.",
-        hinweis: "„Dort“ braucht den Ort davor.",
+        text: "Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst.",
+        hinweis: "„Am selben Platz“ und „in dieser Pause“ brauchen Ort und Zeit davor.",
       }
     - {
         id: preis,
