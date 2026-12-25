@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "brief/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/schreibziel-und-adressat"
+    },
+    {
+      "path": "brief/teile/",
+      "title": "Die Teile von Brief und E-Mail",
+      "competencies": [
+        "formeller-brief"
+      ]
+    },
+    {
+      "path": "brief/ton-und-form/",
+      "title": "Der richtige Ton und die richtige Form",
+      "competencies": [
+        "formeller-brief"
+      ]
+    },
+    {
+      "path": "brief/brief-pruefen/",
+      "title": "Planen, prüfen, schreiben",
+      "competencies": [
+        "formeller-brief"
+      ]
+    },
+    {
+      "path": "bild/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/gegenstand-beschreiben"
+    },
+    {
+      "path": "bild/verorten/",
+      "title": "Wo ist was?",
+      "competencies": [
+        "bildbeschreibung"
+      ]
+    },
+    {
+      "path": "bild/aufbau/",
+      "title": "Vom Ganzen zum Teil",
+      "competencies": [
+        "bildbeschreibung"
+      ]
+    },
+    {
+      "path": "bild/sehen-und-wirkung/",
+      "title": "Sehen oder deuten",
+      "competencies": [
+        "bildbeschreibung"
+      ]
+    },
+    {
+      "path": "material/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/bericht",
+        "deutsch/diagramme-lesen",
+        "deutsch/quellen-pruefen"
+      ]
+    },
+    {
+      "path": "material/herkunft/",
+      "title": "Woher stammt der Satz?",
+      "competencies": [
+        "informierender-text-aus-material"
+      ]
+    },
+    {
+      "path": "material/material-ordnen/",
+      "title": "Erst ordnen, dann schreiben",
+      "competencies": [
+        "informierender-text-aus-material"
+      ]
+    },
+    {
+      "path": "material/text-schreiben/",
+      "title": "Du schreibst aus Material",
+      "competencies": [
+        "informierender-text-aus-material"
+      ]
+    },
+    {
+      "path": "wiedergeben/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/indirekte-rede"
+    },
+    {
+      "path": "wiedergeben/sinn-behalten/",
+      "title": "Andere Worte, gleicher Sinn",
+      "competencies": [
+        "paraphrasieren"
+      ]
+    },
+    {
+      "path": "wiedergeben/kennzeichnen/",
+      "title": "Wer sagt das?",
+      "competencies": [
+        "paraphrasieren"
+      ]
+    },
+    {
+      "path": "wiedergeben/eigene-wiedergabe/",
+      "title": "Deine eigene Wiedergabe",
+      "competencies": [
+        "paraphrasieren"
+      ]
+    },
+    {
+      "path": "inhaltsangabe/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/kernaussagen-wiedergeben",
+        "deutsch/handlung-erschliessen",
+        "deutsch/indirekte-rede"
+      ]
+    },
+    {
+      "path": "inhaltsangabe/basissatz/",
+      "title": "Der erste Satz",
+      "competencies": [
+        "basissatz"
+      ]
+    },
+    {
+      "path": "inhaltsangabe/handlung/",
+      "title": "Was passiert?",
+      "competencies": [
+        "inhaltsangabe"
+      ]
+    },
+    {
+      "path": "inhaltsangabe/maengel/",
+      "title": "Das gehört nicht hinein",
+      "competencies": [
+        "inhaltsangabe"
+      ]
+    },
+    {
+      "path": "inhaltsangabe/schreiben/",
+      "title": "Deine Inhaltsangabe",
+      "competencies": [
+        "inhaltsangabe"
+      ]
+    }
+  ]
+}
