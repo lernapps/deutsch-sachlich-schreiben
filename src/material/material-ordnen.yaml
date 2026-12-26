@@ -7,6 +7,10 @@ scope: |
   nicht nach den Zetteln, auf denen sie stehen. Der Text beginnt mit dem, worum es geht, dann folgen die Teilthemen,
   am Schluss steht, was die Lesenden tun können.
 blocks:
+  - type: text
+    text: |
+      Du weißt, welche Angaben in einen Text dürfen. Meistens liegen sie aber auf mehreren Zetteln durcheinander. Wer deinen
+      Text liest, will schnell finden, was er wissen muss, etwa wann der Kiosk offen ist.
   - type: section
     id: einstieg
     title: Zettelchaos
@@ -34,19 +38,23 @@ blocks:
         explanation: "Ordne nach dem, was die Lesenden wissen wollen, nicht nach den Zetteln."
   - type: section
     id: regel
-    title: Ordnen nach Teilthemen
+    title: "Ordnen nach den Fragen der Lesenden"
     blocks:
+      - type: text
+        text: |
+          Schreibst du die Zettel nacheinander ab, steht Gleiches doppelt und die Öffnungszeit irgendwo in der Mitte. Die Zettel
+          sind nach ihren Absendern sortiert. Deine Leser haben aber Fragen: Wann und wo? Was gibt es? Wer macht mit? Nach diesen
+          Fragen ordnest du.
       - type: definition
-        term: Teilthema
-        explanation: |
-          Ein Teilthema fasst die Angaben zusammen, die eine Frage der Lesenden beantworten, zum Beispiel „Wann und wo?“.
-      - type: table
-        caption: So gehst du vor
-        header: ["Schritt", "Beim Schulkiosk"]
-        rows:
-          - ["1. Alles Wichtige markieren", "Zeiten, Ort, Angebot, Preise, Verkaufende"]
-          - ["2. Nach Teilthemen bündeln", "Wann und wo · Was es gibt · Wer mitmacht"]
-          - ["3. Reihenfolge festlegen", "Worum geht es? Dann die Teilthemen, am Schluss: So machst du mit"]
+        term: "Teilthema"
+        explanation: "Die Angaben, die eine Frage der Lesenden beantworten, zum Beispiel „Wann und wo?“."
+      - type: text
+        text: |
+          Zuerst markierst du in allen Zetteln, was wichtig ist. Dann legst du jede Angabe in ein Teilthema, und zwar nur einmal.
+          Was keine Frage beantwortet, bleibt draußen. Zum Schluss legst du die Reihenfolge fest: Worum geht es, dann die
+          Teilthemen, am Ende, was die Lesenden tun können.
+
+          **Merke:** Ordne nach dem, was jemand wissen will, nicht danach, wer es dir gesagt hat.
   - type: section
     id: uebung
     title: Sortieren und ordnen
@@ -149,15 +157,29 @@ blocks:
       - type: open-task
         id: teilthemen-selbst
         task: |
-          Jetzt du. Für neue Kinder sammelst du Angaben zur Schulbücherei: im Erdgeschoss · montags bis freitags in der ersten großen Pause · drei Bücher für vier Wochen · Leseecke mit Sitzsäcken · Wunschbuch an der Theke · Umfrage: am liebsten Krimis.
+          Die Klasse bittet dich um einen Elternbrief zum Sportfest. Du hast nur die Zettel unten, und nicht alles davon
+          gehört hinein. Schreib die Teilthemen mit ihren Angaben in der Reihenfolge auf, in der du sie schreiben würdest, und
+          nenne, was du weglässt und warum.
+        material:
+          - type: text
+            text: |
+              *Zettel 1:* Sportfest am 11. Juni von 8 bis 13 Uhr auf dem Sportplatz. Laufen, Weitsprung, Staffel. Siegerehrung um
+              12.30 Uhr. Letztes Jahr war es super!
 
-          Schreib drei Teilthemen auf, ordne jede Angabe einem zu und leg die Reihenfolge fest.
+              *Zettel 2:* Bei Regen in der Sporthalle. Turnschuhe und Trinkflasche mitbringen. Herr Kaya hat ein neues Auto.
+
+              *Zettel 3:* Wer beim Kuchenstand helfen will, meldet sich bis Montag bei Frau Berg.
         points:
-          - { text: "Jedes Teilthema beantwortet eine Frage der Lesenden.", source: /material/material-ordnen/#regel }
-          - { text: "Jede Angabe steht genau einmal da.", source: /material/material-ordnen/#regel }
-          - {
-              text: "Die Reihenfolge beginnt mit dem, was man zuerst wissen muss.",
-              source: /material/material-ordnen/#regel,
-            }
+          - text: "Unter „Wann und wo“ stehen 11. Juni, 8 bis 13 Uhr, Sportplatz und bei Regen die Sporthalle."
+            source: /material/material-ordnen/#regel
+          - text: "Turnschuhe und Trinkflasche stehen zusammen bei „Mitbringen“, nicht bei den Sportarten."
+            source: /material/material-ordnen/#regel
+          - text: "Der Kuchenstand mit der Meldung bei Frau Berg bis Montag steht am Schluss: Das können Eltern tun."
+            source: /material/material-ordnen/#regel
+          - text: "„Letztes Jahr war es super“ und das neue Auto von Herrn Kaya fehlen: Sie helfen den Eltern nicht."
+            source: /material/material-ordnen/#regel
         solution: |
-          Zum Beispiel: 1. Wann und wo: Erdgeschoss, montags bis freitags, erste große Pause. 2. Ausleihen und wünschen: drei Bücher, vier Wochen, Wunschbuch. 3. Lesen vor Ort: Leseecke, Krimis sind beliebt.
+          Worum: Sportfest. **Wann und wo:** 11. Juni, 8 bis 13 Uhr, Sportplatz, bei Regen Sporthalle, Siegerehrung um 12.30 Uhr.
+          **Was passiert:** Laufen, Weitsprung, Staffel. **Mitbringen:** Turnschuhe, Trinkflasche. **So helfen Sie:** Kuchenstand,
+          bis Montag bei Frau Berg melden. Weggelassen: die Meinung über letztes Jahr und das Auto, beides beantwortet keine
+          Frage der Eltern.

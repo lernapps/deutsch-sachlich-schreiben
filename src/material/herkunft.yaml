@@ -8,6 +8,11 @@ scope: |
   nicht drin, oder ist eine Wertung (lobt, tadelt oder rät). Nur belegte Sätze kommen in den Text, mit eigenen Worten.
   Aus Zahlen folgt, was genannt wurde, nicht was man tun sollte.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du beschrieben, was du selbst siehst. Jetzt schreibst du für andere, was du gelesen hast: etwa für die
+      Schülerzeitung über eine AG. Die Leser können dein Material nicht sehen. Steht etwas Falsches im Artikel, glauben sie es
+      trotzdem.
   - type: section
     id: einstieg
     title: Darf das in den Artikel?
@@ -36,29 +41,27 @@ blocks:
         explanation: In einen informierenden Text kommt nur, was das Material hergibt, mit deinen Worten und ohne deine Meinung.
   - type: section
     id: regel
-    title: Vier Herkünfte
+    title: "Woher weiß ich das?"
     blocks:
       - type: text
         text: |
-          Ein **informierender Text** sagt seinen Lesern, was sie wissen müssen, ohne deine Meinung. Sie kennen das Material
-          nicht und verlassen sich darauf, dass alles stimmt. Deshalb fragst du bei jedem Satz: **Woher weiß ich das?**
-          Die Antwort ist die **Herkunft** des Satzes.
-      - type: table
-        caption: Die vier Antworten auf „Woher weiß ich das?“
-        header: ["Herkunft", "So erkennst du sie", "In deinen Text?"]
-        rows:
-          - [
-              "steht im Material",
-              "Du kannst auf die Stelle oder die Zahl zeigen. Dann ist der Satz **belegt**.",
-              "ja, mit eigenen Worten",
-            ]
-          - [
-              "widerspricht dem Material",
-              "Die Stelle sagt etwas anderes: eine Zahl, ein Tag, ein Ort, eine Person.",
-              "nein",
-            ]
-          - ["steht nicht drin", "Du findest keine Stelle.", "nein"]
-          - ["ist eine Wertung", "Der Satz lobt, tadelt oder rät.", "nein"]
+          Auf dem Zettel stehen Aula, Freitag, Juni und ein neues Stück. Der richtige Satz sagt nur das, mit anderen Worten. Die
+          übrigen Sätze klingen auch möglich, aber auf dem Zettel findest du sie nicht oder anders. **Möglich** ist nicht
+          **belegt**. Ein informierender Text enthält nur Belegtes, deshalb fragst du bei jedem Satz: Woher weiß ich das?
+
+          Es gibt vier Antworten. Stelle die Fragen in dieser Reihenfolge, denn sie überschneiden sich: Ein Satz kann loben und
+          zugleich nirgends stehen.
+      - type: definition
+        term: "Wertung"
+        explanation: "Eine Wertung lobt, tadelt oder rät, zum Beispiel mit „schön“, „leider“ oder „sollte“."
+      - type: text
+        text: |
+          1. **Lobt, tadelt oder rät er?** Dann ist er eine **Wertung** und bleibt draußen, auch wenn der Rest stimmt.
+          2. **Sagt das Material etwas anderes?** Ein anderer Tag, eine andere Zahl oder Person heißt: Er **widerspricht**.
+          3. **Findest du keine Stelle?** Dann **steht er nicht drin**, auch wenn du es selbst weißt.
+          4. **Kannst du auf die Stelle zeigen?** Dann **steht er im Material**. Schreib ihn mit eigenen Worten.
+
+          Bei Umfragen sagen Zahlen nur, was genannt wurde. Was man daraus machen sollte, ist schon eine Meinung.
       - type: table
         caption: Zahlen aus einem Diagramm in Worten
         header: ["Du siehst", "Du schreibst"]
@@ -67,24 +70,6 @@ blocks:
           - ["14 bei 28 Befragten", "„Die Hälfte der Befragten nannte …“"]
           - ["16 bei 28 Befragten", "„Mehr als die Hälfte nannte …“"]
           - ["9 bei 28 Befragten", "„9 von 28 Befragten nannten …“"]
-      - type: definition
-        term: Wertung
-        explanation: "Eine Wertung lobt, tadelt oder rät: Sie sagt, wie jemand etwas findet, zum Beispiel mit „schön“, „leider“ oder „sollte“. Ein Satz mit Lob oder Tadel ist eine Wertung, auch wenn der Rest stimmt."
-      - type: example
-        title: Am Zettel der Theater-AG
-        blocks:
-          - type: text
-            text: |
-              „Die AG probt in der Aula.“ Das steht im Material.
-
-              „Die AG hat zwölf Mitglieder.“ Das klingt möglich, steht aber nirgends. **Möglich** ist nicht **belegt**.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Du weißt etwas und schreibst es auf, obwohl es nicht im Material steht. Frag dich: Kann ich die Stelle
-              zeigen?
   - type: section
     id: uebung
     title: Prüfe die Sätze
@@ -252,18 +237,27 @@ blocks:
       - type: open-task
         id: umschreiben
         task: |
-          Jetzt formulierst du selbst, erst zu einem Satz, dann zu Zahlen. Im Material steht: „Jede Person darf drei Bücher für vier Wochen ausleihen.“
+          Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat für die Zeitung einen Entwurf zur Theater-AG abgegeben.
+          Sein einziges Material ist der Zettel unten. Schreib Ben zu jedem seiner vier Sätze, ob er bleiben darf und warum.
+          Schreib danach die Sätze auf, die in die Zeitung kommen.
+        material:
+          - type: text
+            text: |
+              *Der Zettel:* „Die Theater-AG probt freitags in der Aula. Im Juni spielt sie ein neues Stück.“
 
-          Jemand schreibt: „Drei Bücher sind viel zu wenig.“ Schreib daraus einen Satz, der in den Artikel darf.
-
-          Schreib dann zwei Sätze zu dieser Umfrage mit 28 Befragten: Tomaten 14, Erdbeeren 9, Möhren 3, Kräuter 2.
+              *Bens Entwurf:* 1. „Die Theater-AG führt im Juni ein neues Stück auf.“ 2. „Sie probt dienstags in der Aula.“
+              3. „Das wird bestimmt ein Riesenerfolg.“ 4. „Zwölf Kinder spielen mit.“
         points:
-          - { text: "Mein Satz sagt nur, was im Material steht.", source: /material/herkunft/#regel }
-          - { text: "Kein Wort lobt, tadelt oder rät.", source: /material/herkunft/#regel }
-          - { text: "Meine Zahlenwörter passen zu den Zahlen der Umfrage.", source: /material/herkunft/#regel }
-          - { text: "Ich habe mit eigenen Worten formuliert, nicht abgeschrieben.", source: /material/herkunft/#regel }
+          - text: "Satz 1 darf bleiben: Juni und neues Stück stehen auf dem Zettel."
+            source: /material/herkunft/#regel
+          - text: "Satz 2 widerspricht dem Zettel: Geprobt wird freitags, nicht dienstags."
+            source: /material/herkunft/#regel
+          - text: "Satz 3 ist eine Wertung: Niemand weiß, ob es ein Erfolg wird, und „Riesenerfolg“ lobt."
+            source: /material/herkunft/#regel
+          - text: "Satz 4 steht nicht drin: Über die Zahl der Kinder sagt der Zettel nichts, auch wenn sie stimmen könnte."
+            source: /material/herkunft/#regel
         solution: |
-          Zur Umfrage zum Beispiel: „Die Hälfte der 28 Befragten nannte Tomaten. 9 Befragte nannten Erdbeeren.“
+          An Ben: „Satz 1 bleibt, das steht so auf dem Zettel. Satz 2 ist falsch, geprobt wird freitags. Satz 3 ist deine
+          Meinung. Satz 4 steht nirgends, frag bei der AG nach.“
 
-          Zum ersten Satz zum Beispiel: „In der Bücherei kann man bis zu drei Bücher vier Wochen lang behalten.“ Die Zahlen stimmen, die
-          Wertung „viel zu wenig“ ist weg.
+          Für die Zeitung: „Die Theater-AG spielt im Juni ein neues Stück. Sie übt freitags in der Aula.“

@@ -12,6 +12,10 @@ scope: |
 blocks:
   - type: text
     text: |
+      Du hast Briefe geschrieben und Bilder beschrieben. Jetzt informierst du andere aus Material, das sie nicht sehen. Was
+      du dafür schon kannst, steht hier.
+  - type: text
+    text: |
       Drei Dinge kennst du schon. Du brauchst sie für den informierenden Text.
   - type: table
     caption: Was du für dieses Kapitel mitbringst
