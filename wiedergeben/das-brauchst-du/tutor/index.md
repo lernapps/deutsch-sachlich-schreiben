@@ -45,6 +45,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Die indirekte Rede mit dem Konjunktiv I kurz wiederholt.
 
+Dein Material kommt ab jetzt auch aus Gesprächen: Jemand sagt etwas, und du erzählst es weiter, etwa in der
+Klassenzeitung.
+
 **Indirekte Rede** kennst du schon: Du kannst wörtliche Rede mit dem Konjunktiv I in indirekte Rede umwandeln.
 Hier musst du diese Formen vor allem wiedererkennen.
 

@@ -43,6 +43,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du trennst, was zu sehen ist, von dem, was du dir denkst, und kennzeichnest die Wirkung.
 
+Du kannst ein Bild ordnen. Beim Beschreiben mischt sich aber schnell ein, was du dir dazu denkst: „Die Männer sind
+müde.“ Deine Zuhörerin kann nicht prüfen, ob das im Bild steht oder nur in deinem Kopf. Gerade wenn sie das Bild nicht
+sehen kann, muss sie beides unterscheiden können.
+
 ### Kannst du darauf zeigen?
 
 Bild: Ausschnitt: Drei Männer mit langen Spießen, von hinten, gehen mit vielen Hunden durch den Schnee. Links sitzen und stehen Menschen an einem Feuer. Bildunterschrift: Ausschnitt aus „Die Jäger im Schnee“, unten links.
@@ -51,18 +55,17 @@ Bild: Ausschnitt: Drei Männer mit langen Spießen, von hinten, gehen mit vielen
 
 ### Gesehen, gedeutet, Wirkung
 
-Drei Arten von Sätzen:
-- Art | So klingt sie | Wann?
-- Gesehen | „Ein Mann trägt einen Spieß.“ | im Hauptteil
-- Gedeutet | „Der Mann ist wohl müde.“ | nur gekennzeichnet
-- Wirkung | „Auf mich wirkt das Bild still, weil …“ | am Schluss
+„Drei Männer gehen durch den Schnee“ kannst du zeigen. „Sie sind erschöpft“ und „die Jagd lief schlecht“ kannst du
+nicht zeigen: Du hast sie dir aus dem Gesehenen erschlossen, und jemand anderes könnte etwas anderes erschließen. In
+den Hauptteil gehört darum nur das Gesehene. Willst du eine Deutung trotzdem sagen, kennzeichnest du sie: „Der Mann ist
+**wohl** müde.“
 
-- **Wirkung**: Der Eindruck, den ein Bild auf dich macht. Du sagst, dass es dein Eindruck ist, und zeigst, woran er liegt.
+- **Wirkung**: Der Eindruck, den ein Bild auf dich macht.
 
-**Merke: Typischer Fehler**
+Auch die Wirkung ist dein Eindruck, aber ein wichtiger: Sie sagt, was das Bild mit dir macht. Sie steht am Schluss,
+ist als deine markiert („auf mich wirkt“) und hat einen Grund, den man im Bild findet: „Auf mich wirkt das Bild kalt, weil überall Schnee liegt und der Himmel graugrün ist.“
 
-„Die Jäger sind müde.“ Müde kann man nicht sehen. Besser: „Auf mich wirken die Männer müde, weil sie
-leicht vorgebeugt durch den Schnee gehen.“
+**Merke:** Frag bei jedem Satz: Kann ich darauf zeigen? Wenn nicht, sag, dass du es so siehst, und warum.
 
 Zur Checkliste der Sachlichkeit kommt die zweite Frage dazu.
 
@@ -80,7 +83,8 @@ Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von h
 
 ### Jetzt du
 
-Deine Klasse kennt dieses Bild nicht. Beschreibe es so, dass sie es sich vorstellen kann.
+Ein Museum bietet Führungen für blinde Besucherinnen und Besucher an. Sie hören deine Beschreibung und machen
+sich daraus ihr eigenes Bild.
 
 - Aufgabe `wanderer-beschreiben` (unten)
 
@@ -145,8 +149,7 @@ Deine Klasse kennt dieses Bild nicht. Beschreibe es so, dass sie es sich vorstel
   - Nr. 37: Gesehen oder gedeutet? Ordne die Sätze zu „Die Jäger im Schnee“. Das sehe ich · Das deute ich - Es ist bitterkalt. - Die Jäger sind müde. - Auf den Dächern liegt Schnee. - Ein Vogel mit langem Schwanz fliegt über dem Tal. - Die Jäger sind enttäuscht über die Jagd. - Hunde laufen neben den Männern durch den Schnee. → Lösung: - Es ist bitterkalt. → Das deute ich - Die Jäger sind müde. → Das deute ich - Auf den Dächern liegt Schnee. → Das sehe ich - Ein Vogel mit langem Schwanz fliegt über dem Tal. → Das sehe ich - Die Jäger sind enttäuscht über die Jagd. → Das deute ich - Hunde laufen neben den Männern durch den Schnee. → Das sehe ich
   - Nr. 38: Gesehen oder gedeutet? Ordne die Sätze zu „Die Jäger im Schnee“. Das sehe ich · Das deute ich - Der Himmel ist graugrün. - Es ist bitterkalt. - Die Männer freuen sich auf zu Hause. - Links brennt vor dem Haus ein Feuer. - Die Jäger sind enttäuscht über die Jagd. - Auf den Dächern liegt Schnee. → Lösung: - Der Himmel ist graugrün. → Das sehe ich - Es ist bitterkalt. → Das deute ich - Die Männer freuen sich auf zu Hause. → Das deute ich - Links brennt vor dem Haus ein Feuer. → Das sehe ich - Die Jäger sind enttäuscht über die Jagd. → Das deute ich - Auf den Dächern liegt Schnee. → Das sehe ich
   - Nr. 39: Gesehen oder gedeutet? Ordne die Sätze zu „Die Jäger im Schnee“. Das sehe ich · Das deute ich - Die Jäger sind müde. - Links brennt vor dem Haus ein Feuer. - Auf den Dächern liegt Schnee. - Hunde laufen neben den Männern durch den Schnee. - Ein Vogel mit langem Schwanz fliegt über dem Tal. - Die Männer freuen sich auf zu Hause. → Lösung: - Die Jäger sind müde. → Das deute ich - Links brennt vor dem Haus ein Feuer. → Das sehe ich - Auf den Dächern liegt Schnee. → Das sehe ich - Hunde laufen neben den Männern durch den Schnee. → Das sehe ich - Ein Vogel mit langem Schwanz fliegt über dem Tal. → Das sehe ich - Die Männer freuen sich auf zu Hause. → Das deute ich
-  - Nr. 40: Gesehen oder gedeutet? Ordne die Sätze zu „Die Jäger im Schnee“. Das sehe ich · Das deute ich - Auf den Dächern liegt Schnee. - Der Himmel ist graugrün. - Die Männer freuen sich auf zu Hause. - Hunde laufen neben den Männern durch den Schnee. - Die Jäger sind müde. - Links brennt vor dem Haus ein Feuer. → Lösung: - Auf den Dächern liegt Schnee. → Das sehe ich - Der Himmel ist graugrün. → Das sehe ich - Die Männer freuen sich auf zu Hause. → Das deute ich - Hunde laufen neben den Männern durch den Schnee. → Das sehe ich - Die Jäger sind müde. → Das deute ich - Links brennt vor dem Haus ein Feuer. → Das sehe ich
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wirkung-satz
 
@@ -213,15 +216,15 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe wanderer-beschreiben
 
-- Aufgabe: Schreib eine Bildbeschreibung mit acht bis zwölf Sätzen zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817). Prüf sie danach mit den beiden Fragen der Checkliste.
+- Aufgabe: Schreib für die Führung eine Beschreibung mit acht bis zwölf Sätzen zu „Wanderer über dem Nebelmeer“. Die Zuhörer sollen wissen, was wo ist, und selbst unterscheiden können, was zu sehen ist und was du dir dazu denkst. Prüf danach mit den beiden Fragen der Checkliste.
 - Material:
   - Bild: Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel. Bildunterschrift: Caspar David Friedrich: „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand, 94,8 cm hoch und 74,8 cm breit, Hamburger Kunsthalle. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg)
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich nenne zuerst Titel, Künstler und Jahr und sage, was man auf einen Blick sieht. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
-  - P2 (Inhalt) Ich gehe geordnet von vorn nach hinten, und links und rechts zählen von mir aus. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
-  - P3 (Inhalt) Im Hauptteil steht nur, was zu sehen ist. Quelle: [/bild/sehen-und-wirkung/#regel](../../../bild/sehen-und-wirkung/#regel)
-  - P4 (Inhalt) Die Wirkung steht am Schluss, als mein Eindruck gekennzeichnet und begründet. Quelle: [/bild/sehen-und-wirkung/#regel](../../../bild/sehen-und-wirkung/#regel)
-- Musterantwort: Zum Beispiel: „Das Ölgemälde ‚Wanderer über dem Nebelmeer‘ malte Caspar David Friedrich um 1817. Es zeigt einen Mann, der von einem Felsen aus über eine Landschaft im Nebel blickt. Im Vordergrund sieht man dunkle Felsen. Darauf steht in der Mitte der Mann, von hinten gesehen. Er trägt einen dunkelgrünen Mantel und stützt sich rechts auf einen Stock. Sein Haar ist rötlich blond. Im Mittelgrund ragen links und rechts Felsen aus dem Nebel, auf den rechten wachsen Bäume. Im Hintergrund erheben sich links ein hoher Berg und rechts ein Felsblock. Unten ist das Bild dunkel, oben hell und bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur eine weite, menschenleere Landschaft im Nebel liegt.“
+  - P1 (Inhalt) Am Anfang stehen Titel, Friedrich, um 1817 und der Mann, der von hinten über eine Landschaft im Nebel blickt. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
+  - P2 (Inhalt) Ich sage, wo der Mann steht (Mitte, auf dunklen Felsen), und dass Berg und Felsblock hinten links und rechts sind. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+  - P3 (Inhalt) Im Hauptteil steht nichts wie „er ist einsam“ oder „er denkt nach“, denn sein Gesicht sieht man nicht. Quelle: [/bild/sehen-und-wirkung/#regel](../../../bild/sehen-und-wirkung/#regel)
+  - P4 (Inhalt) Am Schluss steht „auf mich wirkt“ mit einem Grund aus dem Bild, etwa dem weiten Nebel oder dem Rücken des Mannes. Quelle: [/bild/sehen-und-wirkung/#regel](../../../bild/sehen-und-wirkung/#regel)
+- Musterantwort: „Das Ölgemälde ‚Wanderer über dem Nebelmeer‘ malte Caspar David Friedrich um 1817. Es zeigt einen Mann, der von einem Felsen aus über eine Landschaft im Nebel blickt. Im Vordergrund sieht man dunkle Felsen. Darauf steht in der Mitte der Mann, von hinten gesehen. Er trägt einen dunkelgrünen Mantel und stützt sich rechts auf einen Stock. Sein Haar ist rötlich blond. Im Mittelgrund ragen links und rechts Felsen aus dem Nebel, auf den rechten wachsen Bäume. Im Hintergrund erheben sich links ein hoher Berg und rechts ein Felsblock. Unten ist das Bild dunkel, oben hell und bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur eine menschenleere Landschaft im Nebel liegt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#wanderer-beschreiben](../?via=tutor#wanderer-beschreiben)

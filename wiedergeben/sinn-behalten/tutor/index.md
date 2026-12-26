@@ -43,6 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du gibst eine Aussage mit eigenen Worten wieder, ohne ihren Sinn zu verändern.
 
+Bisher kam dein Material aus Zetteln. Oft kommt es aus einem Gespräch: Du erzählst weiter, was jemand gesagt hat. Schnell
+wird dabei aus „meistens“ ein „immer“, und die Person hat nun etwas gesagt, das sie nie gesagt hat.
+
 ### Gleich oder anders?
 
 Du erzählst in der Klasse weiter, was Ben aus der Theater-AG gesagt hat: „Wir proben meistens mittwochs in der
@@ -52,25 +55,16 @@ Aula.“
 
 ### Sinn behalten
 
-- **Paraphrase**: Eine **Paraphrase** gibt eine Aussage mit eigenen Worten wieder und verändert den Sinn nicht.
+Ben hat „meistens“ gesagt. „In der Regel“ heißt dasselbe, „jede Woche“ oder „ab und zu“ nicht, und „darf nur“ erfindet
+sogar ein Verbot. Andere Wörter und ein anderer Satzbau sind erwünscht. Der Sinn darf sich aber nicht verschieben.
 
-Daran kippt der Sinn leicht:
-- Frage | Nicht dasselbe
-- Wie oft? Wie viele? | oft und immer, viele und alle
-- Wie sicher? | vielleicht und bestimmt, muss und kann
-- Nicht oder nur? | nur sonntags und auch sonntags
+- **Paraphrase**: Eine Paraphrase gibt eine Aussage mit eigenen Worten wieder und verändert den Sinn nicht.
 
-**Beispiel: Die Probe von Ben**
+Besonders leicht kippt der Sinn bei kleinen Wörtern: **wie oft und wie viele** (oft und immer, viele und alle), **wie
+sicher** (vielleicht und bestimmt), **nicht oder nur** (nur sonntags und auch sonntags). Und ein einzelnes Wort
+auszutauschen reicht nicht. Lies, deck den Text zu, sag den Inhalt selbst und schreib ihn auf.
 
-**Gut:** „Ben sagt, dass seine AG in der Regel mittwochs in der Aula übt.“ Die Wörter und der Satzbau sind
-anders, der Sinn ist gleich.
-
-**Nicht gut:** „Ben sagt, dass seine AG immer mittwochs in der Aula übt.“ Aus „meistens“ wird „immer“.
-
-**Merke: Typischer Fehler**
-
-Ein einziges Wort tauschen und den Rest abschreiben. Sag den Inhalt lieber selbst: Lies, deck zu, sprich,
-schreib.
+**Merke:** Neue Wörter, gleiche Menge, gleiche Häufigkeit, gleiche Sicherheit.
 
 ### Sinn prüfen
 
@@ -145,8 +139,7 @@ schreib.
   - Nr. 39: Oben steht, was jemand gesagt hat, nach dem Pfeil eine neue Fassung. Behält sie den Sinn? gleicher Sinn · anderer Sinn - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. - „Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen. - „Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren. - „Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen. - „Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest. → Lösung: - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. → gleicher Sinn - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. → gleicher Sinn - „Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen. → anderer Sinn - „Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren. → gleicher Sinn - „Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen. → anderer Sinn - „Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest. → anderer Sinn
   - Nr. 40: Oben steht, was jemand gesagt hat, nach dem Pfeil eine neue Fassung. Behält sie den Sinn? gleicher Sinn · anderer Sinn - „Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest. - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. - „Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen. - „Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren. - „Das Bad ist nur am Sonntag offen.“ → Das Bad ist auch am Sonntag offen. - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. → Lösung: - „Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest. → anderer Sinn - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. → gleicher Sinn - „Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen. → anderer Sinn - „Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren. → gleicher Sinn - „Das Bad ist nur am Sonntag offen.“ → Das Bad ist auch am Sonntag offen. → anderer Sinn - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. → gleicher Sinn
   - Nr. 41: Oben steht, was jemand gesagt hat, nach dem Pfeil eine neue Fassung. Behält sie den Sinn? gleicher Sinn · anderer Sinn - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. - „Ich übe fast jeden Tag.“ → Er übt beinahe täglich. - „Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen. - „Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen. - „Das Bad ist nur am Sonntag offen.“ → Das Bad ist auch am Sonntag offen. → Lösung: - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. → gleicher Sinn - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. → gleicher Sinn - „Ich übe fast jeden Tag.“ → Er übt beinahe täglich. → gleicher Sinn - „Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen. → anderer Sinn - „Der Film hat mir wenig gefallen.“ → Ihm hat der Film gut gefallen. → anderer Sinn - „Das Bad ist nur am Sonntag offen.“ → Das Bad ist auch am Sonntag offen. → anderer Sinn
-  - Nr. 42: Oben steht, was jemand gesagt hat, nach dem Pfeil eine neue Fassung. Behält sie den Sinn? gleicher Sinn · anderer Sinn - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. - „Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren. - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. - „Ich übe fast jeden Tag.“ → Er übt beinahe täglich. - „Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest. - „Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen. → Lösung: - „Der Zug fährt heute nicht.“ → Heute fällt der Zug aus. → gleicher Sinn - „Beim Radausflug muss jeder einen Helm tragen.“ → Ohne Helm darf beim Radausflug niemand mitfahren. → gleicher Sinn - „Kinder zahlen keinen Eintritt.“ → Für Kinder ist der Eintritt frei. → gleicher Sinn - „Ich übe fast jeden Tag.“ → Er übt beinahe täglich. → gleicher Sinn - „Vielleicht komme ich zum Fest.“ → Sie kommt zum Fest. → anderer Sinn - „Die Aufgabe war schwer, aber lösbar.“ → Die Aufgabe konnte keiner lösen. → anderer Sinn
-- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe veraendernde-woerter
 
@@ -176,12 +169,15 @@ schreib.
 
 ### Aufgabe selbst-umschreiben
 
-- Aufgabe: Jetzt du. Jana sagt: „Ich finde den Schulhof zu klein, aber die neue Sitzecke gefällt mir.“ Gib das für eine Freundin in einem oder zwei Sätzen mit eigenen Worten wieder.
+- Aufgabe: Sam hat das Gespräch mit der Trainerin verpasst und will wissen, was sie gesagt hat. Ein Freund hat Sam schon eine Nachricht geschickt. Prüf sie und schreib Sam eine richtige Fassung in drei Sätzen.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beide Teile sind drin: Der Hof ist ihr zu klein, die Sitzecke gefällt ihr. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
-  - P2 (Inhalt) Ich habe Wörter und Satzbau verändert, nicht abgeschrieben. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
-  - P3 (Inhalt) Ich habe nichts dazugetan und nichts weggelassen. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
-- Musterantwort: Zum Beispiel: „Jana sagt, dass ihr der Pausenhof nicht groß genug ist. Die neu eingerichtete Ecke zum Sitzen mag sie aber.“
+  - P1 (Inhalt) Ich sage, dass die Gruppe meistens draußen trainiert, nicht immer. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
+  - P2 (Inhalt) Die Halle kommt nur bei starkem Regen vor, nicht bei jedem Regen. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
+  - P3 (Inhalt) Das Turnier im Sommer ist unsicher: „vielleicht“ bleibt erhalten. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
+  - P4 (Inhalt) Ich habe eigene Wörter benutzt und nichts hinzugefügt, etwa kein Datum für das Turnier. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
+- Musterantwort: „Die Trainerin sagt, dass die Gruppe in der Regel im Freien übt. Nur wenn es kräftig regnet, wechselt ihr in die Halle. Ob im Sommer ein Turnier stattfindet, steht noch nicht fest.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#selbst-umschreiben](../?via=tutor#selbst-umschreiben)

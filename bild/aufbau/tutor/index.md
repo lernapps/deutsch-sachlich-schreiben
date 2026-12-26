@@ -43,33 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du baust eine Bildbeschreibung auf, von den Angaben über die Bereiche zur Wirkung.
 
+Du kannst sagen, wo etwas ist. Wer aber zwanzig richtige Ortsangaben durcheinander hört, hat noch kein Bild im Kopf.
+Wenn du einem Freund ein Gemälde am Telefon beschreibst, braucht er zuerst das Ganze und dann die Teile.
+
 ### Womit fängst du an?
 
 Bild: Winterlandschaft. Links vorn gehen drei Männer mit langen Spießen, von hinten gesehen, mit vielen Hunden durch den Schnee, zwischen hohen kahlen Bäumen. Ganz links ein Haus mit einem Wirtshausschild, davor Menschen an einem Feuer. Rechts unten liegt ein Tal mit zwei zugefrorenen Teichen, auf denen kleine Menschen laufen und spielen, dazu Häuser und eine Kirche. Hinten rechts ragen spitze Berge auf. Der Himmel ist graugrün. Bildunterschrift: Pieter Bruegel der Ältere: „Die Jäger im Schnee“, 1565. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg)
 
 - Aufgabe `erster-satz` (unten)
 
-### Fünf Schritte
+### Vom Ganzen zum Teil
+
+Ein Ziegelhaus oder die Hunde sind richtig, aber als Anfang nutzlos: Niemand weiß, ob gerade eine Stadt, ein Wald oder
+eine Schneelandschaft gemeint ist. Darum kommt zuerst die **Angabe**, welches Bild es ist, zum Beispiel: „‚Die Jäger
+im Schnee‘ ist ein Ölgemälde auf Holz von Pieter Bruegel dem Älteren aus dem Jahr 1565. Es ist 117 cm hoch und 162 cm
+breit und hängt im Kunsthistorischen Museum in Wien.“
 
 - **Gesamteindruck**: Ein oder zwei Sätze über das, was man auf den ersten Blick sieht.
 
-In dieser Reihenfolge:
-- Schritt | Was hinein gehört
-- 1. Angaben | Titel, Künstler, Jahr, Art des Bildes, wenn du sie kennst
-- 2. Gesamteindruck | Was sieht man auf einen Blick?
-- 3. Bereiche | Vordergrund, Mittelgrund, Hintergrund, mit links und rechts
-- 4. Farben | Welche herrschen vor, welche fallen auf?
-- 5. Wirkung | Wie wirkt das Bild, und woran liegt das?
+Danach erst gehst du in die Einzelheiten, **Bereich für Bereich** von vorn nach hinten, mit links und rechts. So kann
+sich dein Zuhörer das Bild Schritt für Schritt aufbauen, statt zwischen Hund, Berg und Jäger zu springen. Dann nennst
+du die **Farben**. Ganz am Schluss steht die **Wirkung**, denn sie beruht auf allem davor.
 
-**Beispiel: Die Angaben zu unserem Bild**
-
-„Die Jäger im Schnee“ ist ein Ölgemälde auf Holz von Pieter Bruegel dem Älteren aus dem Jahr 1565. Es ist
-117 cm hoch und 162 cm breit und hängt im Kunsthistorischen Museum in Wien.
-
-**Merke: Typischer Fehler**
-
-Du springst im Bild hin und her: erst ein Hund, dann ein Berg, dann wieder ein Jäger. Niemand kann sich
-so ein Bild vorstellen.
+**Merke:** Erst welches Bild, dann der Blick aufs Ganze, dann die Teile, zuletzt Farben und Wirkung.
 
 ### Ordnen und auswählen
 
@@ -136,8 +132,7 @@ Und nun die Bereiche. In welcher Ebene ist das?
   - Nr. 25: Ordne die Sätze zu einer Beschreibung von „Die Jäger im Schnee“. - Ganz hinten rechts ragen spitze Berge auf. - Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. - „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. - Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. - Auf mich wirkt das Bild dadurch kalt und still. - Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. - In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. → Lösung: 1. „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. 2. Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. 3. Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. 4. Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. 5. Ganz hinten rechts ragen spitze Berge auf. 6. In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. 7. Auf mich wirkt das Bild dadurch kalt und still.
   - Nr. 26: Ordne die Sätze zu einer Beschreibung von „Die Jäger im Schnee“. - Ganz hinten rechts ragen spitze Berge auf. - Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. - Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. - Auf mich wirkt das Bild dadurch kalt und still. - „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. - Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. - In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. → Lösung: 1. „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. 2. Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. 3. Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. 4. Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. 5. Ganz hinten rechts ragen spitze Berge auf. 6. In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. 7. Auf mich wirkt das Bild dadurch kalt und still.
   - Nr. 27: Ordne die Sätze zu einer Beschreibung von „Die Jäger im Schnee“. - Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. - Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. - Ganz hinten rechts ragen spitze Berge auf. - Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. - In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. - Auf mich wirkt das Bild dadurch kalt und still. - „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. → Lösung: 1. „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. 2. Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. 3. Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. 4. Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. 5. Ganz hinten rechts ragen spitze Berge auf. 6. In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. 7. Auf mich wirkt das Bild dadurch kalt und still.
-  - Nr. 28: Ordne die Sätze zu einer Beschreibung von „Die Jäger im Schnee“. - In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. - Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. - „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. - Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. - Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. - Auf mich wirkt das Bild dadurch kalt und still. - Ganz hinten rechts ragen spitze Berge auf. → Lösung: 1. „Die Jäger im Schnee“ ist ein Ölgemälde von Pieter Bruegel dem Älteren aus dem Jahr 1565. 2. Es zeigt auf den ersten Blick eine verschneite Landschaft mit einem Tal. 3. Im Vordergrund links gehen drei Männer mit Hunden durch den Schnee. 4. Dahinter, im Mittelgrund, laufen viele Menschen auf zugefrorenen Teichen. 5. Ganz hinten rechts ragen spitze Berge auf. 6. In allen drei Bereichen herrschen Weiß, Graugrün und dunkles Braun vor. 7. Auf mich wirkt das Bild dadurch kalt und still.
-- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bereiche-sortieren
 
@@ -193,14 +188,16 @@ Und nun die Bereiche. In welcher Ebene ist das?
 
 ### Aufgabe anfang-selbst
 
-- Aufgabe: Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen.
+- Aufgabe: Ein Museum baut einen Audioguide, den Besucher am Telefon hören. Tim hat einen Anfang zu einem Bild geschrieben, und das Museum findet: So versteht es niemand. Lies das Schild und Tims Entwurf, schau dir das Bild an und schreib den Anfang neu, mit Angaben und Gesamteindruck in zwei bis drei Sätzen. Sag Tim dann in einem Satz, was du geändert hast.
 - Material:
+
   - Bild: Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel. Bildunterschrift: Caspar David Friedrich: „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand, 94,8 cm hoch und 74,8 cm breit, Hamburger Kunsthalle. [Bild groß ansehen](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg)
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich nenne Künstler, Titel, Jahr und Art des Bildes. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
-  - P2 (Inhalt) Danach sage ich, was man auf den ersten Blick sieht, noch ohne Einzelheiten. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
-  - P3 (Inhalt) Ich bewerte nicht. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
-- Musterantwort: Zum Beispiel: „‚Wanderer über dem Nebelmeer‘ ist ein Ölgemälde von Caspar David Friedrich aus der Zeit um 1817. Es zeigt einen Mann, der von einem Felsen auf eine weite Landschaft im Nebel blickt.“
+  - P1 (Inhalt) Mein Anfang nennt „Wanderer über dem Nebelmeer“, Caspar David Friedrich, um 1817 und Ölgemälde. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
+  - P2 (Inhalt) Der Gesamteindruck sagt, dass ein Mann von hinten auf Felsen steht und über eine Landschaft im Nebel blickt. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
+  - P3 (Inhalt) Stock und linker Berg stehen nicht am Anfang, weil sie Einzelheiten sind, die erst bei den Bereichen kommen. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
+  - P4 (Inhalt) „Cool“ kommt nicht vor, weil es Tims Meinung ist und über das Bild nichts sagt. Quelle: [/bild/aufbau/#regel](../../../bild/aufbau/#regel)
+- Musterantwort: „‚Wanderer über dem Nebelmeer‘ ist ein Ölgemälde von Caspar David Friedrich aus der Zeit um 1817. Es zeigt einen Mann, der, von hinten gesehen, auf dunklen Felsen steht und über eine Landschaft im Nebel blickt.“ An Tim: „Ich habe vorn gesagt, welches Bild es ist und was man auf einen Blick sieht, und Stock und Berg für später aufgehoben.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#anfang-selbst](../?via=tutor#anfang-selbst)

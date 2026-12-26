@@ -43,7 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kernaussagen wiedergeben, Handlung erschließen und indirekte Rede kurz wiederholt.
 
-Drei Dinge kennst du schon. Du brauchst sie für die Inhaltsangabe.
+Du hast Material, Bilder und Gespräche wiedergegeben. Jetzt gibst du eine ganze Geschichte wieder, für jemanden, der sie
+nicht kennt. Dafür bringst du schon drei Dinge mit.
 
 Was du für dieses Kapitel mitbringst:
 - Das kannst du | So geht es kurz

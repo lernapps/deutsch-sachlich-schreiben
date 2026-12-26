@@ -43,6 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du zeigst deinen Lesern, dass eine Aussage nicht von dir stammt.
 
+Du kannst eine Aussage mit eigenen Worten sagen. Deine Leser sehen aber nicht, ob das deine Meinung ist oder die eines
+anderen. Steht im Bericht „Die Regel ist unfair“, denken alle: Das findest du.
+
 ### Meine Meinung oder ihre?
 
 Du schreibst einen Bericht für die Klasse. Die Klassensprecherin hat dir gesagt, dass sie die neue Pausenregel
@@ -50,10 +53,10 @@ unfair findet. Du selbst hast keine Meinung dazu.
 
 - Aufgabe `wessen-meinung` (unten)
 
-### Drei Zeichen
+### Zeichen für fremde Rede
 
-Deine Leser verwechseln sonst fremde Aussagen mit deinen eigenen. Deshalb bekommt jede fremde Aussage ein
-**Zeichen**. Am besten nennst du dabei, von wem sie stammt.
+„Nach Ansicht der Sprecherin“ gilt für den ganzen Satz. In den anderen Sätzen steht „unfair“ so da, als behauptest du es
+selbst. Deshalb bekommt jede fremde Aussage ein **Zeichen**, am besten mit dem Namen.
 
 - **Redeeinleitungssatz**: Ein **Redeeinleitungssatz** sagt, wer spricht, zum Beispiel „Die Trainerin sagt“ oder „Er erklärt“.
 
@@ -63,13 +66,12 @@ So zeigst du fremde Rede:
 - „laut“, „nach Angaben“, „zufolge“ | Laut der Trainerin fällt das Training aus.
 - Konjunktiv I | Die Trainerin ist nicht da. Sie sei krank.
 
-Zeichen lassen sich verbinden: „Die Trainerin sagt, sie sei krank.“ Indirekte Rede steht **ohne Anführungszeichen**. Vor dem Nebensatz steht ein Komma. Im laufenden Bericht zeigt
-auch der Konjunktiv I allein: „Die Halle sei gesperrt.“
+Die Zeichen lassen sich verbinden: „Die Trainerin sagt, sie sei krank.“ Indirekte Rede steht **ohne
+Anführungszeichen**, vor dem Nebensatz steht ein Komma. Und jeder Satz braucht sein eigenes Zeichen: „Die Trainerin
+sagt, sie sei krank. Das Training fällt aus.“ Der zweite Satz klingt wie deine Behauptung. Besser: „Das Training
+**falle** aus.“
 
-**Merke: Typischer Fehler**
-
-Nach einem gekennzeichneten Satz geht es ohne Zeichen weiter: „Die Trainerin sagt, sie sei krank. Das
-Training fällt aus.“ Der zweite Satz klingt wie deine Behauptung.
+**Merke:** Bei jedem Satz muss erkennbar sein, wer das sagt.
 
 ### Zeichen finden, Fassungen prüfen
 
@@ -131,8 +133,7 @@ Jetzt prüfst du beides: Stimmt der Sinn, und sieht man, dass jemand anderes spr
   - Nr. 24: Jemand schreibt auf, was die Trainerin gesagt hat. Woran erkennt man das im Satz? Redeeinleitungssatz · „laut“ und Ähnliches · nur Konjunktiv I · kein Zeichen - Nach Angaben der Trainerin ist die Halle frei. - Das Training beginnt um vier. - Die Trainerin meint, das Team spielt gut zusammen. - Das Spielfeld sei auch gestrichen worden. - Der Trainerin zufolge gewinnt das Team häufig. - Außerdem komme die neue Halle im Herbst. → Lösung: - Nach Angaben der Trainerin ist die Halle frei. → „laut“ und Ähnliches - Das Training beginnt um vier. → kein Zeichen - Die Trainerin meint, das Team spielt gut zusammen. → Redeeinleitungssatz - Das Spielfeld sei auch gestrichen worden. → nur Konjunktiv I - Der Trainerin zufolge gewinnt das Team häufig. → „laut“ und Ähnliches - Außerdem komme die neue Halle im Herbst. → nur Konjunktiv I
   - Nr. 25: Jemand schreibt auf, was die Trainerin gesagt hat. Woran erkennt man das im Satz? Redeeinleitungssatz · „laut“ und Ähnliches · nur Konjunktiv I · kein Zeichen - Das Spielfeld sei auch gestrichen worden. - Die Trainerin meint, das Team spielt gut zusammen. - Nach Angaben der Trainerin ist die Halle frei. - Die Trainerin sagt, dass das Training um vier beginnt. - Die neue Halle ist viel besser. - Laut der Trainerin beginnt das Training um vier. → Lösung: - Das Spielfeld sei auch gestrichen worden. → nur Konjunktiv I - Die Trainerin meint, das Team spielt gut zusammen. → Redeeinleitungssatz - Nach Angaben der Trainerin ist die Halle frei. → „laut“ und Ähnliches - Die Trainerin sagt, dass das Training um vier beginnt. → Redeeinleitungssatz - Die neue Halle ist viel besser. → kein Zeichen - Laut der Trainerin beginnt das Training um vier. → „laut“ und Ähnliches
   - Nr. 26: Jemand schreibt auf, was die Trainerin gesagt hat. Woran erkennt man das im Satz? Redeeinleitungssatz · „laut“ und Ähnliches · nur Konjunktiv I · kein Zeichen - Außerdem komme die neue Halle im Herbst. - Nach Angaben der Trainerin ist die Halle frei. - Die neue Halle ist viel besser. - Die Trainerin meint, das Team spielt gut zusammen. - Laut der Trainerin beginnt das Training um vier. - Das Training beginnt um vier. → Lösung: - Außerdem komme die neue Halle im Herbst. → nur Konjunktiv I - Nach Angaben der Trainerin ist die Halle frei. → „laut“ und Ähnliches - Die neue Halle ist viel besser. → kein Zeichen - Die Trainerin meint, das Team spielt gut zusammen. → Redeeinleitungssatz - Laut der Trainerin beginnt das Training um vier. → „laut“ und Ähnliches - Das Training beginnt um vier. → kein Zeichen
-  - Nr. 27: Jemand schreibt auf, was die Trainerin gesagt hat. Woran erkennt man das im Satz? Redeeinleitungssatz · „laut“ und Ähnliches · nur Konjunktiv I · kein Zeichen - Das Spielfeld sei auch gestrichen worden. - Laut der Trainerin beginnt das Training um vier. - Nach Angaben der Trainerin ist die Halle frei. - Außerdem komme die neue Halle im Herbst. - Die Trainerin meint, das Team spielt gut zusammen. - Das Training beginnt um vier. → Lösung: - Das Spielfeld sei auch gestrichen worden. → nur Konjunktiv I - Laut der Trainerin beginnt das Training um vier. → „laut“ und Ähnliches - Nach Angaben der Trainerin ist die Halle frei. → „laut“ und Ähnliches - Außerdem komme die neue Halle im Herbst. → nur Konjunktiv I - Die Trainerin meint, das Team spielt gut zusammen. → Redeeinleitungssatz - Das Training beginnt um vier. → kein Zeichen
-- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fassungen-pruefen
 
@@ -181,20 +182,22 @@ Jetzt prüfst du beides: Stimmt der Sinn, und sieht man, dass jemand anderes spr
   - ✗ Die Räder stehen, wie jeder sieht, dem Hausmeister im Weg. – Das behauptest du selbst als Tatsache.
   - ✗ Die Räder stehen im Weg, das sieht auch der Hausmeister. – Zuerst behauptest du es selbst, „auch“ bestätigt es nur.
   - ✓ Der Hausmeister beklagt, die Räder stünden im Weg. – „Beklagt“ leitet ein, „stünden“ zeigt fremde Rede.
-  - ✗ Die Räder stehen dem Hausmeister schon wieder im Weg. – Kein Zeichen: Du sagst es als deine Beobachtung.
-- Lösung: Der Hausmeister beklagt, die Räder stünden im Weg.
+  - ✓ Laut dem Hausmeister stehen die Räder im Weg. – „Laut dem Hausmeister“ nennt, von wem die Aussage stammt.
+- Lösung: Der Hausmeister beklagt, die Räder stünden im Weg.; Laut dem Hausmeister stehen die Räder im Weg.
 - Erklärung: Die Quelle muss so im Satz stehen, dass klar ist: Das ist ihre Aussage.
 - Link: [../?via=tutor#urheber-erkennbar](../?via=tutor#urheber-erkennbar)
 
 ### Aufgabe zwei-fassungen
 
-- Aufgabe: Jetzt du. Herr Sommer sagt: „Die Leseecke ist nachmittags oft voll.“ Schreib zwei Fassungen, in denen man erkennt, dass das von Herrn Sommer kommt: eine mit „laut“ und eine mit Redeeinleitungssatz.
+- Aufgabe: Für die Schülerzeitung sollst du nur berichten, was Herr Sommer gesagt hat. Tom hat schon einen Entwurf geschrieben, und die Redaktion merkt: Man weiß nicht, was von wem ist. Schreib Toms Entwurf neu.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In beiden Fassungen steht, dass die Aussage von Herrn Sommer stammt. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
-  - P2 (Inhalt) Die eine nutzt „laut“, die andere einen Redeeinleitungssatz. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
-  - P3 (Inhalt) „Oft“ und „nachmittags“ bleiben im Sinn erhalten. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
-  - P4 (Inhalt) Keine Anführungszeichen, und vor dem Nebensatz steht ein Komma. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
-- Musterantwort: Zum Beispiel: „Laut Herrn Sommer ist in der Leseecke am Nachmittag häufig kein Platz frei.“ und „Herr Sommer erzählt, dass in der Leseecke nachmittags oft viele Leute sitzen.“
+  - P1 (Inhalt) „Die Leseecke ist nachmittags oft voll“ bekommt ein Zeichen, etwa „laut Herrn Sommer“. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
+  - P2 (Inhalt) Der Wunsch nach einer zweiten Ecke ist als seine Meinung erkennbar, nicht als Tatsache. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
+  - P3 (Inhalt) Den Satz mit dem Geld streiche ich, weil Herr Sommer das nicht gesagt hat. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
+  - P4 (Inhalt) Es bleibt nachmittags und oft (nicht immer), und ich setze keine Anführungszeichen. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
+- Musterantwort: „Laut Herrn Sommer sind in der Leseecke am Nachmittag häufig alle Plätze besetzt. Er findet, dass eine zweite Ecke nötig sei.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zwei-fassungen](../?via=tutor#zwei-fassungen)

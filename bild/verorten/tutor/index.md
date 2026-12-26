@@ -43,32 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du sagst genau, wo etwas im Bild ist, mit drei Ebenen und links, Mitte, rechts.
 
-### Rechts ist nicht immer rechts
+In der E-Mail hast du für jemanden geschrieben, der dich nicht sieht. Bei einem Bild ist es noch schwieriger: Deine
+Leser sehen auch das Bild nicht. Schickst du einer kranken Freundin eine Beschreibung der Tafelzeichnung, muss sie
+allein aus deinen Worten wissen, wo was ist.
 
-Du beschreibst deiner Klasse ein Bild, das sie nicht sieht. Alle sollen es nachzeichnen können. Dafür müssen sie
-wissen, **wo** etwas ist.
+### Rechts ist nicht immer rechts
 
 Bild: Eine Figur sieht dich an. In ihrer rechten Hand hält sie die Schnur eines roten Ballons. Bildunterschrift: Die Figur sieht dich an und hält den Ballon in ihrer rechten Hand.
 
 - Aufgabe `ballon-seite` (unten)
 
-### Drei Ebenen, drei Seiten
+### Wo ist es? Ebene und Seite
 
-Ein Bild hat **Tiefe**. Was unten und groß ist, wirkt nah. Was weiter oben und kleiner ist, wirkt fern.
+Der Ballon ist in der rechten Hand der Figur, aber du siehst ihn links. Wer nachzeichnet, zeichnet, was **du** siehst.
+Deshalb zählen links, Mitte und rechts in einer Bildbeschreibung immer **von dir aus**, auch wenn eine Figur dich
+ansieht.
 
 - **Bildebenen**: **Vordergrund:** ganz nah, meist unten. **Mittelgrund:** dahinter. **Hintergrund:** weit weg, meist oben.
 
+Die Seite allein reicht nicht, denn links ist viel Platz, unten und oben. Deshalb nennst du auch die Ebene. Du erkennst
+sie daran, dass Nahes meist unten und groß ist, Fernes weiter oben und kleiner. „Irgendwo ist eine Bank“ hilft
+niemandem, „im Vordergrund links steht eine Bank“ lässt sich zeichnen.
+
 Bild: Ein Bild, geteilt in neun Felder: unten Vordergrund, in der Mitte Mittelgrund, oben Hintergrund, jeweils links, Mitte und rechts. Du siehst von unten auf das Bild. Bildunterschrift: So teilst du ein Bild in Gedanken ein. Links und rechts sind deine Seiten.
 
-**Beispiel: Genau oder ungefähr?**
-
-Genau: „Im Vordergrund links steht eine Bank.“
-
-Ungenau: „Irgendwo ist eine Bank.“ Deine Klasse weiß nicht, wohin sie die Bank zeichnen soll.
-
-**Merke: Typischer Fehler**
-
-Du versetzt dich in eine Figur und schreibst „rechts“, obwohl du es links siehst.
+**Merke:** Zu jedem Ding sagst du Ebene und Seite, beide so, wie du sie siehst.
 
 ### Verorten
 
@@ -152,8 +151,7 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
   - Nr. 38: Stimmen die Sätze zu dieser Zeichnung? - Hier ist das Zelt: Spalte 3 von links, Reihe 3 von oben. - Hier ist der Ball: Spalte 2 von links, Reihe 1 von oben. - Hier ist die Bank: Spalte 1 von links, Reihe 2 von oben. - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. 1. Im Hintergrund in der Mitte liegt ein Ball. 2. Im Vordergrund links steht ein Zelt. 3. Im Hintergrund in der Mitte steht ein Baum. 4. Im Mittelgrund links steht eine Bank. → Lösung: 1. stimmt 2. stimmt nicht 3. stimmt nicht 4. stimmt
   - Nr. 39: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 2 von links, Reihe 2 von oben. 1. Im Mittelgrund rechts liegt ein Ball. 2. Im Hintergrund in der Mitte steht ein Haus. 3. Im Mittelgrund rechts sitzt ein Hund. 4. Im Mittelgrund in der Mitte steht ein Zelt. → Lösung: 1. stimmt nicht 2. stimmt 3. stimmt 4. stimmt
   - Nr. 40: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist der Hund: Spalte 2 von links, Reihe 1 von oben. - Hier ist das Zelt: Spalte 3 von links, Reihe 1 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 2 von oben. - Hier ist der Schneemann: Spalte 2 von links, Reihe 3 von oben. 1. Im Vordergrund rechts liegt ein Ball. 2. Im Mittelgrund links steht ein Haus. 3. Im Mittelgrund in der Mitte sitzt ein Hund. 4. Im Hintergrund rechts steht ein Zelt. → Lösung: 1. stimmt 2. stimmt 3. stimmt nicht 4. stimmt
-  - Nr. 41: Stimmen die Sätze zu dieser Zeichnung? - Hier ist der Schneemann: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Hund: Spalte 1 von links, Reihe 3 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. 1. Im Vordergrund rechts liegt ein Ball. 2. Im Mittelgrund in der Mitte steht ein Haus. 3. Im Mittelgrund links steht ein Schneemann. 4. Im Vordergrund links sitzt ein Hund. → Lösung: 1. stimmt 2. stimmt nicht 3. stimmt nicht 4. stimmt
-- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe dinge-verorten
 
@@ -204,8 +202,7 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
   - Nr. 38: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist das Zelt: Spalte 3 von links, Reihe 3 von oben. - Hier ist der Ball: Spalte 2 von links, Reihe 1 von oben. - Hier ist die Bank: Spalte 1 von links, Reihe 2 von oben. - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. - der Hund - der Ball - das Zelt → Lösung: - Im Mittelgrund rechts sitzt ein Hund. - Im Hintergrund in der Mitte liegt ein Ball. - Im Vordergrund rechts steht ein Zelt.
   - Nr. 39: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist der Baum: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 1 von oben. - Hier ist der Hund: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 2 von links, Reihe 2 von oben. - der Baum - der Hund - der Ball → Lösung: - Im Vordergrund in der Mitte steht ein Baum. - Im Mittelgrund rechts sitzt ein Hund. - Im Vordergrund rechts liegt ein Ball.
   - Nr. 40: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist der Hund: Spalte 2 von links, Reihe 1 von oben. - Hier ist das Zelt: Spalte 3 von links, Reihe 1 von oben. - Hier ist das Haus: Spalte 1 von links, Reihe 2 von oben. - Hier ist der Schneemann: Spalte 2 von links, Reihe 3 von oben. - das Zelt - der Schneemann - der Hund → Lösung: - Im Hintergrund rechts steht ein Zelt. - Im Vordergrund in der Mitte steht ein Schneemann. - Im Hintergrund in der Mitte sitzt ein Hund.
-  - Nr. 41: Wähle zu jedem Ding die Ebene und die Seite. - Hier ist der Schneemann: Spalte 3 von links, Reihe 2 von oben. - Hier ist der Hund: Spalte 1 von links, Reihe 3 von oben. - Hier ist der Ball: Spalte 3 von links, Reihe 3 von oben. - Hier ist das Haus: Spalte 2 von links, Reihe 3 von oben. - Hier ist das Zelt: Spalte 1 von links, Reihe 1 von oben. - das Zelt - der Hund - das Haus → Lösung: - Im Hintergrund links steht ein Zelt. - Im Vordergrund links sitzt ein Hund. - Im Vordergrund in der Mitte steht ein Haus.
-- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe jaeger-verortet
 
@@ -215,7 +212,7 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
   - ✓ Im Vordergrund links laufen viele Hunde durch den Schnee. – Die Hunde sind unten links, nah und groß.
   - ✓ Rechts oben im Hintergrund ragen spitze Berge auf. – Die Berge sind weit weg, oben rechts.
   - ✓ Die zugefrorenen Teiche liegen rechts von den Männern. – Von dir aus gesehen ist das Eis auf der rechten Seite.
-  - ✗ Die spitzen Berge stehen im Vordergrund. – Die Berge sind fern. Nah sind die Männer und die Hunde.
+  - ✗ Am rechten Bildrand steht das Haus mit dem Schild. – Das Haus mit dem Schild steht am linken Rand. Zeig mit dem Finger darauf.
 - Lösung: Im Vordergrund links laufen viele Hunde durch den Schnee.; Rechts oben im Hintergrund ragen spitze Berge auf.; Die zugefrorenen Teiche liegen rechts von den Männern.
 - Erklärung: Eine gute Angabe nennt Ebene und Seite, beide vom Betrachter aus.
 - Link: [../?via=tutor#jaeger-verortet](../?via=tutor#jaeger-verortet)
@@ -248,11 +245,15 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
 
 ### Aufgabe zwei-sachen-verorten
 
-- Aufgabe: Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: das Haus mit dem Schild und die Kirche.
+- Aufgabe: Mia ist krank. Die Zeichnung unten hing an der Tafel, und sie soll sie nachzeichnen. Du kannst ihr nur eine Nachricht schreiben. Beschreibe die Zeichnung in vier bis sechs Sätzen so, dass bei ihr alles an die richtige Stelle kommt.
+- Material:
+  - Bild: Eine Figur in der Mitte sieht dich an. Sie hält eine orange Laterne in der Hand, die auf der linken Bildseite ist. Vorn links steht eine Bank, vorn rechts ein Hund. Hinten links ist die Sonne, hinten rechts ein Baum. Bildunterschrift: Die Zeichnung an der Tafel.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jeder Satz nennt Ebene und Seite. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
-  - P2 (Inhalt) Links und rechts zählen von mir aus. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
-- Musterantwort: Zum Beispiel: „Links im Vordergrund steht ein Haus mit einem Schild. Rechts im Mittelgrund liegt eine Kirche.“
+  - P1 (Inhalt) Sonne und Baum stehen im Hintergrund: die Sonne links, der Baum rechts. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+  - P2 (Inhalt) Bank und Hund stehen im Vordergrund: die Bank links, der Hund rechts. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+  - P3 (Inhalt) Die Figur steht in der Mitte des Bildes, zwischen Bank und Hund. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+  - P4 (Inhalt) Die Laterne hängt an der Hand, die ich im Bild links sehe. Schreibe ich „ihre rechte Hand“, sage ich dazu, dass sie mich ansieht. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+- Musterantwort: „Hallo Mia, die Zeichnung zeigt eine Figur in der Mitte, die uns ansieht. Sie hält eine orange Laterne in der Hand, die wir links sehen. Vorn links steht eine Bank, vorn rechts steht ein Hund. Hinten links scheint die Sonne, hinten rechts steht ein Baum.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zwei-sachen-verorten](../?via=tutor#zwei-sachen-verorten)
