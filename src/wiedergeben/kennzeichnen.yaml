@@ -143,9 +143,9 @@ blocks:
           - text: "Der Hausmeister beklagt, die Räder stünden im Weg."
             correct: true
             info: "„Beklagt“ leitet ein, „stünden“ zeigt fremde Rede."
-          - text: "Die Räder stehen dem Hausmeister schon wieder im Weg."
-            correct: false
-            info: "Kein Zeichen: Du sagst es als deine Beobachtung."
+          - text: "Laut dem Hausmeister stehen die Räder im Weg."
+            correct: true
+            info: "„Laut dem Hausmeister“ nennt, von wem die Aussage stammt."
         explanation: "Die Quelle muss so im Satz stehen, dass klar ist: Das ist ihre Aussage."
       - type: open-task
         id: zwei-fassungen
@@ -166,7 +166,7 @@ blocks:
             source: /wiedergeben/kennzeichnen/#regel
           - text: "Den Satz mit dem Geld streiche ich, weil Herr Sommer das nicht gesagt hat."
             source: /wiedergeben/kennzeichnen/#regel
-          - text: "„Nachmittags“ und „oft“ bleiben, und ich setze keine Anführungszeichen."
+          - text: "Es bleibt nachmittags und oft (nicht immer), und ich setze keine Anführungszeichen."
             source: /wiedergeben/sinn-behalten/#regel
         solution: |
           „Laut Herrn Sommer sind in der Leseecke am Nachmittag häufig alle Plätze besetzt. Er findet, dass eine zweite Ecke nötig

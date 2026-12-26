@@ -71,22 +71,22 @@
   karten:
     - {
         id: zus,
-        text: "… um Zusammenhalt.",
+        text: "… um Zusammenhalt in der Familie.",
         fach: thema,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
     - {
         id: niederlage,
-        text: "… um Diebstahl am Schulkiosk.",
+        text: "… um eine Geldbörse, die plötzlich fehlt.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
     - {
         id: streit,
-        text: "… um Streit um den Fensterplatz.",
+        text: "… um einen Streit, wer am Fenster sitzen darf.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
-        grenzfall: "Ein Streit um einen Platz ist ein einzelnes Ereignis. Erst „Streit und Versöhnung“ beschreibt, worum es im Ganzen geht.",
+        grenzfall: "Ein Streit um einen Sitzplatz ist ein einzelnes Ereignis. Erst „Streit und Versöhnung“ beschreibt, worum es im Ganzen geht.",
       }
     - {
         id: versoehnung,
@@ -102,7 +102,7 @@
       }
     - {
         id: zettel,
-        text: "… um Klingeln an der Haustür.",
+        text: "… um ein Klingeln mitten in der Nacht.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }
@@ -114,7 +114,7 @@
       }
     - {
         id: zaun,
-        text: "… um Flucht unter dem Gartenzaun.",
+        text: "… um einen Hund, der wegläuft.",
         fach: ereignis,
         hinweis: "Beschreibt das den ganzen Text oder etwas, das einmal passiert?",
       }

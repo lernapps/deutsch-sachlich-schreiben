@@ -17,7 +17,7 @@
         text: "In Johann Peter Hebels Erzählung „Der kluge Richter“ aus dem Jahr 1811 geht es um ein verlorenes Tuch.",
       }
     - { frage: praesens, satz: 3, text: "Ein ehrlicher Mann fand das Tuch und brachte es zurück." }
-    - { frage: praesens, satz: 4, text: "Leider lügt der gierige Reiche, dass Geld fehle.", offen: [material] }
+    - { frage: praesens, satz: 4, text: "Leider behauptet der gierige Reiche, dass Geld fehle.", offen: [material] }
     - { frage: praesens, satz: 5, text: "Der Richter sagt: „Das Geld gehört nicht dir!“", offen: [material] }
 - id: schluessel-zusammenfassung
   auftrag: "Jemand hat die Erzählung „Der zweite Schlüssel“ zusammengefasst."

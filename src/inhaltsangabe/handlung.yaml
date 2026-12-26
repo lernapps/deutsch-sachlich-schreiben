@@ -39,7 +39,7 @@ blocks:
               passages:
                 - es waren eigentlich 800 Taler in dem Tuch eingenähet. Ich finde aber nur noch 700 Taler
             - task: "Markiere im Urteil die Begründung: Warum kann das gefundene Geld nicht das des Reichen sein?"
-              category: Entscheidung
+              category: Begründung
               passages:
                 - so kann auch das Geld des Letztern nicht das nämliche sein, auf welches der Erstere ein Recht hat
         examples:
@@ -101,6 +101,9 @@ blocks:
           - text: "Der Finder bringt das Geld dem Besitzer."
             correct: true
             info: "Ohne die Rückgabe gäbe es weder Lohn noch Streit."
+          - text: "Das Geld war in ein Tuch eingenäht."
+            correct: false
+            info: "Wie das Geld verpackt war, ändert am Verlauf des Streits nichts."
           - text: "Der Finder hat einen heitern Blick."
             correct: false
             info: "Eine Einzelheit über sein Aussehen, die nichts voranbringt."
@@ -151,9 +154,9 @@ blocks:
             source: /inhaltsangabe/handlung/#regel
           - text: "Emil ersetzt die Klingel und erklärt, dass es ein Versehen war, dann vertragen sie sich."
             source: /inhaltsangabe/handlung/#regel
-          - text: "Abendessen, Uhrzeit, Äpfel auf der Mauer und wörtliche Sätze fehlen oder sind nicht nötig."
+          - text: "Abendessen, Uhrzeit, Äpfel und wörtliche Sätze kommen bei mir nicht vor."
             source: /inhaltsangabe/handlung/#regel
         solution: |
           „Pia findet ihr Rad umgeworfen und darauf eine Entschuldigung von Emil mit der Bitte um ein Treffen. Sie glaubt, er habe
-          das absichtlich getan, geht aber hin. Emil hat eine neue Klingel besorgt und erklärt, dass es ein Versehen war. Daraufhin
+          das absichtlich getan, geht aber hin. Emil hat eine neue Klingel besorgt und erklärt, es sei ein Versehen gewesen. Daraufhin
           versöhnen sich die beiden.“

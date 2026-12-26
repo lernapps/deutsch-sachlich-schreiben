@@ -47,7 +47,7 @@ blocks:
         explanation: "Die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“."
       - type: text
         text: |
-          Auch die Zeichen gehören zur Form, denn sie zeigen, wo ein Satz wirklich endet: Nach der Anrede steht ein **Komma**,
+          Auch für die Zeichen gibt es feste Regeln: Nach der Anrede steht ein **Komma**,
           und du schreibst **klein** weiter, außer bei Nomen und Namen („Sehr geehrter Herr Kaya, / ich möchte …“). Betreff und
           Grußformel stehen frei in einer Zeile und bekommen **keinen Punkt**. **Sie, Ihnen, Ihr** schreibst du groß, wenn du die
           Person damit ansprichst.
@@ -160,7 +160,7 @@ blocks:
           - text: "Die Dusche ist total hinüber, bitte sofort reparieren!"
             correct: false
             info: "„Total hinüber“ ist Umgangssprache, „sofort“ mit Ausrufezeichen ein Befehl."
-          - text: "Seit drei Wochen ist die Dusche in der Sporthalle defekt."
+          - text: "Seit mehreren Wochen ist die Dusche in der Sporthalle defekt."
             correct: true
             info: "Der Satz nennt, was kaputt ist, wo und seit wann, ohne Ärger."
           - text: "Mit der Dusche in der Halle stimmt irgendwie etwas nicht."
@@ -171,7 +171,7 @@ blocks:
         id: umschreiben
         task: |
           Der Fußballplatz am Ahornweg ist abgesperrt. Dein Freund Jo will dem Platzwart, Herrn Kaya, diesen Entwurf schicken. Er
-          bittet dich, ihn vorher zu lesen. Am Tor hängt ein Aushang. Schreib Jo eine bessere Fassung.
+          bittet dich, ihn vorher zu lesen. Am Tor hängt ein Aushang. Schreib Jo eine bessere Fassung mit Betreff.
         material:
           - type: text
             text: |
@@ -191,6 +191,8 @@ blocks:
           - text: "Nach der Anrede steht ein Komma und es geht klein weiter; nach dem Gruß steht kein Punkt."
             source: /brief/ton-und-form/#regel
         solution: |
+          **Betreff:** Gesperrter Platz am Ahornweg
+
           Sehr geehrter Herr Kaya,
 
           der Aushang sagt, dass der Platz bis zum 20. März gesperrt ist, weil der Rasen neu gesät wurde. Wir treffen uns

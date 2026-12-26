@@ -182,8 +182,8 @@ blocks:
             source: /inhaltsangabe/maengel/#regel
           - text: "Satz 3 steht neu im Präsens und in indirekter Rede, ohne „total sauer“."
             source: /inhaltsangabe/maengel/#regel
-          - text: "In Satz 5 streiche ich „Zum Glück“, weil das meine Wertung ist."
+          - text: "In Satz 5 fehlt „Zum Glück“, weil das meine Wertung ist, und „war“ steht jetzt im Präsens."
             source: /inhaltsangabe/maengel/#regel
         solution: |
           1: „In der Erzählung ‚Der Zettel am Fahrrad‘ von Nora Falk aus dem Jahr 2020 geht es um Versöhnung.“ 2 und 4 bleiben.
-          3: „Pia vermutet, Emil habe das mit Absicht getan.“ 5: „Es stellt sich heraus, dass es ein Versehen war.“
+          3: „Pia vermutet, Emil habe das mit Absicht getan.“ 5: „Es stellt sich heraus, dass alles ein Versehen ist.“

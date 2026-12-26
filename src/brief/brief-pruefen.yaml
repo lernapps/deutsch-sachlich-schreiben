@@ -27,44 +27,10 @@ blocks:
           - text: In B steht das Wort Training weiter hinten im Satz.
             correct: false
             info: "Wo das Wort steht, ändert nichts daran, ob jemand bittet oder befiehlt."
-          - text: A hat keine Grußformel und wirkt deshalb unfertig.
+          - text: A nennt keinen Namen und wirkt deshalb unpersönlich.
             correct: false
-            info: "Beide Mails haben eine Grußformel."
+            info: "Auch B nennt keinen Namen im Satz. Daran liegt der Unterschied nicht."
         explanation: "Richtige Form reicht nicht. Auch der Ton muss zum Gegenüber passen."
-  - type: section
-    id: plan
-    title: Plane deinen Weg
-    blocks:
-      - type: text
-        text: Bevor du schreibst, ordnest du die Schritte den Stationen zu. Tipp eine Karte an, dann eine Station.
-      - type: vue-component
-        id: fahrplan-brief
-        component: Schreibfahrplan
-        props:
-          schreibformen: { data: schreibformen-brief }
-          anzahl: 5
-          texte:
-            aufgabe: "An welche Station gehört jede Karte?"
-            anlass: Anlass
-            adressat: Adressat
-            schreibform: Schreibform
-            stationen:
-              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
-              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
-            vorrat: Schritte
-            station: "Station {nr}, {name}, Karten: {n}"
-            leer: hier ablegen
-            gelegt: "„{karte}“ liegt an Station {ziel}"
-            zurueck: "„{karte}“ liegt wieder unten"
-            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
-            unbeantwortet: Leg jede Karte an eine Station.
-        examples:
-          accepted:
-            - { "seed": 1, "answer": { "leser": 1, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
-          rejected:
-            - { "seed": 1, "answer": { "leser": 2, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
   - type: section
     id: regel
     title: "Die erste Frage vor dem Abschicken"
@@ -128,6 +94,40 @@ blocks:
             correct: true
             info: "„Echt mega“ und „was geht“ sind Umgangssprache."
         explanation: "Vorwürfe und Umgangssprache passen nicht zu einer Bitte an eine fremde Person."
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: Bevor du schreibst, ordnest du die Schritte den Stationen zu. Tipp eine Karte an, dann eine Station.
+      - type: vue-component
+        id: fahrplan-brief
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-brief }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "leser": 1, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "leser": 2, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
   - type: section
     id: schreiben
     title: Jetzt du

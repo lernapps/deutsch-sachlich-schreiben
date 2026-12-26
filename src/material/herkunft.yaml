@@ -43,6 +43,9 @@ blocks:
     id: regel
     title: "Woher weiß ich das?"
     blocks:
+      - type: definition
+        term: "Wertung"
+        explanation: "Eine Wertung lobt, tadelt oder rät, zum Beispiel mit „schön“, „leider“ oder „sollte“. Auch „nur“ und „ganze“ werten: Sie sagen, dass jemand etwas wenig oder viel findet."
       - type: text
         text: |
           Auf dem Zettel stehen Aula, Freitag, Juni und ein neues Stück. Der richtige Satz sagt nur das, mit anderen Worten. Die
@@ -51,9 +54,6 @@ blocks:
 
           Es gibt vier Antworten. Stelle die Fragen in dieser Reihenfolge, denn sie überschneiden sich: Ein Satz kann loben und
           zugleich nirgends stehen.
-      - type: definition
-        term: "Wertung"
-        explanation: "Eine Wertung lobt, tadelt oder rät, zum Beispiel mit „schön“, „leider“ oder „sollte“."
       - type: text
         text: |
           1. **Lobt, tadelt oder rät er?** Dann ist er eine **Wertung** und bleibt draußen, auch wenn der Rest stimmt.
@@ -101,7 +101,7 @@ blocks:
             falschSteht: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Such im Material nach dem, was der Satz sagt. Vielleicht steht es dort mit anderen Worten."
             falschWiderspricht: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Lies {ort} und vergleiche Wort für Wort: Tag, Zahl, Ort, Personen."
             falschFehlt: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kannst du auf eine Stelle zeigen, die das sagt? Oder weißt du es von woanders?"
-            falschWertung: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kann man das nachprüfen? Achte auf Wörter, die loben, tadeln oder raten."
+            falschWertung: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kann man das nachprüfen? Achte auf Wörter, die loben, tadeln oder raten, auch auf kleine wie „nur“ oder „ganze“."
             falschZeile: "Satz {n}: Die Herkunft stimmt, die Zeile nicht. Such die Zeile, die genau das sagt."
             falschDiagramm: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Lies die Zahlen bei {balken} und vergleiche sie mit dem Satz."
             haeufigsteS: "Am häufigsten wurde „{a}“ genannt."
@@ -188,9 +188,9 @@ blocks:
           - text: "Seit März essen die Kinder gesünder."
             correct: false
             info: "Verkauft ist noch nicht gegessen, und über Gesundheit steht nichts da."
-          - text: "Am Kiosk gibt es seit dem Frühjahr auch Obst."
+          - text: "Am Kiosk gibt es seit März zusätzlich Obst."
             correct: true
-            info: "März liegt im Frühjahr. Der Satz sagt dasselbe mit anderen Worten."
+            info: "„Zusätzlich“ sagt dasselbe wie „auch“, nur mit anderen Worten."
           - text: "Der Kiosk verkauft seit März nur noch Obst."
             correct: false
             info: "„Auch“ heißt: zusätzlich. „Nur noch“ widerspricht dem Material."
@@ -238,28 +238,32 @@ blocks:
         id: umschreiben
         task: |
           Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat einen Entwurf über die Schulband abgegeben. Sein
-          einziges Material ist der Zettel unten. Schreib Ben zu jedem seiner fünf Sätze, ob er bleiben darf und warum.
-          Schreib danach die Sätze auf, die in die Zeitung kommen.
+          einziges Material sind der Zettel und die Umfrage unten. Schreib Ben zu jedem seiner sechs Sätze, ob er bleiben darf
+          und warum. Schreib danach die Sätze auf, die in die Zeitung kommen, und verbessere, was sich retten lässt.
         material:
           - type: text
             text: |
               *Der Zettel:* „Die Schulband übt donnerstags im Musikraum. Am 3. Juli spielt sie beim Schulfest.“
 
+              *Umfrage, 40 Befragte:* Welche Lieder soll die Band spielen? Aus Filmen 18, Rock 12, Pop 10.
+
               *Bens Entwurf:* 1. „Die Schulband tritt am 3. Juli beim Schulfest auf.“ 2. „Sie probt dienstags.“ 3. „Zum Glück
-              darf sie im Musikraum üben.“ 4. „Fünf Kinder spielen mit.“ 5. „Der Auftritt wird großartig.“
+              darf sie im Musikraum üben.“ 4. „Fünf Kinder spielen mit.“ 5. „Der Auftritt wird großartig.“ 6. „Die meisten
+              wünschen sich Lieder aus Filmen.“
         points:
           - text: "Satz 1 darf bleiben: Auftritt, 3. Juli und Schulfest stehen auf dem Zettel."
             source: /material/herkunft/#regel
           - text: "Satz 2 widerspricht dem Zettel: Geprobt wird donnerstags, nicht dienstags."
             source: /material/herkunft/#regel
-          - text: "Satz 3 ist eine Wertung („zum Glück“), obwohl der Raum stimmt: Er darf so nicht bleiben."
+          - text: "Satz 3 („zum Glück“) und Satz 5 („großartig“) werten, auch wenn der Raum stimmt."
             source: /material/herkunft/#regel
-          - text: "Satz 4 steht nicht drin: Über die Zahl der Kinder sagt der Zettel nichts."
+          - text: "Satz 4 steht nicht drin: Über die Zahl der Kinder in der Band sagt das Material nichts."
             source: /material/herkunft/#regel
-          - text: "Satz 5 ist eine Wertung: Niemand kann vorher wissen, dass es großartig wird."
+          - text: "Satz 6 ist falsch: 18 von 40 sind weniger als die Hälfte, also „am häufigsten“ statt „die meisten“."
             source: /material/herkunft/#regel
         solution: |
-          An Ben: „Satz 1 bleibt. Satz 2 ist falsch, geprobt wird donnerstags. In Satz 3 streiche ich ‚zum Glück‘, der Raum
-          stimmt. Satz 4 steht nirgends, frag bei der Band nach. Satz 5 ist deine Meinung.“
+          An Ben: „Satz 1 bleibt. Satz 2 ist falsch, geprobt wird donnerstags. In Satz 3 streiche ich ‚zum Glück‘. Satz 4 steht
+          nirgends, frag bei der Band nach. Satz 5 ist deine Meinung. In Satz 6 sind es nicht die meisten.“
 
-          Für die Zeitung: „Die Schulband tritt am 3. Juli beim Schulfest auf. Sie übt donnerstags im Musikraum.“
+          Für die Zeitung: „Die Schulband tritt am 3. Juli beim Schulfest auf. Sie übt donnerstags im Musikraum. Bei einer
+          Umfrage unter 40 Befragten wurden Lieder aus Filmen am häufigsten gewünscht.“

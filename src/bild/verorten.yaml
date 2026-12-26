@@ -154,9 +154,9 @@ blocks:
           - text: "Die zugefrorenen Teiche liegen rechts von den Männern."
             correct: true
             info: "Von dir aus gesehen ist das Eis auf der rechten Seite."
-          - text: "Die spitzen Berge stehen im Vordergrund."
+          - text: "Am rechten Bildrand steht das Haus mit dem Schild."
             correct: false
-            info: "Die Berge sind fern. Nah sind die Männer und die Hunde."
+            info: "Das Haus mit dem Schild steht am linken Rand. Zeig mit dem Finger darauf."
         explanation: "Eine gute Angabe nennt Ebene und Seite, beide vom Betrachter aus."
       - type: single-choice
         id: mittelgrund-rechts
@@ -215,7 +215,7 @@ blocks:
             source: /bild/verorten/#regel
           - text: "Bank und Hund stehen im Vordergrund: die Bank links, der Hund rechts."
             source: /bild/verorten/#regel
-          - text: "Die Figur steht in der Mitte, zwischen Vorder- und Hintergrund."
+          - text: "Die Figur steht in der Mitte des Bildes, zwischen Bank und Hund."
             source: /bild/verorten/#regel
           - text: "Die Laterne hängt an der Hand, die ich im Bild links sehe. Schreibe ich „ihre rechte Hand“, sage ich dazu, dass sie mich ansieht."
             source: /bild/verorten/#regel

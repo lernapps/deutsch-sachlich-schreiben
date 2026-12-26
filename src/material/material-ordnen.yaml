@@ -18,7 +18,13 @@ blocks:
       - type: text
         text: |
           Du sollst neue fünfte Klassen über den Schulkiosk informieren. Dein Material sind drei Zettel: ein Aushang, eine
-          Mail der Klasse 9b und eine Notiz aus dem Sekretariat. Auf jedem steht ein bisschen von allem.
+          Mail der Klasse 9b und eine Notiz aus dem Sekretariat. 
+
+          **Aushang:** „Kiosk neben dem Eingang zur Aula. Montags bis donnerstags belegte Brötchen.“
+
+          **Mail der Klasse 9b:** „Wir verkaufen von Montag bis Donnerstag in der ersten großen Pause, seit März auch Obst. Ein Apfel kostet 30 Cent.“
+
+          **Notiz:** „Der Kiosk ist bei der Aula. Wer helfen will, meldet sich im Sekretariat.“
       - type: single-choice
         id: zettel-abschreiben
         text: Was passiert, wenn du die Zettel einfach nacheinander abschreibst?
@@ -102,7 +108,7 @@ blocks:
       - type: single-choice
         id: ueberschrift-waehlen
         text: |
-          Zu einem Abschnitt gehören: „zwei Bretter mit Spielen“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche
+          Zu einem Abschnitt gehören: „zwei Brettspiele“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche
           Zwischenüberschrift passt?
         options:
           - text: "Was man ausleihen kann"
@@ -114,7 +120,7 @@ blocks:
           - text: "Seit wann es die Ausleihe gibt"
             correct: false
             info: "Darüber steht in den drei Angaben nichts."
-          - text: "Bretter"
+          - text: "Brettspiele"
             correct: false
             info: "Das nennt nur eine Angabe, nicht alle drei."
         explanation: "Eine Zwischenüberschrift nennt das Gemeinsame aller Angaben darunter, ohne zu werten."

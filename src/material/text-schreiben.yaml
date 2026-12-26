@@ -32,42 +32,6 @@ blocks:
             info: "Über die 60 Befragten lässt sich sehr wohl etwas sagen."
         explanation: "Zahlenwörter müssen genau zu den Zahlen passen."
   - type: section
-    id: plan
-    title: Plane deinen Weg
-    blocks:
-      - type: text
-        text: |
-          Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Ordne die Schritte
-          für den informierenden Text den Stationen zu: Tipp eine Karte an, dann eine Station.
-      - type: vue-component
-        id: fahrplan-material
-        component: Schreibfahrplan
-        props:
-          schreibformen: { data: schreibformen-material }
-          anzahl: 5
-          texte:
-            aufgabe: "An welche Station gehört jede Karte?"
-            anlass: Anlass
-            adressat: Adressat
-            schreibform: Schreibform
-            stationen:
-              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
-              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
-            vorrat: Schritte
-            station: "Station {nr}, {name}, Karten: {n}"
-            leer: hier ablegen
-            gelegt: "„{karte}“ liegt an Station {ziel}"
-            zurueck: "„{karte}“ liegt wieder unten"
-            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
-            unbeantwortet: Leg jede Karte an eine Station.
-        examples:
-          accepted:
-            - { "seed": 1, "answer": { "leser": 1, "gruppen": 2, "ziel": 1, "haelfte": 4, "ueberschrift": 3 } }
-          rejected:
-            - { "seed": 1, "answer": { "leser": 2, "gruppen": 2, "ziel": 1, "haelfte": 4, "ueberschrift": 3 } }
-  - type: section
     id: regel
     title: "Die dritte Frage"
     blocks:
@@ -117,6 +81,42 @@ blocks:
             info: "Der Ort im Text ändert nichts daran, dass der Beleg fehlt."
         explanation: "Was nicht in der Vorlage steht, kommt nicht in den Text."
   - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: |
+          Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Ordne die Schritte
+          für den informierenden Text den Stationen zu: Tipp eine Karte an, dann eine Station.
+      - type: vue-component
+        id: fahrplan-material
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-material }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "leser": 1, "gruppen": 2, "ziel": 1, "haelfte": 4, "ueberschrift": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "leser": 2, "gruppen": 2, "ziel": 1, "haelfte": 4, "ueberschrift": 3 } }
+  - type: section
     id: schreiben
     title: Jetzt du
     blocks:
@@ -156,5 +156,7 @@ blocks:
           **Ausleihen und wünschen:** Bis zu drei Bücher dürft ihr mitnehmen und vier Wochen behalten. Fehlt euch ein Titel,
           tragt ihn an der Theke in das Wunschbuch ein.
 
-          **Lesen vor Ort:** Seit September gibt es zum Bleiben eine Ecke mit Sitzsäcken. Bei einer Umfrage unter 60 Befragten
+          **Lesen vor Ort:** Seit September gibt es zum Bleiben eine Ecke mit Sitzsäcken. 
+
+          **Was gern gelesen wird:** Bei einer Umfrage unter 60 Befragten
           wurden Krimis am häufigsten genannt (24-mal), danach Fantasy (21-mal).

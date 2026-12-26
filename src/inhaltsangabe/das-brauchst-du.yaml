@@ -14,9 +14,6 @@ blocks:
     text: |
       Du hast Material, Bilder und Gespräche wiedergegeben. Jetzt gibst du eine ganze Geschichte wieder, für jemanden, der sie
       nicht kennt. Dafür bringst du schon drei Dinge mit.
-  - type: text
-    text: |
-      Hier stehen sie noch einmal.
   - type: table
     caption: Was du für dieses Kapitel mitbringst
     header: ["Das kannst du", "So geht es kurz"]

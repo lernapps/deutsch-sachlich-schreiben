@@ -45,7 +45,7 @@ blocks:
             info: "Die Zeile spricht sie an. Das Anliegen steht nicht darin."
           - text: "„Fahrradständer fehlen“"
             correct: true
-            info: "Zwei bis fünf Wörter nennen das Thema, noch bevor sie die Nachricht liest."
+            info: "Wenige Wörter nennen das Thema, noch bevor sie die Nachricht liest."
           - text: "„Mit freundlichen Grüßen“"
             correct: false
             info: "So endet fast jede sachliche Nachricht. Über das Thema erfährt man nichts."
@@ -56,15 +56,14 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nachricht A und B wollen dasselbe. Aber bei B weiß Frau Winter schon nach einer Zeile, worum es geht, wer schreibt und
-          was sie tun soll. Das liegt nicht am schönen Klang, sondern an den **Teilen**: Jeder beantwortet eine Frage der Person,
+          Nachricht A und B wollen dasselbe. Aber bei B weiß Frau Winter schon nach der ersten Zeile, worum es geht, und am Ende auch, wer schreibt und was sie tun soll. Das liegt nicht am schönen Klang, sondern an den **Teilen**: Jeder beantwortet eine Frage der Person,
           die liest.
       - type: definition
         term: "Betreff"
-        explanation: "Eine kurze Zeile über der Anrede, die das Thema nennt. Sie ist kein ganzer Satz."
+        explanation: "Eine kurze Zeile über der Anrede, die das Thema in wenigen Wörtern nennt, ohne Punkt."
       - type: text
         text: |
-          Der **Betreff** sagt, worum es geht. „Hallo“ verrät darüber nichts. Die **Anrede** zeigt, dass Frau Winter gemeint ist.
+          Der **Betreff** sagt, worum es geht. Ein „hi“ verrät darüber nichts. Die **Anrede** zeigt, dass Frau Winter gemeint ist.
           Im **Text** steht, was du willst. Die **Grußformel** („Mit freundlichen Grüßen“) und dein **Name** beenden die
           Nachricht und zeigen, von wem sie kommt. Nach der Grußformel steht kein Punkt.
 
@@ -120,8 +119,8 @@ blocks:
           - { left: "Niemand weiß, ob „nächste Woche“ schon vorbei ist.", right: Datum }
           - { left: "Man muss alles lesen, um das Thema zu erfahren.", right: Betreff }
           - { left: "Der Brief beginnt, ohne jemanden anzusprechen.", right: Anrede }
-          - { left: "Der Brief endet mitten im Anliegen, ohne Abschied.", right: Grußformel }
-          - { left: "Auf dem Umschlag steht nicht, wer den Brief bekommt.", right: Empfänger }
+          - { left: "Nach dem Anliegen folgt sofort der Name, ohne Abschied.", right: Grußformel }
+          - { left: "Im Sekretariat weiß niemand, an wen der Brief weitergehen soll.", right: Empfänger }
         explanation: Jeder Teil beantwortet eine Frage der Person, die den Brief liest. Fehlt er, bleibt die Frage offen.
       - type: single-choice
         id: betreff-waehlen

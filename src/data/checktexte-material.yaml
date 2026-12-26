@@ -1,5 +1,5 @@
 - id: sporthalle
-  auftrag: "Ein Artikel für neue Kinder über die Kletterwand."
+  auftrag: "Ein Artikel für die Eltern über die Kletterwand."
   plan: "Material: neue Kletterwand in der Sporthalle, seit Oktober. Klettern nur mit Lehrkraft. Donnerstags in der 7. Stunde Kletter-AG. Höhe 5 Meter. Turnschuhe mitbringen."
   fragen: [ton, material]
   saetze:
