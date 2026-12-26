@@ -25,11 +25,22 @@ Jedes Kapitel beginnt mit der Recap-Seite `das-brauchst-du` für die Voraussetzu
 
 ## Content structure
 
-Jede Seite: Einstiegsaufgabe vor der Erklärung · Regel mit Beispiel und typischem Fehler · Übungen von leicht zu schwer,
-mindestens vier. Jedes Kapitel endet mit `open-task` (Prüfpunkte, Musterlösung). Abschnitts-ids meist `einstieg`,
-`regel`, `uebung`, `schreiben`; die Punkte der offenen Aufgaben verweisen darauf. Die Checkliste der Sachlichkeit
-wächst je Kapitel um eine Frage (`ChecklisteAnzeige`, `bisKapitel` = 1 bis 5). Die letzte Aufgabe der App prüft eine
-E-Mail an einen Verein mit allen fünf Fragen.
+Jede Inhaltsseite (Vorbild: Kapitel „Wandel“ in `lernapps/deutsch-sprache-und-wirkung`):
+
+1. erster Block `text`: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu die Seite da ist;
+2. `einstieg`: ein Fund oder Rätsel, an dem das Kind selbst etwas bemerkt (bei `brief-pruefen` und `text-schreiben`
+   eine Frage; bei `maengel` und `basissatz` ebenso);
+3. `regel`: eine zusammenhängende Erklärung im Fließtext, die genau den Fund erklärt, höchstens ein „Merke“;
+   Definitionskarte nur für ein neues Fachwort; keine Boxen „Beispiel“ oder „Typischer Fehler“, die dasselbe noch
+   einmal sagen (eine Tabelle oder Abbildung nur, wenn sie Neues zeigt);
+4. `uebung`: von leicht zu schwer, mindestens vier;
+5. offene Aufgabe: Lage mit Adressat und gedrucktem Material (`material`: `text` oder `figure`), mehr verlangt als
+   die Aufgaben davor (auswählen, unterscheiden, urteilen). 3 bis 5 Prüfpunkte nennen den **Inhalt**, der an diesem
+   Material drinstehen muss; die Musterlösung erfüllt genau diese Punkte.
+
+Abschnitts-ids meist `einstieg`, `regel`, `uebung`, `schreiben`; die Prüfpunkte verweisen darauf. Recap-Seiten beginnen
+mit Anschluss und Wozu. Die Checkliste der Sachlichkeit wächst je Kapitel um eine Frage (`ChecklisteAnzeige`,
+`bisKapitel` = 1 bis 5). Die letzte Aufgabe der App prüft eine E-Mail an einen Verein mit allen fünf Fragen.
 
 ## Terminology
 
@@ -49,12 +60,12 @@ erklären und als `definition` ins Glossar. Einfache Sprache.
   eigene Dateien (`checktexte-<kapitel>.yaml`, `sortieren-<kapitel>.yaml`, `ordnen-`, `schreibformen-`); dazu
   `material.yaml`, `bildraster.yaml`, `wiedergabe.yaml`, `werkkarten.yaml` (erfundene Werke). Eigene Komponenten:
   Materialpruefer, Bildraster, Wiedergabe, Basissatz; die übrigen sind unveränderte Kopien (Herkunft im Dateikopf).
-- Offene Aufgabe: `open-task` der Laufzeit.
+- Offene Aufgabe: `open-task` der Laufzeit. Erfundene Geschichten und Entwürfe als „ausgedacht“ kennzeichnen.
 - Absurde Sätze nur in generierten Übungen, etwa einer von sieben.
 
 ## Figures
 
-Eigene Zeichnungen als SVG (CC0). Gemälde nur gemeinfrei, Reproduktion an der Quelle als gemeinfrei gekennzeichnet,
+Eigene Zeichnungen als SVG (CC0), darunter `park.svg` (Figur, Bank, Hund, Sonne, Baum zum Verorten). Gemälde nur gemeinfrei, Reproduktion an der Quelle als gemeinfrei gekennzeichnet,
 Nachweis am Bild. Jede Figur hat `alt` und Bildunterschrift; die Figur einer Aufgabe verrät die Lösung nicht.
 
 ## Sources
@@ -80,4 +91,7 @@ sagt (jede Inhaltsseite bekommt mindestens eine Frage; die Recap-Seiten nicht), 
 - Ordnen-Aufgaben nur mit einer möglichen Folge: Jeder Satz knüpft erkennbar an den davor an.
 - Optionen gleich lang und gleich vollständig; kein Wort der Aufgabe verrät die Zuordnung.
 - Wörter in alten Texten vor dem Lesen erklären.
+- Prüfpunkte nie nur zur Form („nennt Ebene und Seite“), sondern was bei diesem Material stehen muss.
+- Die Vitest-Tests der Komponenten lesen die Seiten: Top-Level-Blöcke ohne `blocks` müssen sie aushalten. Vor lokalen
+  Checks `node_modules/.vite` löschen.
 - Zeichen in YAML-Flows (Komma in `{ text: … }`) nur in Anführungszeichen.
