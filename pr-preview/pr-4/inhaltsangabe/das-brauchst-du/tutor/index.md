@@ -46,8 +46,6 @@ Kernaussagen wiedergeben, Handlung erschließen und indirekte Rede kurz wiederho
 Du hast Material, Bilder und Gespräche wiedergegeben. Jetzt gibst du eine ganze Geschichte wieder, für jemanden, der sie
 nicht kennt. Dafür bringst du schon drei Dinge mit.
 
-Hier stehen sie noch einmal.
-
 Was du für dieses Kapitel mitbringst:
 - Das kannst du | So geht es kurz
 - **Kernaussagen wiedergeben:** die wichtigsten Aussagen eines Textes mit eigenen Worten sagen | Frag nach jedem Abschnitt: Was ist hier das Wichtigste? Lass Beispiele und Einzelheiten weg.

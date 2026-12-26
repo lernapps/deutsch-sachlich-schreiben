@@ -44,7 +44,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 Einen Gegenstand beschreiben, kurz wiederholt.
 
 Im letzten Kapitel hast du geschrieben, was jemand wissen muss. Jetzt soll jemand etwas **sehen**, was nur du siehst:
-ein Bild, eine Tafelzeichnung, ein Foto. Dafür brauchst du eine Sache, die du schon kannst.
+ein Bild, eine Tafelzeichnung, ein Foto.
 
 Eins solltest du schon mitbringen: die **Gegenstandsbeschreibung**. Ich kann einen Gegenstand oder ein Tier sachlich,
 genau und in sinnvoller Reihenfolge beschreiben. Bei einem Bild brauchst du genau das, nur für viele Dinge auf

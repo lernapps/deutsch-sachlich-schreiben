@@ -46,8 +46,6 @@ Bericht, Diagramme lesen und Quellen prüfen kurz wiederholt.
 Du hast Briefe geschrieben und Bilder beschrieben. Jetzt informierst du andere aus Material, das sie nicht sehen. Was
 du dafür schon kannst, steht hier.
 
-Drei Dinge kennst du schon. Du brauchst sie für den informierenden Text.
-
 Was du für dieses Kapitel mitbringst:
 - Das kannst du | So geht es kurz
 - **Bericht:** über ein Ereignis sachlich und in zeitlicher Reihenfolge berichten | Beantworte die W-Fragen: Wer? Was? Wann? Wo? Wie? Warum? Schreib ohne deine Meinung.

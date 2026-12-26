@@ -59,7 +59,7 @@ nicht, schreibst du „Sehr geehrte Damen und Herren,“.
 
 - **Grußformel**: Die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“.
 
-Auch die Zeichen gehören zur Form, denn sie zeigen, wo ein Satz wirklich endet: Nach der Anrede steht ein **Komma**,
+Auch für die Zeichen gibt es feste Regeln: Nach der Anrede steht ein **Komma**,
 und du schreibst **klein** weiter, außer bei Nomen und Namen („Sehr geehrter Herr Kaya, / ich möchte …“). Betreff und
 Grußformel stehen frei in einer Zeile und bekommen **keinen Punkt**. **Sie, Ihnen, Ihr** schreibst du groß, wenn du die
 Person damit ansprichst.
@@ -194,15 +194,15 @@ Person damit ansprichst.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Leider kriegt die Stadt anscheinend nicht mal eine Dusche hin. – Höflich klingende Wörter, aber ein Vorwurf an die Stadt.
   - ✗ Die Dusche ist total hinüber, bitte sofort reparieren! – „Total hinüber“ ist Umgangssprache, „sofort“ mit Ausrufezeichen ein Befehl.
-  - ✓ Seit drei Wochen ist die Dusche in der Sporthalle defekt. – Der Satz nennt, was kaputt ist, wo und seit wann, ohne Ärger.
+  - ✓ Seit mehreren Wochen ist die Dusche in der Sporthalle defekt. – Der Satz nennt, was kaputt ist, wo und seit wann, ohne Ärger.
   - ✗ Mit der Dusche in der Halle stimmt irgendwie etwas nicht. – Ruhig im Ton, aber ungenau: Das Amt erfährt weder was noch seit wann.
-- Lösung: Seit drei Wochen ist die Dusche in der Sporthalle defekt.
+- Lösung: Seit mehreren Wochen ist die Dusche in der Sporthalle defekt.
 - Erklärung: Sachlich heißt: genau sagen, was los ist, ohne Vorwurf und Umgangssprache.
 - Link: [../?via=tutor#satz-ersetzen](../?via=tutor#satz-ersetzen)
 
 ### Aufgabe umschreiben
 
-- Aufgabe: Der Fußballplatz am Ahornweg ist abgesperrt. Dein Freund Jo will dem Platzwart, Herrn Kaya, diesen Entwurf schicken. Er bittet dich, ihn vorher zu lesen. Am Tor hängt ein Aushang. Schreib Jo eine bessere Fassung.
+- Aufgabe: Der Fußballplatz am Ahornweg ist abgesperrt. Dein Freund Jo will dem Platzwart, Herrn Kaya, diesen Entwurf schicken. Er bittet dich, ihn vorher zu lesen. Am Tor hängt ein Aushang. Schreib Jo eine bessere Fassung mit Betreff.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
@@ -211,6 +211,6 @@ Person damit ansprichst.
   - P2 (Inhalt) Sie fragt nach dem, was Jo braucht: wo oder wann die Gruppe bis zum 20. März trotzdem spielen kann. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
   - P3 (Inhalt) „Schon wieder“, „total unfair“ und „sofort“ sind weg, und Herr Kaya wird gesiezt. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
   - P4 (Inhalt) Nach der Anrede steht ein Komma und es geht klein weiter; nach dem Gruß steht kein Punkt. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
-- Musterantwort: Sehr geehrter Herr Kaya, der Aushang sagt, dass der Platz bis zum 20. März gesperrt ist, weil der Rasen neu gesät wurde. Wir treffen uns montags zum Fußballspielen. Gibt es in dieser Zeit einen anderen Platz, den wir nutzen dürfen? Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen Jo Lind
+- Musterantwort: **Betreff:** Gesperrter Platz am Ahornweg Sehr geehrter Herr Kaya, der Aushang sagt, dass der Platz bis zum 20. März gesperrt ist, weil der Rasen neu gesät wurde. Wir treffen uns montags zum Fußballspielen. Gibt es in dieser Zeit einen anderen Platz, den wir nutzen dürfen? Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen Jo Lind
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)

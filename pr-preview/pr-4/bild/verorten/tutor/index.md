@@ -212,7 +212,7 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
   - ✓ Im Vordergrund links laufen viele Hunde durch den Schnee. – Die Hunde sind unten links, nah und groß.
   - ✓ Rechts oben im Hintergrund ragen spitze Berge auf. – Die Berge sind weit weg, oben rechts.
   - ✓ Die zugefrorenen Teiche liegen rechts von den Männern. – Von dir aus gesehen ist das Eis auf der rechten Seite.
-  - ✗ Die spitzen Berge stehen im Vordergrund. – Die Berge sind fern. Nah sind die Männer und die Hunde.
+  - ✗ Am rechten Bildrand steht das Haus mit dem Schild. – Das Haus mit dem Schild steht am linken Rand. Zeig mit dem Finger darauf.
 - Lösung: Im Vordergrund links laufen viele Hunde durch den Schnee.; Rechts oben im Hintergrund ragen spitze Berge auf.; Die zugefrorenen Teiche liegen rechts von den Männern.
 - Erklärung: Eine gute Angabe nennt Ebene und Seite, beide vom Betrachter aus.
 - Link: [../?via=tutor#jaeger-verortet](../?via=tutor#jaeger-verortet)
@@ -252,7 +252,7 @@ Bild: Eine Figur sieht dich an. Auf der rechten Bildseite hält sie einen Schirm
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Sonne und Baum stehen im Hintergrund: die Sonne links, der Baum rechts. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
   - P2 (Inhalt) Bank und Hund stehen im Vordergrund: die Bank links, der Hund rechts. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
-  - P3 (Inhalt) Die Figur steht in der Mitte, zwischen Vorder- und Hintergrund. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
+  - P3 (Inhalt) Die Figur steht in der Mitte des Bildes, zwischen Bank und Hund. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
   - P4 (Inhalt) Die Laterne hängt an der Hand, die ich im Bild links sehe. Schreibe ich „ihre rechte Hand“, sage ich dazu, dass sie mich ansieht. Quelle: [/bild/verorten/#regel](../../../bild/verorten/#regel)
 - Musterantwort: „Hallo Mia, die Zeichnung zeigt eine Figur in der Mitte, die uns ansieht. Sie hält eine orange Laterne in der Hand, die wir links sehen. Vorn links steht eine Bank, vorn rechts steht ein Hund. Hinten links scheint die Sonne, hinten rechts steht ein Baum.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

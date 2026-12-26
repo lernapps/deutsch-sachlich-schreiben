@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?fahrplan-material=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?text-pruefen=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/material/text-schreiben/?fahrplan-material=12&via=tutor#fahrplan-material`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/material/text-schreiben/?text-pruefen=12&via=tutor#text-pruefen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -50,13 +50,6 @@ fünften Klassen, die die Bücherei noch nicht kennen. Ein falsches „die meist
 
 - Aufgabe `meisten-krimis` (unten)
 
-### Plane deinen Weg
-
-Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Ordne die Schritte
-für den informierenden Text den Stationen zu: Tipp eine Karte an, dann eine Station.
-
-- Aufgabe `fahrplan-material` (unten)
-
 ### Die dritte Frage
 
 „Die meisten“ sagt mehr als die Zahlen hergeben, und so ein kleines Wort übersieht man beim Schreiben leicht. Deshalb
@@ -68,6 +61,13 @@ Interaktiv: Die dritte Frage: Stammt jede Information aus der Vorlage, und ist s
 - Aufgabe `text-pruefen` (unten)
 
 - Aufgabe `ohne-beleg` (unten)
+
+### Plane deinen Weg
+
+Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Ordne die Schritte
+für den informierenden Text den Stationen zu: Tipp eine Karte an, dann eine Station.
+
+- Aufgabe `fahrplan-material` (unten)
 
 ### Jetzt du
 
@@ -98,6 +98,58 @@ der Theke ist voll nett.“
 - Lösung: Krimis wurden am häufigsten genannt, aber nicht von den meisten.
 - Erklärung: Zahlenwörter müssen genau zu den Zahlen passen.
 - Link: [../?via=tutor#meisten-krimis](../?via=tutor#meisten-krimis)
+
+### Aufgabe text-pruefen
+
+- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.
+- Aufgabe: „Prüfe den Text mit der Checkliste der Sachlichkeit: {Text}“
+- Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes (bei manchen Übungen alle Nummern).
+- Was als richtig zählt: Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht (bei manchen Übungen genau alle solchen Sätze).
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Einen Mangel übersehen und die Frage mit „erfüllt“ beantwortet.
+  - F2: Aus Vorsicht „nicht erfüllt“ gewählt, obwohl die Frage erfüllt ist.
+  - F3: Richtig „nicht erfüllt“ gewählt, aber den falschen Satz gezeigt.
+- Link zu Nummer n: `../?text-pruefen=n&via=tutor#text-pruefen`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Text | Lösung | F1 | F2 | F3
+1 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 2; Frage 3: erfüllt
+2 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 3; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt
+3 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist acht Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2
+4 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich dienstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 4
+5 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden in der Aula statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2
+6 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden in der Aula statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
+7 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bekommt man Kletterschuhe von der Schule geliehen. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5
+8 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 2; Frage 3: erfüllt
+9 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist acht Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
+10 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 21. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 4
+11 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bekommt man Kletterschuhe von der Schule geliehen. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 5
+12 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 21. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
+13 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen kosten fünf Euro und sind bis Ende September möglich. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
+14 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich dienstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
+15 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist acht Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 2
+16 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich dienstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4
+17 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bekommt man Kletterschuhe von der Schule geliehen. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
+18 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt
+19 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen kosten fünf Euro und sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 5
+20 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen kosten fünf Euro und sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5
+21 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 21. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4
+22 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden in der Aula statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 2
+```
+
+### Aufgabe ohne-beleg
+
+- Aufgabe: Dein Text sagt: „Die AG hat 15 Mitglieder.“ Im Material findest du die Zahl nirgends. Was tust du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich streiche den Satz oder frage bei der AG nach. – Ohne Beleg kommt die Zahl nicht in den Text.
+  - ✗ Ich schreibe „ungefähr 15“, dann stimmt es eher. – „Ungefähr“ macht eine erfundene Zahl nicht belegt.
+  - ✗ Ich lasse sie, weil ich die AG kenne und es glaube. – Was du weißt, steht nicht im Material. Der Text soll das Material wiedergeben.
+  - ✗ Ich setze den Satz ans Ende, dort fällt er weniger auf. – Der Ort im Text ändert nichts daran, dass der Beleg fehlt.
+- Lösung: Ich streiche den Satz oder frage bei der AG nach.
+- Erklärung: Was nicht in der Vorlage steht, kommt nicht in den Text.
+- Link: [../?via=tutor#ohne-beleg](../?via=tutor#ohne-beleg)
 
 ### Aufgabe fahrplan-material
 
@@ -152,58 +204,6 @@ der Theke ist voll nett.“
   - Nr. 41: An welche Station gehört jede Karte? Anlass: Die Schule bekommt neue fünfte Klassen. Adressat: neue Kinder an der Schule Schreibform: Informierender Text - „Ich formuliere die Angaben mit eigenen Worten.“ - „Ich markiere im Material, was für diese Leser wichtig ist.“ - „Ich schaue nach, ob jeder Tag und jede Uhrzeit stimmt.“ - „Ich suche zu jedem Satz die Stelle im Material.“ - „Ich überlege, wer den Text liest und was er schon weiß.“ → Lösung: - „Ich formuliere die Angaben mit eigenen Worten.“ → 3 Schreiben - „Ich markiere im Material, was für diese Leser wichtig ist.“ → 2 Plan - „Ich schaue nach, ob jeder Tag und jede Uhrzeit stimmt.“ → 4 Überarbeiten - „Ich suche zu jedem Satz die Stelle im Material.“ → 4 Überarbeiten - „Ich überlege, wer den Text liest und was er schon weiß.“ → 1 Ziel und Adressat
 - Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe text-pruefen
-
-- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.
-- Aufgabe: „Prüfe den Text mit der Checkliste der Sachlichkeit: {Text}“
-- Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes (bei manchen Übungen alle Nummern).
-- Was als richtig zählt: Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht (bei manchen Übungen genau alle solchen Sätze).
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Einen Mangel übersehen und die Frage mit „erfüllt“ beantwortet.
-  - F2: Aus Vorsicht „nicht erfüllt“ gewählt, obwohl die Frage erfüllt ist.
-  - F3: Richtig „nicht erfüllt“ gewählt, aber den falschen Satz gezeigt.
-- Link zu Nummer n: `../?text-pruefen=n&via=tutor#text-pruefen`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
-
-```
-Nr. | Text | Lösung | F1 | F2 | F3
-1 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 2; Frage 3: erfüllt
-2 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 3; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt
-3 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist acht Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2
-4 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich dienstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 4
-5 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden in der Aula statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2
-6 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden in der Aula statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
-7 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bekommt man Kletterschuhe von der Schule geliehen. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5
-8 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 2; Frage 3: erfüllt
-9 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist acht Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
-10 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 21. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 4
-11 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bekommt man Kletterschuhe von der Schule geliehen. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 5
-12 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 21. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
-13 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen kosten fünf Euro und sind bis Ende September möglich. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
-14 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich dienstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
-15 | Satz 1: Hey Leute, checkt mal unsere Megakletterwand! Satz 2: Die Wand ist acht Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 2
-16 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Ohne Lehrkraft gibt’s Stress, also lasst es einfach. Satz 4: Die Kletter-AG trifft sich dienstags in der siebten Stunde. Satz 5: Zum Klettern bringt man Turnschuhe mit. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4
-17 | Satz 1: Seit Oktober hat unsere Sporthalle eine Kletterwand. Satz 2: Die Wand ist fünf Meter hoch. Satz 3: Man darf nur klettern, wenn eine Lehrkraft dabei ist. Satz 4: Die Kletter-AG trifft sich donnerstags in der siebten Stunde. Satz 5: Zum Klettern bekommt man Kletterschuhe von der Schule geliehen. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1
-18 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt
-19 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen kosten fünf Euro und sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 5
-20 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen kosten fünf Euro und sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 5 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 5
-21 | Satz 1: Der Schulchor probt jeden Mittwoch von 13.30 bis 14.30 Uhr. Satz 2: Die Proben finden im Musikraum 2 statt. Satz 3: Der supernette Herr Novak hat den Chor voll im Griff. Satz 4: Am 21. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 3; Frage 3: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 4 | – | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 4
-22 | Satz 1: Mittwochs wird bei uns ordentlich geträllert, von halb zwei bis halb drei. Satz 2: Die Proben finden in der Aula statt. Satz 3: Herr Novak leitet den Chor. Satz 4: Am 12. Dezember singt der Chor beim Winterkonzert. Satz 5: Anmeldungen sind bis Ende September möglich. | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 2 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2 | – | Frage 1: nicht erfüllt, Satz 2; Frage 3: nicht erfüllt, Satz 2
-```
-
-### Aufgabe ohne-beleg
-
-- Aufgabe: Dein Text sagt: „Die AG hat 15 Mitglieder.“ Im Material findest du die Zahl nirgends. Was tust du?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich streiche den Satz oder frage bei der AG nach. – Ohne Beleg kommt die Zahl nicht in den Text.
-  - ✗ Ich schreibe „ungefähr 15“, dann stimmt es eher. – „Ungefähr“ macht eine erfundene Zahl nicht belegt.
-  - ✗ Ich lasse sie, weil ich die AG kenne und es glaube. – Was du weißt, steht nicht im Material. Der Text soll das Material wiedergeben.
-  - ✗ Ich setze den Satz ans Ende, dort fällt er weniger auf. – Der Ort im Text ändert nichts daran, dass der Beleg fehlt.
-- Lösung: Ich streiche den Satz oder frage bei der AG nach.
-- Erklärung: Was nicht in der Vorlage steht, kommt nicht in den Text.
-- Link: [../?via=tutor#ohne-beleg](../?via=tutor#ohne-beleg)
-
 ### Aufgabe eigener-artikel
 
 - Aufgabe: Schreib einen informierenden Text von sechs bis neun Sätzen mit einer Überschrift. Entscheide bei jedem der vier Materialien, was hineinkommt. Plane zuerst, dann schreib, dann prüf ihn mit der Checkliste.
@@ -213,6 +213,6 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - P2 (Inhalt) Leseecke mit Sitzsäcken und Wunschbuch an der Theke stehen drin, denn sie zeigen, was man dort tun kann. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
   - P3 (Inhalt) Zu Krimis schreibe ich „am häufigsten genannt“ und nicht „die meisten“, weil 24 von 60 weniger als die Hälfte sind. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
   - P4 (Inhalt) Comics und die nette Frau fehlen: Das eine ist nur vermutet, das andere eine Meinung. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
-- Musterantwort: **Die Schulbücherei stellt sich vor** **Wann und wo:** Unsere Bücherei liegt im Erdgeschoss. Montags bis freitags könnt ihr in der ersten großen Pause hinein. **Ausleihen und wünschen:** Bis zu drei Bücher dürft ihr mitnehmen und vier Wochen behalten. Fehlt euch ein Titel, tragt ihn an der Theke in das Wunschbuch ein. **Lesen vor Ort:** Seit September gibt es zum Bleiben eine Ecke mit Sitzsäcken. Bei einer Umfrage unter 60 Befragten wurden Krimis am häufigsten genannt (24-mal), danach Fantasy (21-mal).
+- Musterantwort: **Die Schulbücherei stellt sich vor** **Wann und wo:** Unsere Bücherei liegt im Erdgeschoss. Montags bis freitags könnt ihr in der ersten großen Pause hinein. **Ausleihen und wünschen:** Bis zu drei Bücher dürft ihr mitnehmen und vier Wochen behalten. Fehlt euch ein Titel, tragt ihn an der Theke in das Wunschbuch ein. **Lesen vor Ort:** Seit September gibt es zum Bleiben eine Ecke mit Sitzsäcken. **Was gern gelesen wird:** Bei einer Umfrage unter 60 Befragten wurden Krimis am häufigsten genannt (24-mal), danach Fantasy (21-mal).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-artikel](../?via=tutor#eigener-artikel)

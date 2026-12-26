@@ -182,8 +182,8 @@ Jetzt prüfst du beides: Stimmt der Sinn, und sieht man, dass jemand anderes spr
   - ✗ Die Räder stehen, wie jeder sieht, dem Hausmeister im Weg. – Das behauptest du selbst als Tatsache.
   - ✗ Die Räder stehen im Weg, das sieht auch der Hausmeister. – Zuerst behauptest du es selbst, „auch“ bestätigt es nur.
   - ✓ Der Hausmeister beklagt, die Räder stünden im Weg. – „Beklagt“ leitet ein, „stünden“ zeigt fremde Rede.
-  - ✗ Die Räder stehen dem Hausmeister schon wieder im Weg. – Kein Zeichen: Du sagst es als deine Beobachtung.
-- Lösung: Der Hausmeister beklagt, die Räder stünden im Weg.
+  - ✓ Laut dem Hausmeister stehen die Räder im Weg. – „Laut dem Hausmeister“ nennt, von wem die Aussage stammt.
+- Lösung: Der Hausmeister beklagt, die Räder stünden im Weg.; Laut dem Hausmeister stehen die Räder im Weg.
 - Erklärung: Die Quelle muss so im Satz stehen, dass klar ist: Das ist ihre Aussage.
 - Link: [../?via=tutor#urheber-erkennbar](../?via=tutor#urheber-erkennbar)
 
@@ -197,7 +197,7 @@ Jetzt prüfst du beides: Stimmt der Sinn, und sieht man, dass jemand anderes spr
   - P1 (Inhalt) „Die Leseecke ist nachmittags oft voll“ bekommt ein Zeichen, etwa „laut Herrn Sommer“. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
   - P2 (Inhalt) Der Wunsch nach einer zweiten Ecke ist als seine Meinung erkennbar, nicht als Tatsache. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
   - P3 (Inhalt) Den Satz mit dem Geld streiche ich, weil Herr Sommer das nicht gesagt hat. Quelle: [/wiedergeben/kennzeichnen/#regel](../../../wiedergeben/kennzeichnen/#regel)
-  - P4 (Inhalt) „Nachmittags“ und „oft“ bleiben, und ich setze keine Anführungszeichen. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
+  - P4 (Inhalt) Es bleibt nachmittags und oft (nicht immer), und ich setze keine Anführungszeichen. Quelle: [/wiedergeben/sinn-behalten/#regel](../../../wiedergeben/sinn-behalten/#regel)
 - Musterantwort: „Laut Herrn Sommer sind in der Leseecke am Nachmittag häufig alle Plätze besetzt. Er findet, dass eine zweite Ecke nötig sei.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zwei-fassungen](../?via=tutor#zwei-fassungen)

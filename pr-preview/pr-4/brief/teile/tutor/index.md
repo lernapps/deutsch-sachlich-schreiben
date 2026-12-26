@@ -68,13 +68,12 @@ Kim Berger“
 
 ### Jeder Teil beantwortet eine Frage
 
-Nachricht A und B wollen dasselbe. Aber bei B weiß Frau Winter schon nach einer Zeile, worum es geht, wer schreibt und
-was sie tun soll. Das liegt nicht am schönen Klang, sondern an den **Teilen**: Jeder beantwortet eine Frage der Person,
+Nachricht A und B wollen dasselbe. Aber bei B weiß Frau Winter schon nach der ersten Zeile, worum es geht, und am Ende auch, wer schreibt und was sie tun soll. Das liegt nicht am schönen Klang, sondern an den **Teilen**: Jeder beantwortet eine Frage der Person,
 die liest.
 
-- **Betreff**: Eine kurze Zeile über der Anrede, die das Thema nennt. Sie ist kein ganzer Satz.
+- **Betreff**: Eine kurze Zeile über der Anrede, die das Thema in wenigen Wörtern nennt, ohne Punkt.
 
-Der **Betreff** sagt, worum es geht. „Hallo“ verrät darüber nichts. Die **Anrede** zeigt, dass Frau Winter gemeint ist.
+Der **Betreff** sagt, worum es geht. Ein „hi“ verrät darüber nichts. Die **Anrede** zeigt, dass Frau Winter gemeint ist.
 Im **Text** steht, was du willst. Die **Grußformel** („Mit freundlichen Grüßen“) und dein **Name** beenden die
 Nachricht und zeigen, von wem sie kommt. Nach der Grußformel steht kein Punkt.
 
@@ -104,7 +103,7 @@ Bild: Ein Brief von oben nach unten: Absender, Ort und Datum, Empfänger, Betref
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Kim Berger“ – Die Zeile sagt, wer schreibt, aber nicht, weshalb.
   - ✗ „Sehr geehrte Frau Winter,“ – Die Zeile spricht sie an. Das Anliegen steht nicht darin.
-  - ✓ „Fahrradständer fehlen“ – Zwei bis fünf Wörter nennen das Thema, noch bevor sie die Nachricht liest.
+  - ✓ „Fahrradständer fehlen“ – Wenige Wörter nennen das Thema, noch bevor sie die Nachricht liest.
   - ✗ „Mit freundlichen Grüßen“ – So endet fast jede sachliche Nachricht. Über das Thema erfährt man nichts.
 - Lösung: „Fahrradständer fehlen“
 - Erklärung: Diese Zeile heißt **Betreff**. Sie steht über der Nachricht und nennt kurz das Thema.
@@ -216,7 +215,7 @@ Bild: Ein Brief von oben nach unten: Absender, Ort und Datum, Empfänger, Betref
 
 - Aufgabe: Ein Brief ist angekommen, aber etwas fehlt. Welcher Teil ist es?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Bücherei weiß nicht, wohin sie antworten soll. – Absender; Niemand weiß, ob „nächste Woche“ schon vorbei ist. – Datum; Man muss alles lesen, um das Thema zu erfahren. – Betreff; Der Brief beginnt, ohne jemanden anzusprechen. – Anrede; Der Brief endet mitten im Anliegen, ohne Abschied. – Grußformel; Auf dem Umschlag steht nicht, wer den Brief bekommt. – Empfänger
+- Lösung: Die Bücherei weiß nicht, wohin sie antworten soll. – Absender; Niemand weiß, ob „nächste Woche“ schon vorbei ist. – Datum; Man muss alles lesen, um das Thema zu erfahren. – Betreff; Der Brief beginnt, ohne jemanden anzusprechen. – Anrede; Nach dem Anliegen folgt sofort der Name, ohne Abschied. – Grußformel; Im Sekretariat weiß niemand, an wen der Brief weitergehen soll. – Empfänger
 - Erklärung: Jeder Teil beantwortet eine Frage der Person, die den Brief liest. Fehlt er, bleibt die Frage offen.
 - Link: [../?via=tutor#was-fehlt](../?via=tutor#was-fehlt)
 

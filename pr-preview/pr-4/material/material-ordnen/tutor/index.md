@@ -49,7 +49,13 @@ Text liest, will schnell finden, was er wissen muss, etwa wann der Kiosk offen i
 ### Zettelchaos
 
 Du sollst neue fünfte Klassen über den Schulkiosk informieren. Dein Material sind drei Zettel: ein Aushang, eine
-Mail der Klasse 9b und eine Notiz aus dem Sekretariat. Auf jedem steht ein bisschen von allem.
+Mail der Klasse 9b und eine Notiz aus dem Sekretariat. 
+
+**Aushang:** „Kiosk neben dem Eingang zur Aula. Montags bis donnerstags belegte Brötchen.“
+
+**Mail der Klasse 9b:** „Wir verkaufen von Montag bis Donnerstag in der ersten großen Pause, seit März auch Obst. Ein Apfel kostet 30 Cent.“
+
+**Notiz:** „Der Kiosk ist bei der Aula. Wer helfen will, meldet sich im Sekretariat.“
 
 - Aufgabe `zettel-abschreiben` (unten)
 
@@ -177,18 +183,17 @@ Teilthemen, am Ende, was die Lesenden tun können.
   - Nr. 29: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - Ein Apfel kostet zum Beispiel 30 Cent. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
   - Nr. 30: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. - Ein Apfel kostet zum Beispiel 30 Cent. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
   - Nr. 31: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Ein Apfel kostet zum Beispiel 30 Cent. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
-  - Nr. 32: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - Ein Apfel kostet zum Beispiel 30 Cent. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
-- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ueberschrift-waehlen
 
-- Aufgabe: Zu einem Abschnitt gehören: „zwei Bretter mit Spielen“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche Zwischenüberschrift passt?
+- Aufgabe: Zu einem Abschnitt gehören: „zwei Brettspiele“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche Zwischenüberschrift passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Was man ausleihen kann – Alle drei sind Dinge, die man ausleihen und benutzen kann.
   - ✗ Die tollsten Spiele der Schule – „Tollsten“ ist eine Wertung, und Bälle sind nicht nur Spiele.
   - ✗ Seit wann es die Ausleihe gibt – Darüber steht in den drei Angaben nichts.
-  - ✗ Bretter – Das nennt nur eine Angabe, nicht alle drei.
+  - ✗ Brettspiele – Das nennt nur eine Angabe, nicht alle drei.
 - Lösung: Was man ausleihen kann
 - Erklärung: Eine Zwischenüberschrift nennt das Gemeinsame aller Angaben darunter, ohne zu werten.
 - Link: [../?via=tutor#ueberschrift-waehlen](../?via=tutor#ueberschrift-waehlen)

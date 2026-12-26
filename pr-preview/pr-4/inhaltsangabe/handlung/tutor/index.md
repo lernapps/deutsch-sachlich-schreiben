@@ -156,6 +156,7 @@ wie das Geld in das Tuch genäht war, nicht. Was jemand wörtlich sagt und was d
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Finder bringt das Geld dem Besitzer. – Ohne die Rückgabe gäbe es weder Lohn noch Streit.
+  - ✗ Das Geld war in ein Tuch eingenäht. – Wie das Geld verpackt war, ändert am Verlauf des Streits nichts.
   - ✗ Der Finder hat einen heitern Blick. – Eine Einzelheit über sein Aussehen, die nichts voranbringt.
   - ✓ Der Reiche behauptet, in dem Tuch seien 800 Taler gewesen. – Damit beginnt der Streit.
   - ✓ Der Richter entscheidet, dass das Geld nicht dem Reichen gehört. – Damit endet der Streit.
@@ -186,7 +187,7 @@ wie das Geld in das Tuch genäht war, nicht. Was jemand wörtlich sagt und was d
   - P1 (Inhalt) Pia findet ihr Rad umgeworfen, mit einem Zettel, in dem Emil sich entschuldigt und ein Treffen vorschlägt. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
   - P2 (Inhalt) Pia vermutet zuerst Absicht und geht trotzdem hin. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
   - P3 (Inhalt) Emil ersetzt die Klingel und erklärt, dass es ein Versehen war, dann vertragen sie sich. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
-  - P4 (Inhalt) Abendessen, Uhrzeit, Äpfel auf der Mauer und wörtliche Sätze fehlen oder sind nicht nötig. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
-- Musterantwort: „Pia findet ihr Rad umgeworfen und darauf eine Entschuldigung von Emil mit der Bitte um ein Treffen. Sie glaubt, er habe das absichtlich getan, geht aber hin. Emil hat eine neue Klingel besorgt und erklärt, dass es ein Versehen war. Daraufhin versöhnen sich die beiden.“
+  - P4 (Inhalt) Abendessen, Uhrzeit, Äpfel und wörtliche Sätze kommen bei mir nicht vor. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
+- Musterantwort: „Pia findet ihr Rad umgeworfen und darauf eine Entschuldigung von Emil mit der Bitte um ein Treffen. Sie glaubt, er habe das absichtlich getan, geht aber hin. Emil hat eine neue Klingel besorgt und erklärt, es sei ein Versehen gewesen. Daraufhin versöhnen sich die beiden.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#drei-saetze](../?via=tutor#drei-saetze)

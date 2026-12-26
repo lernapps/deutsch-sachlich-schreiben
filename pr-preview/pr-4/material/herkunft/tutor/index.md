@@ -57,14 +57,14 @@ Du schreibst für die Schülerzeitung über die Theater-AG. Dein Material ist nu
 
 ### Woher weiß ich das?
 
+- **Wertung**: Eine Wertung lobt, tadelt oder rät, zum Beispiel mit „schön“, „leider“ oder „sollte“. Auch „nur“ und „ganze“ werten: Sie sagen, dass jemand etwas wenig oder viel findet.
+
 Auf dem Zettel stehen Aula, Freitag, Juni und ein neues Stück. Der richtige Satz sagt nur das, mit anderen Worten. Die
 übrigen Sätze klingen auch möglich, aber auf dem Zettel findest du sie nicht oder anders. **Möglich** ist nicht
 **belegt**. Ein informierender Text enthält nur Belegtes, deshalb fragst du bei jedem Satz: Woher weiß ich das?
 
 Es gibt vier Antworten. Stelle die Fragen in dieser Reihenfolge, denn sie überschneiden sich: Ein Satz kann loben und
 zugleich nirgends stehen.
-
-- **Wertung**: Eine Wertung lobt, tadelt oder rät, zum Beispiel mit „schön“, „leider“ oder „sollte“.
 
 1. **Lobt, tadelt oder rät er?** Dann ist er eine **Wertung** und bleibt draußen, auch wenn der Rest stimmt.
 2. **Sagt das Material etwas anderes?** Ein anderer Tag, eine andere Zahl oder Person heißt: Er **widerspricht**.
@@ -148,7 +148,8 @@ Jetzt ein Diagramm. Frag bei jedem Satz: Was davon kann ich an den Zahlen ablese
   - Nr. 24: Woher stammt jeder Satz? **Unser Schulgarten** (erfundener Bericht der Garten-AG) - Z. 1: Die Garten-AG trifft sich jeden Dienstag nach der sechsten Stunde. - Z. 2: Sie pflegt sieben Hochbeete hinter der Turnhalle. - Z. 3: Im vergangenen Herbst ernteten die Mitglieder 20 Kilogramm Kürbisse. - Z. 4: Gegossen wird mit Regenwasser aus zwei Tonnen. - Z. 5: Neue Mitglieder melden sich bei Frau Berg im Raum 12. 1. Hochbeete sind viel besser als normale Beete. 2. Die AG trifft sich immer am Donnerstag. 3. Wer mitmachen möchte, meldet sich bei Frau Berg. 4. Auf den Beeten wachsen auch Tomaten. → Lösung: 1. Hochbeete sind viel besser als normale Beete. → ist eine Wertung 2. Die AG trifft sich immer am Donnerstag. → widerspricht dem Material 3. Wer mitmachen möchte, meldet sich bei Frau Berg. → steht im Material, Z. 5 4. Auf den Beeten wachsen auch Tomaten. → steht nicht drin
   - Nr. 25: Woher stammt jeder Satz? **Die Fahrradwerkstatt** (erfundener Aushang der Werkstatt-AG) - Z. 1: Die Fahrradwerkstatt öffnet montags und mittwochs in der großen Pause. - Z. 2: Ältere Jugendliche zeigen, wie man einen Reifen flickt. - Z. 3: Das Werkzeug wurde im Frühjahr mit Spendengeld gekauft. - Z. 4: Flicken und Kleber kosten nichts. - Z. 5: Wer ein Rad bringt, muss beim Reparieren dabei sein. 1. Jüngere zeigen den Älteren, wie man einen Reifen flickt. 2. Das Geld für das Werkzeug kam aus Spenden. 3. An zwei Tagen in der Woche ist die Werkstatt offen. 4. Auch kaputte Bremsen werden dort erneuert. → Lösung: 1. Jüngere zeigen den Älteren, wie man einen Reifen flickt. → widerspricht dem Material 2. Das Geld für das Werkzeug kam aus Spenden. → steht im Material, Z. 3 3. An zwei Tagen in der Woche ist die Werkstatt offen. → steht im Material, Z. 1 4. Auch kaputte Bremsen werden dort erneuert. → steht nicht drin
   - Nr. 26: Woher stammt jeder Satz? **Die Fahrradwerkstatt** (erfundener Aushang der Werkstatt-AG) - Z. 1: Die Fahrradwerkstatt öffnet montags und mittwochs in der großen Pause. - Z. 2: Ältere Jugendliche zeigen, wie man einen Reifen flickt. - Z. 3: Das Werkzeug wurde im Frühjahr mit Spendengeld gekauft. - Z. 4: Flicken und Kleber kosten nichts. - Z. 5: Wer ein Rad bringt, muss beim Reparieren dabei sein. 1. Flicken ist leider ziemlich langweilig. 2. Die Werkstatt ist nur freitags geöffnet. 3. Das Geld für das Werkzeug kam aus Spenden. 4. Die Fahrradwerkstatt ist eine tolle Idee. → Lösung: 1. Flicken ist leider ziemlich langweilig. → ist eine Wertung 2. Die Werkstatt ist nur freitags geöffnet. → widerspricht dem Material 3. Das Geld für das Werkzeug kam aus Spenden. → steht im Material, Z. 3 4. Die Fahrradwerkstatt ist eine tolle Idee. → ist eine Wertung
-- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 27: Woher stammt jeder Satz? **Die Fahrradwerkstatt** (erfundener Aushang der Werkstatt-AG) - Z. 1: Die Fahrradwerkstatt öffnet montags und mittwochs in der großen Pause. - Z. 2: Ältere Jugendliche zeigen, wie man einen Reifen flickt. - Z. 3: Das Werkzeug wurde im Frühjahr mit Spendengeld gekauft. - Z. 4: Flicken und Kleber kosten nichts. - Z. 5: Wer ein Rad bringt, muss beim Reparieren dabei sein. 1. Die Werkstatt ist nur freitags geöffnet. 2. Wer sein Rad bringt, muss dableiben. 3. Das Geld für das Werkzeug kam aus Spenden. 4. Das Werkzeug fährt nachts allein spazieren. → Lösung: 1. Die Werkstatt ist nur freitags geöffnet. → widerspricht dem Material 2. Wer sein Rad bringt, muss dableiben. → steht im Material, Z. 5 3. Das Geld für das Werkzeug kam aus Spenden. → steht im Material, Z. 3 4. Das Werkzeug fährt nachts allein spazieren. → steht nicht drin
+- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe saetze-am-diagramm
 
@@ -187,8 +188,7 @@ Jetzt ein Diagramm. Frag bei jedem Satz: Was davon kann ich an den Zahlen ablese
   - Nr. 24: Woher stammt jeder Satz? **Umfrage zum Schulgarten**: Was möchtest du im nächsten Jahr anbauen? - Erdbeeren: 4 - Tomaten: 8 - Möhren: 13 - Kräuter: 23 1. Ganze 13 Befragte nannten „Möhren“. 2. „Möhren“ wurde häufiger genannt als „Kräuter“. 3. Am häufigsten wurde „Kräuter“ genannt. 4. Im letzten Jahr nannten weniger Befragte „Möhren“. → Lösung: 1. Ganze 13 Befragte nannten „Möhren“. → ist eine Wertung 2. „Möhren“ wurde häufiger genannt als „Kräuter“. → widerspricht dem Material 3. Am häufigsten wurde „Kräuter“ genannt. → steht im Material 4. Im letzten Jahr nannten weniger Befragte „Möhren“. → steht nicht drin
   - Nr. 25: Woher stammt jeder Satz? **Umfrage zum Schulweg**: Wie kommst du meistens zur Schule? - mit dem Rad: 6 - mit dem Bus: 33 - zu Fuß: 8 - mit dem Auto: 7 1. „zu Fuß“ wurde häufiger genannt als „mit dem Bus“. 2. 33 von 54 Befragten nannten „mit dem Bus“. 3. Mehr als die Hälfte der Befragten nannte „mit dem Bus“. 4. Auch die Lehrkräfte würden „mit dem Auto“ nennen. → Lösung: 1. „zu Fuß“ wurde häufiger genannt als „mit dem Bus“. → widerspricht dem Material 2. 33 von 54 Befragten nannten „mit dem Bus“. → steht im Material 3. Mehr als die Hälfte der Befragten nannte „mit dem Bus“. → steht im Material 4. Auch die Lehrkräfte würden „mit dem Auto“ nennen. → steht nicht drin
   - Nr. 26: Woher stammt jeder Satz? **Umfrage zum Schulweg**: Wie kommst du meistens zur Schule? - mit dem Rad: 13 - mit dem Bus: 58 - zu Fuß: 17 - mit dem Auto: 22 1. „mit dem Bus“ zu nennen, ist eine schlechte Idee. 2. Weniger als die Hälfte der Befragten nannte „mit dem Bus“. 3. 13 von 110 Befragten nannten „mit dem Rad“. 4. Leider nannten zu viele Befragte „mit dem Rad“. → Lösung: 1. „mit dem Bus“ zu nennen, ist eine schlechte Idee. → ist eine Wertung 2. Weniger als die Hälfte der Befragten nannte „mit dem Bus“. → widerspricht dem Material 3. 13 von 110 Befragten nannten „mit dem Rad“. → steht im Material 4. Leider nannten zu viele Befragte „mit dem Rad“. → ist eine Wertung
-  - Nr. 27: Woher stammt jeder Satz? **Umfrage zum Schulweg**: Wie kommst du meistens zur Schule? - mit dem Rad: 10 - mit dem Bus: 19 - zu Fuß: 23 - mit dem Auto: 56 1. 10 von 108 Befragten nannten „zu Fuß“. 2. Am häufigsten wurde „mit dem Auto“ genannt. 3. „mit dem Bus“ wurde häufiger genannt als „mit dem Rad“. 4. Im nächsten Jahr werden noch mehr Befragte „mit dem Auto“ nennen. → Lösung: 1. 10 von 108 Befragten nannten „zu Fuß“. → widerspricht dem Material 2. Am häufigsten wurde „mit dem Auto“ genannt. → steht im Material 3. „mit dem Bus“ wurde häufiger genannt als „mit dem Rad“. → steht im Material 4. Im nächsten Jahr werden noch mehr Befragte „mit dem Auto“ nennen. → steht nicht drin
-- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe belegt-oder-moeglich
 
@@ -196,10 +196,10 @@ Jetzt ein Diagramm. Frag bei jedem Satz: Was davon kann ich an den Zahlen ablese
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Seit März essen die Kinder gesünder. – Verkauft ist noch nicht gegessen, und über Gesundheit steht nichts da.
-  - ✓ Am Kiosk gibt es seit dem Frühjahr auch Obst. – März liegt im Frühjahr. Der Satz sagt dasselbe mit anderen Worten.
+  - ✓ Am Kiosk gibt es seit März zusätzlich Obst. – „Zusätzlich“ sagt dasselbe wie „auch“, nur mit anderen Worten.
   - ✗ Der Kiosk verkauft seit März nur noch Obst. – „Auch“ heißt: zusätzlich. „Nur noch“ widerspricht dem Material.
   - ✗ Seit März kommt das Obst am Kiosk aus der Region. – Woher das Obst kommt, steht nicht im Material.
-- Lösung: Am Kiosk gibt es seit dem Frühjahr auch Obst.
+- Lösung: Am Kiosk gibt es seit März zusätzlich Obst.
 - Erklärung: Achte auf kleine Wörter wie „auch“ und „nur“. Sie ändern, was belegt ist.
 - Link: [../?via=tutor#belegt-oder-moeglich](../?via=tutor#belegt-oder-moeglich)
 
@@ -231,16 +231,16 @@ Jetzt ein Diagramm. Frag bei jedem Satz: Was davon kann ich an den Zahlen ablese
 
 ### Aufgabe umschreiben
 
-- Aufgabe: Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat einen Entwurf über die Schulband abgegeben. Sein einziges Material ist der Zettel unten. Schreib Ben zu jedem seiner fünf Sätze, ob er bleiben darf und warum. Schreib danach die Sätze auf, die in die Zeitung kommen.
+- Aufgabe: Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat einen Entwurf über die Schulband abgegeben. Sein einziges Material sind der Zettel und die Umfrage unten. Schreib Ben zu jedem seiner sechs Sätze, ob er bleiben darf und warum. Schreib danach die Sätze auf, die in die Zeitung kommen, und verbessere, was sich retten lässt.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Satz 1 darf bleiben: Auftritt, 3. Juli und Schulfest stehen auf dem Zettel. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
   - P2 (Inhalt) Satz 2 widerspricht dem Zettel: Geprobt wird donnerstags, nicht dienstags. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
-  - P3 (Inhalt) Satz 3 ist eine Wertung („zum Glück“), obwohl der Raum stimmt: Er darf so nicht bleiben. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
-  - P4 (Inhalt) Satz 4 steht nicht drin: Über die Zahl der Kinder sagt der Zettel nichts. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
-  - P5 (Inhalt) Satz 5 ist eine Wertung: Niemand kann vorher wissen, dass es großartig wird. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
-- Musterantwort: An Ben: „Satz 1 bleibt. Satz 2 ist falsch, geprobt wird donnerstags. In Satz 3 streiche ich ‚zum Glück‘, der Raum stimmt. Satz 4 steht nirgends, frag bei der Band nach. Satz 5 ist deine Meinung.“ Für die Zeitung: „Die Schulband tritt am 3. Juli beim Schulfest auf. Sie übt donnerstags im Musikraum.“
+  - P3 (Inhalt) Satz 3 („zum Glück“) und Satz 5 („großartig“) werten, auch wenn der Raum stimmt. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
+  - P4 (Inhalt) Satz 4 steht nicht drin: Über die Zahl der Kinder in der Band sagt das Material nichts. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
+  - P5 (Inhalt) Satz 6 ist falsch: 18 von 40 sind weniger als die Hälfte, also „am häufigsten“ statt „die meisten“. Quelle: [/material/herkunft/#regel](../../../material/herkunft/#regel)
+- Musterantwort: An Ben: „Satz 1 bleibt. Satz 2 ist falsch, geprobt wird donnerstags. In Satz 3 streiche ich ‚zum Glück‘. Satz 4 steht nirgends, frag bei der Band nach. Satz 5 ist deine Meinung. In Satz 6 sind es nicht die meisten.“ Für die Zeitung: „Die Schulband tritt am 3. Juli beim Schulfest auf. Sie übt donnerstags im Musikraum. Bei einer Umfrage unter 40 Befragten wurden Lieder aus Filmen am häufigsten gewünscht.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)

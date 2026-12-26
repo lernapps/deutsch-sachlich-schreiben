@@ -63,8 +63,7 @@ den Hauptteil gehört darum nur das Gesehene. Willst du eine Deutung trotzdem sa
 - **Wirkung**: Der Eindruck, den ein Bild auf dich macht.
 
 Auch die Wirkung ist dein Eindruck, aber ein wichtiger: Sie sagt, was das Bild mit dir macht. Sie steht am Schluss,
-ist als deine markiert („auf mich wirkt“) und hat einen Grund, den man im Bild findet: „Auf mich wirkt das Bild still,
-weil die Männer von mir weggehen und die Farben gedämpft sind.“
+ist als deine markiert („auf mich wirkt“) und hat einen Grund, den man im Bild findet: „Auf mich wirkt das Bild kalt, weil überall Schnee liegt und der Himmel graugrün ist.“
 
 **Merke:** Frag bei jedem Satz: Kann ich darauf zeigen? Wenn nicht, sag, dass du es so siehst, und warum.
 
