@@ -43,6 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Lies eine Erzählung und hol die wichtigen Schritte der Handlung heraus, in der richtigen Reihenfolge.
 
+Der Basissatz sagt, worum es geht. Danach will dein Leser wissen, was passiert. Wenn du einer Freundin eine Folge einer
+Serie erzählst und jedes Detail nennst, hört sie nach der dritten Minute nicht mehr zu.
+
 ### Lies und finde Stellen
 
 Johann Peter Hebel erzählt „Der kluge Richter“ (1811, im „Schatzkästlein des rheinischen Hausfreundes“, Tübingen, S. 58 bis 60; hier in heutiger
@@ -55,21 +58,15 @@ Ehrlichkeit, „das nämliche“ = dasselbe, „der Letztere“ = der zuletzt Ge
 
 ### Nur die Schritte
 
-Wer die Geschichte nicht kennt, braucht die **Handlungsschritte**: die Ereignisse, ohne die man den Rest nicht
-versteht. Du schreibst sie knapp und in der Reihenfolge, in der sie passieren.
+Am Anfang hast du drei Stellen markiert: den Auslöser, die falsche Behauptung und die Begründung im Urteil. Ohne sie
+verstünde niemand, warum der Streit ausgeht, wie er ausgeht.
 
 - **Handlungsschritt**: Ein Ereignis, das die Geschichte voranbringt. Fehlt es, versteht man den weiteren Verlauf nicht.
 
-Was kommt in die Zusammenfassung?:
-- Kommt rein | Bleibt draußen
-- Ein Mann verliert Geld. | Wie genau das Geld in das Tuch genäht war.
-- Der Finder bringt es zurück. | Was der Finder wörtlich sagt.
-- Der Richter entscheidet. | Dass der Erzähler das „nicht schön“ findet.
+Du schreibst diese Schritte knapp und in der Reihenfolge, in der sie passieren. „Ein Mann verliert Geld“ kommt hinein,
+wie das Geld in das Tuch genäht war, nicht. Was jemand wörtlich sagt und was der Erzähler davon hält, bleibt draußen.
 
-**Merke: Typischer Fehler**
-
-Du erzählst alles nach, Satz für Satz. Frag bei jeder Stelle: Würde die Geschichte ohne sie noch
-verständlich sein?
+**Merke:** Frag bei jeder Stelle: Würde man die Geschichte ohne sie noch verstehen? Dann lass sie weg.
 
 ### Sortieren und auswählen
 
@@ -159,6 +156,7 @@ verständlich sein?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Finder bringt das Geld dem Besitzer. – Ohne die Rückgabe gäbe es weder Lohn noch Streit.
+  - ✗ Das Geld war in ein Tuch eingenäht. – Wie das Geld verpackt war, ändert am Verlauf des Streits nichts.
   - ✗ Der Finder hat einen heitern Blick. – Eine Einzelheit über sein Aussehen, die nichts voranbringt.
   - ✓ Der Reiche behauptet, in dem Tuch seien 800 Taler gewesen. – Damit beginnt der Streit.
   - ✓ Der Richter entscheidet, dass das Geld nicht dem Reichen gehört. – Damit endet der Streit.
@@ -181,12 +179,15 @@ verständlich sein?
 
 ### Aufgabe drei-saetze
 
-- Aufgabe: Jetzt du. Gib die Handlung von „Der kluge Richter“ in höchstens vier Sätzen wieder, in eigenen Worten und ohne den Basissatz.
+- Aufgabe: Sina war krank und muss morgen über die Geschichte unten mitreden. Sie hat nur eine Minute. Gib ihr die Handlung in höchstens vier Sätzen, mit eigenen Worten und ohne Basissatz.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich nenne nur die wichtigen Schritte, in der richtigen Reihenfolge. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
-  - P2 (Inhalt) Ich schreibe mit eigenen Worten und nicht wörtlich ab. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
-  - P3 (Inhalt) Ich kommentiere nicht. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
-- Musterantwort: Zum Beispiel: „Ein reicher Mann verliert Geld und verspricht dem Finder eine Belohnung. Als ein ehrlicher Mann es ihm bringt, behauptet der Reiche, ein Teil fehle, um nicht zahlen zu müssen. Vor dem Richter bleiben beide dabei. Der Richter folgert, dass das Geld dann nicht dem Reichen gehören kann, und der Finder behält es.“
+  - P1 (Inhalt) Pia findet ihr Rad umgeworfen, mit einem Zettel, in dem Emil sich entschuldigt und ein Treffen vorschlägt. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
+  - P2 (Inhalt) Pia vermutet zuerst Absicht und geht trotzdem hin. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
+  - P3 (Inhalt) Emil ersetzt die Klingel und erklärt, dass es ein Versehen war, dann vertragen sie sich. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
+  - P4 (Inhalt) Abendessen, Uhrzeit, Äpfel und wörtliche Sätze kommen bei mir nicht vor. Quelle: [/inhaltsangabe/handlung/#regel](../../../inhaltsangabe/handlung/#regel)
+- Musterantwort: „Pia findet ihr Rad umgeworfen und darauf eine Entschuldigung von Emil mit der Bitte um ein Treffen. Sie glaubt, er habe das absichtlich getan, geht aber hin. Emil hat eine neue Klingel besorgt und erklärt, es sei ein Versehen gewesen. Daraufhin versöhnen sich die beiden.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#drei-saetze](../?via=tutor#drei-saetze)

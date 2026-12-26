@@ -43,7 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Bericht, Diagramme lesen und Quellen prüfen kurz wiederholt.
 
-Drei Dinge kennst du schon. Du brauchst sie für den informierenden Text.
+Du hast Briefe geschrieben und Bilder beschrieben. Jetzt informierst du andere aus Material, das sie nicht sehen. Was
+du dafür schon kannst, steht hier.
 
 Was du für dieses Kapitel mitbringst:
 - Das kannst du | So geht es kurz

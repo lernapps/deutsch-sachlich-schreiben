@@ -43,6 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Schreibziel und Adressat kurz wiederholt, mit dem Schreibfahrplan.
 
+Bald schreibst du an Menschen, die dich nicht kennen: an eine Schule, einen Verein, ein Amt. Damit sie antworten, musst
+du vor dem ersten Satz wissen, wer liest und was du erreichen willst. Das hast du schon einmal gelernt.
+
 **Schreibziel und Adressat:** Ich kann vor dem Schreiben klären, für wen und wozu ich schreibe, und meinen Text
 danach ausrichten. Der **Adressat** ist die Person, die deinen Text liest. Im Schreibfahrplan ist das Station 1.
 

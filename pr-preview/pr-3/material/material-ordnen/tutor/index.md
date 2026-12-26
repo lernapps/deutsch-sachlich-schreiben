@@ -43,22 +43,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du sammelst Angaben aus dem Material unter Teilthemen und legst eine Reihenfolge fest.
 
+Du weißt, welche Angaben in einen Text dürfen. Meistens liegen sie aber auf mehreren Zetteln durcheinander. Wer deinen
+Text liest, will schnell finden, was er wissen muss, etwa wann der Kiosk offen ist.
+
 ### Zettelchaos
 
 Du sollst neue fünfte Klassen über den Schulkiosk informieren. Dein Material sind drei Zettel: ein Aushang, eine
-Mail der Klasse 9b und eine Notiz aus dem Sekretariat. Auf jedem steht ein bisschen von allem.
+Mail der Klasse 9b und eine Notiz aus dem Sekretariat. 
+
+**Aushang:** „Kiosk neben dem Eingang zur Aula. Montags bis donnerstags belegte Brötchen.“
+
+**Mail der Klasse 9b:** „Wir verkaufen von Montag bis Donnerstag in der ersten großen Pause, seit März auch Obst. Ein Apfel kostet 30 Cent.“
+
+**Notiz:** „Der Kiosk ist bei der Aula. Wer helfen will, meldet sich im Sekretariat.“
 
 - Aufgabe `zettel-abschreiben` (unten)
 
-### Ordnen nach Teilthemen
+### Ordnen nach den Fragen der Lesenden
 
-- **Teilthema**: Ein Teilthema fasst die Angaben zusammen, die eine Frage der Lesenden beantworten, zum Beispiel „Wann und wo?“.
+Schreibst du die Zettel nacheinander ab, steht Gleiches doppelt und die Öffnungszeit irgendwo in der Mitte. Die Zettel
+sind nach ihren Absendern sortiert. Deine Leser haben aber Fragen: Wann und wo? Was gibt es? Wer macht mit? Nach diesen
+Fragen ordnest du.
 
-So gehst du vor:
-- Schritt | Beim Schulkiosk
-- 1. Alles Wichtige markieren | Zeiten, Ort, Angebot, Preise, Verkaufende
-- 2. Nach Teilthemen bündeln | Wann und wo · Was es gibt · Wer mitmacht
-- 3. Reihenfolge festlegen | Worum geht es? Dann die Teilthemen, am Schluss: So machst du mit
+- **Teilthema**: Die Angaben, die eine Frage der Lesenden beantworten, zum Beispiel „Wann und wo?“.
+
+Zuerst markierst du in allen Zetteln, was wichtig ist. Dann legst du jede Angabe in ein Teilthema, und zwar nur einmal.
+Was keine Frage beantwortet, bleibt draußen. Zum Schluss legst du die Reihenfolge fest: Worum geht es, dann die
+Teilthemen, am Ende, was die Lesenden tun können.
+
+**Merke:** Ordne nach dem, was jemand wissen will, nicht danach, wer es dir gesagt hat.
 
 ### Sortieren und ordnen
 
@@ -128,8 +141,7 @@ So gehst du vor:
   - Nr. 30: Alle Angaben gehören in einen Artikel über den Schulkiosk. Ordne jede Karte einem Abschnitt zu. Wann und wo · Was es gibt · Wer mitmacht - montags bis donnerstags - Klasse 9b verkauft - seit März auch Obst - in der ersten großen Pause - Helfende melden sich im Sekretariat - ein Apfel kostet 30 Cent → Lösung: - montags bis donnerstags → Wann und wo - Klasse 9b verkauft → Wer mitmacht - seit März auch Obst → Was es gibt - in der ersten großen Pause → Wann und wo - Helfende melden sich im Sekretariat → Wer mitmacht - ein Apfel kostet 30 Cent → Was es gibt
   - Nr. 31: Alle Angaben gehören in einen Artikel über den Schulkiosk. Ordne jede Karte einem Abschnitt zu. Wann und wo · Was es gibt · Wer mitmacht - seit März auch Obst - Helfende melden sich im Sekretariat - montags bis donnerstags - neben dem Eingang zur Aula - Brötchen mit Käse - Klasse 9b verkauft → Lösung: - seit März auch Obst → Was es gibt - Helfende melden sich im Sekretariat → Wer mitmacht - montags bis donnerstags → Wann und wo - neben dem Eingang zur Aula → Wann und wo - Brötchen mit Käse → Was es gibt - Klasse 9b verkauft → Wer mitmacht
   - Nr. 32: Alle Angaben gehören in einen Artikel über den Schulkiosk. Ordne jede Karte einem Abschnitt zu. Wann und wo · Was es gibt · Wer mitmacht - seit März auch Obst - Brötchen mit Käse - in der ersten großen Pause - Helfende melden sich im Sekretariat - neben dem Eingang zur Aula - ein Apfel kostet 30 Cent → Lösung: - seit März auch Obst → Was es gibt - Brötchen mit Käse → Was es gibt - in der ersten großen Pause → Wann und wo - Helfende melden sich im Sekretariat → Wer mitmacht - neben dem Eingang zur Aula → Wann und wo - ein Apfel kostet 30 Cent → Was es gibt
-  - Nr. 33: Alle Angaben gehören in einen Artikel über den Schulkiosk. Ordne jede Karte einem Abschnitt zu. Wann und wo · Was es gibt · Wer mitmacht - ein Apfel kostet 30 Cent - montags bis donnerstags - Helfende melden sich im Sekretariat - Brötchen mit Käse - neben dem Eingang zur Aula - Frau Aydın hilft beim Einkaufen → Lösung: - ein Apfel kostet 30 Cent → Was es gibt - montags bis donnerstags → Wann und wo - Helfende melden sich im Sekretariat → Wer mitmacht - Brötchen mit Käse → Was es gibt - neben dem Eingang zur Aula → Wann und wo - Frau Aydın hilft beim Einkaufen → Wer mitmacht
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe saetze-ordnen
 
@@ -171,18 +183,17 @@ So gehst du vor:
   - Nr. 29: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - Ein Apfel kostet zum Beispiel 30 Cent. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
   - Nr. 30: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. - Ein Apfel kostet zum Beispiel 30 Cent. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
   - Nr. 31: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Ein Apfel kostet zum Beispiel 30 Cent. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
-  - Nr. 32: Bring die Sätze in eine Reihenfolge, in der ein fremdes Kind den Artikel gut versteht. - Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. - An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. - Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. - Ein Apfel kostet zum Beispiel 30 Cent. - Wer beim Verkauf helfen möchte, meldet sich im Sekretariat. → Lösung: 1. An unserer Schule gibt es einen Kiosk, den Schülerinnen und Schüler selbst führen. 2. Er öffnet montags bis donnerstags in der ersten großen Pause neben der Aula. 3. Am selben Platz kann man in dieser Pause belegte Brötchen kaufen und seit März auch Obst. 4. Ein Apfel kostet zum Beispiel 30 Cent. 5. Wer beim Verkauf helfen möchte, meldet sich im Sekretariat.
-- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ueberschrift-waehlen
 
-- Aufgabe: Zu einem Abschnitt gehören: „zwei Bretter mit Spielen“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche Zwischenüberschrift passt?
+- Aufgabe: Zu einem Abschnitt gehören: „zwei Brettspiele“, „Bälle zum Ausleihen“, „eine Kiste mit Seilen“. Welche Zwischenüberschrift passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Was man ausleihen kann – Alle drei sind Dinge, die man ausleihen und benutzen kann.
   - ✗ Die tollsten Spiele der Schule – „Tollsten“ ist eine Wertung, und Bälle sind nicht nur Spiele.
   - ✗ Seit wann es die Ausleihe gibt – Darüber steht in den drei Angaben nichts.
-  - ✗ Bretter – Das nennt nur eine Angabe, nicht alle drei.
+  - ✗ Brettspiele – Das nennt nur eine Angabe, nicht alle drei.
 - Lösung: Was man ausleihen kann
 - Erklärung: Eine Zwischenüberschrift nennt das Gemeinsame aller Angaben darunter, ohne zu werten.
 - Link: [../?via=tutor#ueberschrift-waehlen](../?via=tutor#ueberschrift-waehlen)
@@ -215,12 +226,15 @@ So gehst du vor:
 
 ### Aufgabe teilthemen-selbst
 
-- Aufgabe: Jetzt du. Für neue Kinder sammelst du Angaben zur Schulbücherei: im Erdgeschoss · montags bis freitags in der ersten großen Pause · drei Bücher für vier Wochen · Leseecke mit Sitzsäcken · Wunschbuch an der Theke · Umfrage: am liebsten Krimis. Schreib drei Teilthemen auf, ordne jede Angabe einem zu und leg die Reihenfolge fest.
+- Aufgabe: Die Klasse bittet dich um einen Elternbrief zum Sportfest. Du hast nur die Zettel unten, und nicht alles davon gehört hinein. Schreib die Teilthemen mit ihren Angaben in der Reihenfolge auf, in der du sie schreiben würdest, und nenne, was du weglässt und warum.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Teilthema beantwortet eine Frage der Lesenden. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
-  - P2 (Inhalt) Jede Angabe steht genau einmal da. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
-  - P3 (Inhalt) Die Reihenfolge beginnt mit dem, was man zuerst wissen muss. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
-- Musterantwort: Zum Beispiel: 1. Wann und wo: Erdgeschoss, montags bis freitags, erste große Pause. 2. Ausleihen und wünschen: drei Bücher, vier Wochen, Wunschbuch. 3. Lesen vor Ort: Leseecke, Krimis sind beliebt.
+  - P1 (Inhalt) Unter „Wann und wo“ stehen 11. Juni, 8 bis 13 Uhr, Sportplatz und bei Regen die Sporthalle. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
+  - P2 (Inhalt) Turnschuhe und Trinkflasche stehen zusammen bei „Mitbringen“, nicht bei den Sportarten. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
+  - P3 (Inhalt) Der Kuchenstand mit der Meldung bei Frau Berg bis Montag steht am Schluss: Das können Eltern tun. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
+  - P4 (Inhalt) „Letztes Jahr war es super“ und das neue Auto von Herrn Kaya fehlen: Sie helfen den Eltern nicht. Quelle: [/material/material-ordnen/#regel](../../../material/material-ordnen/#regel)
+- Musterantwort: Worum: Sportfest. **Wann und wo:** 11. Juni, 8 bis 13 Uhr, Sportplatz, bei Regen Sporthalle, Siegerehrung um 12.30 Uhr. **Was passiert:** Laufen, Weitsprung, Staffel. **Mitbringen:** Turnschuhe, Trinkflasche. **So helfen Sie:** Kuchenstand, bis Montag bei Frau Berg melden. Weggelassen: die Meinung über letztes Jahr und das Auto, beides beantwortet keine Frage der Eltern.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#teilthemen-selbst](../?via=tutor#teilthemen-selbst)

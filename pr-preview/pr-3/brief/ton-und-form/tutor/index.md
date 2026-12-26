@@ -43,47 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Anrede, Wortwahl und Gruß passend zum Empfänger wählen und die Zeichen richtig setzen.
 
+Du kennst jetzt die Teile. Eine Nachricht kann alle haben und trotzdem schiefgehen: wenn sie klingt wie ein Befehl oder
+wie ein Chat. Dann wird aus „Ich brauche Hilfe“ schnell „Mit dem rede ich nicht“.
+
 ### Wie sprichst du sie an?
 
 - Aufgabe `anrede-waehlen` (unten)
 
-### Sachlich im Ton, genau in der Form
+### Der Ton richtet sich nach dem Gegenüber
 
-Wie sich der Ton mit dem Empfänger ändert:
-- Merkmal | an eine Freundin | an eine fremde Stelle
-- Anrede | Hi Mo, | Sehr geehrter Herr Kaya,
-- Du oder Sie | du | Sie
-- Wunsch | Schick mal! | Könnten Sie mir … schicken?
-- Schluss | Bis dann | Mit freundlichen Grüßen
+„Hi Aylin!“ wäre bei einer Freundin richtig. Falsch wird es, weil Frau Demir Nele nicht kennt: Der Ton zeigt, wie ihr
+zueinander steht. An fremde Menschen und Stellen schreibst du „Sie“, bittest statt zu befehlen („Könnten Sie mir …
+schicken?“ statt „Schick mal!“) und lässt Umgangssprache, Vorwürfe und Drängen wie „sofort“ weg. Kennst du den Namen
+nicht, schreibst du „Sehr geehrte Damen und Herren,“.
 
-- **Grußformel**: Die Grußformel ist die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“.
+- **Grußformel**: Die feste Zeile vor deinem Namen, zum Beispiel „Mit freundlichen Grüßen“ oder „Freundliche Grüße“.
 
-Kennst du den Namen nicht, schreibst du „Sehr geehrte Damen und Herren,“.
+Auch für die Zeichen gibt es feste Regeln: Nach der Anrede steht ein **Komma**,
+und du schreibst **klein** weiter, außer bei Nomen und Namen („Sehr geehrter Herr Kaya, / ich möchte …“). Betreff und
+Grußformel stehen frei in einer Zeile und bekommen **keinen Punkt**. **Sie, Ihnen, Ihr** schreibst du groß, wenn du die
+Person damit ansprichst.
 
-Sachlich heißt auch: **kein Vorwurf** („Ihnen ist das ja egal“), **kein Drängen** („endlich“, „sofort“) und
-**keine Ausrufezeichen** im Betreff.
-
-Für die Zeichen gilt:
-
-- Nach der Anrede steht ein **Komma**. Danach schreibst du **klein** weiter, außer bei Nomen und Namen.
-- Nach **Betreff** und **Grußformel** steht **kein Punkt**: Sie stehen frei in einer eigenen Zeile.
-- **Sie, Ihnen, Ihr** schreibst du groß, wenn du die Person damit ansprichst.
-
-**Beispiel: So sieht es richtig aus**
-
-Anmeldung zur Schach-AG
-
-Sehr geehrter Herr Kaya,
-
-ich möchte mich anmelden. Könnten Sie mir den Termin nennen?
-
-Mit freundlichen Grüßen
-
-Lio Hartmann
-
-**Merke: Typischer Fehler**
-
-„Sehr geehrter Herr Kaya, Ich möchte …“: Die Anrede endet mit Komma, der Satz geht weiter. Also „ich“.
+**Merke:** Stell dir vor, du sagst deinen Satz der Person ins Gesicht. Würdest du das so tun?
 
 ### Ton und Form prüfen
 
@@ -99,7 +80,7 @@ Lio Hartmann
 
 ### Aufgabe anrede-waehlen
 
-- Aufgabe: Du schreibst an die Leiterin der Stadtbücherei, Aylin Demir. Du kennst sie nicht. Welche Anrede passt?
+- Aufgabe: Nele fragt per Mail nach einem Platz im Lesekreis. Alles stimmt, nur die Anrede „Hi Aylin!“ wirkt seltsam. Sie schreibt an die Leiterin der Stadtbücherei, Aylin Demir, die sie nicht kennt. Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Hallo Frau Demir! – „Hallo“ klingt wie unter Bekannten. Sie kennt dich nicht.
@@ -213,20 +194,23 @@ Lio Hartmann
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Leider kriegt die Stadt anscheinend nicht mal eine Dusche hin. – Höflich klingende Wörter, aber ein Vorwurf an die Stadt.
   - ✗ Die Dusche ist total hinüber, bitte sofort reparieren! – „Total hinüber“ ist Umgangssprache, „sofort“ mit Ausrufezeichen ein Befehl.
-  - ✓ Seit drei Wochen ist die Dusche in der Sporthalle defekt. – Der Satz nennt, was kaputt ist, wo und seit wann, ohne Ärger.
+  - ✓ Seit mehreren Wochen ist die Dusche in der Sporthalle defekt. – Der Satz nennt, was kaputt ist, wo und seit wann, ohne Ärger.
   - ✗ Mit der Dusche in der Halle stimmt irgendwie etwas nicht. – Ruhig im Ton, aber ungenau: Das Amt erfährt weder was noch seit wann.
-- Lösung: Seit drei Wochen ist die Dusche in der Sporthalle defekt.
+- Lösung: Seit mehreren Wochen ist die Dusche in der Sporthalle defekt.
 - Erklärung: Sachlich heißt: genau sagen, was los ist, ohne Vorwurf und Umgangssprache.
 - Link: [../?via=tutor#satz-ersetzen](../?via=tutor#satz-ersetzen)
 
 ### Aufgabe umschreiben
 
-- Aufgabe: Jetzt formulierst du selbst. Jemand will an den Leiter eines Jugendzentrums, Herrn Novak, schreiben: „hey, wann habt ihr eigentlich offen? will mal vorbeikommen lg“. Schreib daraus eine sachliche Nachricht mit Anrede, zwei Sätzen und Gruß. Unterschreib mit „Alex Muster“.
+- Aufgabe: Der Fußballplatz am Ahornweg ist abgesperrt. Dein Freund Jo will dem Platzwart, Herrn Kaya, diesen Entwurf schicken. Er bittet dich, ihn vorher zu lesen. Am Tor hängt ein Aushang. Schreib Jo eine bessere Fassung mit Betreff.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Anrede und Gruß passen zu jemandem, den ich nicht kenne. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
-  - P2 (Inhalt) Ich frage in der Sie-Form, ohne Umgangssprache. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
-  - P3 (Inhalt) Nach der Anrede steht ein Komma und es geht klein weiter; nach dem Gruß steht kein Punkt. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
-- Musterantwort: Sehr geehrter Herr Novak, ich würde gern einmal ins Jugendzentrum kommen. Könnten Sie mir sagen, wann es geöffnet ist? Mit freundlichen Grüßen Alex Muster
+  - P1 (Inhalt) Meine Fassung fordert nicht, den Platz sofort zu öffnen, weil der Rasen neu gesät ist. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
+  - P2 (Inhalt) Sie fragt nach dem, was Jo braucht: wo oder wann die Gruppe bis zum 20. März trotzdem spielen kann. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
+  - P3 (Inhalt) „Schon wieder“, „total unfair“ und „sofort“ sind weg, und Herr Kaya wird gesiezt. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
+  - P4 (Inhalt) Nach der Anrede steht ein Komma und es geht klein weiter; nach dem Gruß steht kein Punkt. Quelle: [/brief/ton-und-form/#regel](../../../brief/ton-und-form/#regel)
+- Musterantwort: **Betreff:** Gesperrter Platz am Ahornweg Sehr geehrter Herr Kaya, der Aushang sagt, dass der Platz bis zum 20. März gesperrt ist, weil der Rasen neu gesät wurde. Wir treffen uns montags zum Fußballspielen. Gibt es in dieser Zeit einen anderen Platz, den wir nutzen dürfen? Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen Jo Lind
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)
