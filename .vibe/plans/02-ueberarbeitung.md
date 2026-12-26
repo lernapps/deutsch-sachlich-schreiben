@@ -186,12 +186,17 @@ Recap-Seiten: erster Absatz mit Anschluss und Wozu.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit: Explore, Plan, Code abgeschlossen; Vorschau-PR offen und geprüft. Checkpoints Recherche, Plan und Musterseite von der Orchestrator-Session beantwortet. Merge macht die Orchestrator-Session.
+
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0; alle Rückmeldungen kamen von der Orchestrator-Session.
+
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Neue Lagen, Geschichten und die Zeichnung `park.svg` selbst erfunden.
+- Lernenden- und Fachprüfung in einem Durchgang (Fable); nach dessen Funden keine zweite Prüfung.
+- Nicht geändert: zwei Karten im Schreibfahrplan, die der Prüfer als Kleinigkeit nannte; Kennungen einiger Übungen.
+
