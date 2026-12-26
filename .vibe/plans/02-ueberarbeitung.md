@@ -135,7 +135,7 @@ Recap-Seiten: erster Absatz mit Anschluss und Wozu.
       skill `lernapps-explainer` names for this app's content.
 - [x] (skipped: scope steht seit der ersten Version und bleibt) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] brief (formeller-brief): teile, ton-und-form, brief-pruefen, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
+- [x] brief (formeller-brief): teile, ton-und-form, brief-pruefen, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [ ] bild (bildbeschreibung): verorten mit neuer Zeichnung, aufbau, sehen-und-wirkung, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [ ] material (informierender-text-aus-material): herkunft, material-ordnen, text-schreiben, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [ ] wiedergeben (paraphrasieren): sinn-behalten, kennzeichnen, eigene-wiedergabe, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten

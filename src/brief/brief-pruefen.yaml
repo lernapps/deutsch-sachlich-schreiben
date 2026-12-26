@@ -6,6 +6,31 @@ scope: |
   Du planst eine sachliche E-Mail mit dem Schreibfahrplan und prüfst sie mit der ersten Frage der Checkliste der
   Sachlichkeit: Passt mein Ton zum Empfänger? Betreff, Anrede, Wortwahl und Grußformel gehören dazu.
 blocks:
+  - type: text
+    text: |
+      Teile und Ton kennst du. Beim eigenen Schreiben hast du aber alles auf einmal im Kopf, und dabei rutscht leicht etwas
+      durch. Deshalb planst du zuerst und liest am Ende noch einmal mit den Augen der Person, die deine Nachricht bekommt.
+  - type: section
+    id: einstieg
+    title: "Alles da, und trotzdem?"
+    blocks:
+      - type: single-choice
+        id: zwei-mails
+        text: "Zwei Mails an einen Verein haben Betreff, Anrede, Gruß und alle Kommas richtig. A: „Sie müssen mir heute noch sagen, wann Training ist.“ B: „Können Sie mir sagen, wann Training ist?“ Warum antwortet die Jugendleiterin auf B wohl lieber?"
+        options:
+          - text: B bittet höflich, A befiehlt und setzt eine Frist.
+            correct: true
+            info: "„Sie müssen“ und „heute noch“ klingen wie ein Befehl."
+          - text: B ist kürzer, und kurze Mails liest man lieber.
+            correct: false
+            info: "B ist nur wenig kürzer. Der Unterschied liegt darin, wie die Person angesprochen wird."
+          - text: In B steht das Wort Training weiter hinten im Satz.
+            correct: false
+            info: "Wo das Wort steht, ändert nichts daran, ob jemand bittet oder befiehlt."
+          - text: A hat keine Grußformel und wirkt deshalb unfertig.
+            correct: false
+            info: "Beide Mails haben eine Grußformel."
+        explanation: "Richtige Form reicht nicht. Auch der Ton muss zum Gegenüber passen."
   - type: section
     id: plan
     title: Plane deinen Weg
@@ -42,13 +67,16 @@ blocks:
             - { "seed": 1, "answer": { "leser": 2, "angaben": 2, "ohr": 4, "ton": 4, "betreff": 3 } }
   - type: section
     id: regel
-    title: Die erste Frage
+    title: "Die erste Frage vor dem Abschicken"
     blocks:
       - type: text
         text: |
-          Ab jetzt sammelst du die **Checkliste der Sachlichkeit**: Fragen, mit denen du einen Text vor dem Abschicken
-          prüfst. Die erste heißt: **Passt mein Ton zum Empfänger?** Lies dafür Betreff, Anrede, jeden Satz und die
-          Grußformel. Stell dir vor, du sagst den Satz der Person ins Gesicht.
+          Mail A war formal richtig und trotzdem unfreundlich. Solche Stellen findest du, wenn du beim Lesen eine bestimmte
+          Frage stellst: **Passt mein Ton zum Empfänger?** Du liest dafür Betreff, Anrede, jeden Satz und die Grußformel. Aus
+          „Ihr müsst mir unbedingt bis morgen antworten!“ wird dann „Ich freue mich über Ihre Antwort bis Freitag.“
+
+          Es ist die erste Frage deiner **Checkliste der Sachlichkeit**. In jedem Kapitel kommt eine dazu. So hast du am Ende
+          ein Werkzeug für jeden sachlichen Text.
       - type: vue-component
         id: liste-1
         component: ChecklisteAnzeige
@@ -58,13 +86,6 @@ blocks:
           texte: { data: meldungen }
         nojs: |
           Die erste Frage der Checkliste der Sachlichkeit: Passt mein Ton zum Empfänger?
-      - type: example
-        title: Ein Satz, der durchfällt
-        blocks:
-          - type: text
-            text: |
-              In einer Mail an den Verein: „Ihr müsst mir unbedingt bis morgen antworten!“ Das ist ein Befehl im
-              Du-Ton. Besser: „Ich freue mich über Ihre Antwort bis Freitag.“
   - type: section
     id: uebung
     title: Finde den falschen Ton
@@ -113,37 +134,37 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Sportverein Blau-Weiß hat eine Jugendgruppe für Tischtennis. Du möchtest einmal zur Probe mitmachen. Du
-          weißt noch nicht, an welchem Tag trainiert wird. Die Jugendleiterin heißt Frau Sander.
+          Du möchtest beim Sportverein Blau-Weiß Tischtennis ausprobieren. Donnerstags kannst du nicht, da hast du
+          Musikschule.
       - type: open-task
         id: eigene-mail
         task: |
-          Schreib die E-Mail an Frau Sander, mit Betreff. Plane zuerst, schreib dann und prüf die erste Frage der
-          Checkliste. Deinen echten Namen brauchst du nicht: Unterschreib mit „Alex Muster“.
+          Schreib die E-Mail an die Jugendleiterin Frau Sander, mit Betreff. Lies zuerst den Aushang: Was du dort schon erfährst,
+          fragst du nicht. Plane, schreib und prüf die erste Frage der Checkliste. Deinen echten Namen brauchst du nicht:
+          Unterschreib mit „Alex Muster“.
+        material:
+          - type: text
+            text: |
+              *Aushang Blau-Weiß (ausgedacht)*
+
+              **Tischtennis für Jugendliche** von 11 bis 14 Jahren, Halle an der Gartenstraße. Bitte Hallenschuhe mitbringen,
+              Schläger kann man ausleihen. Zum Probetraining bei Jugendleiterin Frau Sander anmelden.
         points:
-          - {
-              text: "Meine Mail hat Betreff, Anrede, Text, Grußformel und Name in dieser Reihenfolge.",
-              source: /brief/teile/#regel,
-            }
-          - {
-              text: "Der Betreff nennt kurz das Anliegen, der Text sagt, was ich möchte, und fragt nach dem Trainingstag.",
-              source: /brief/teile/#regel,
-            }
-          - {
-              text: "Mein Ton passt: Sie-Form, Bitte statt Befehl, keine Umgangssprache.",
-              source: /brief/ton-und-form/#regel,
-            }
-          - {
-              text: "Nach der Anrede steht ein Komma und es geht klein weiter; nach Betreff und Grußformel steht kein Punkt.",
-              source: /brief/ton-und-form/#regel,
-            }
+          - text: "Ich sage, dass ich zum Probetraining kommen möchte, und melde mich damit an."
+            source: /brief/brief-pruefen/#regel
+          - text: "Ich frage nach Tag und Uhrzeit, denn beides steht nicht auf dem Aushang, und sage, dass ich donnerstags nicht kann."
+            source: /brief/brief-pruefen/#regel
+          - text: "Ich frage nicht nach Alter, Halle, Schuhen oder Schlägern, denn das steht schon am Aushang."
+            source: /brief/brief-pruefen/#regel
+          - text: "Mein Ton passt: Sie-Form, Bitte statt Befehl, keine Umgangssprache."
+            source: /brief/ton-und-form/#regel
         solution: |
-          Betreff: Probetraining Tischtennis
+          Betreff: Anmeldung zum Probetraining Tischtennis
 
           Sehr geehrte Frau Sander,
 
-          ich interessiere mich für Ihre Jugendgruppe und möchte gern einmal zur Probe mitmachen. An welchem Tag und um
-          wie viel Uhr wird trainiert? Muss ich eigene Schläger mitbringen?
+          ich möchte gern zum Probetraining in Ihre Jugendgruppe kommen. An welchem Tag und um wie viel Uhr wird trainiert?
+          Donnerstags kann ich leider nicht.
 
           Vielen Dank für Ihre Antwort.
 

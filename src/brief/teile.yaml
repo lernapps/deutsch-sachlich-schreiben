@@ -8,6 +8,11 @@ scope: |
   Empfängers, Betreff, Anrede, Text, Grußformel, Name. Absender und Datum ergänzt das Mailprogramm. Maße und Abstände
   lehrt die App nicht.
 blocks:
+  - type: text
+    text: |
+      Eine Nachricht an Freunde kennst du gut. An eine Schule, einen Verein oder ein Amt zu schreiben ist anders: Dort liest
+      dich jemand, der dich nicht kennt, viele Nachrichten bekommt und antworten soll. Damit das klappt, braucht deine
+      Nachricht bestimmte Teile.
   - type: section
     id: einstieg
     title: Zwei Nachrichten an die Schule
@@ -27,7 +32,7 @@ blocks:
 
           Mit freundlichen Grüßen
 
-          Kim Berger, Klasse 8a“
+          Kim Berger“
       - type: single-choice
         id: worum-geht-es
         text: Frau Winter sieht zuerst nur eine Zeile. Welche Zeile aus Nachricht B sagt ihr sofort, worum es geht?
@@ -47,38 +52,33 @@ blocks:
         explanation: "Diese Zeile heißt **Betreff**. Sie steht über der Nachricht und nennt kurz das Thema."
   - type: section
     id: regel
-    title: Die Teile und ihre Reihenfolge
+    title: "Jeder Teil beantwortet eine Frage"
     blocks:
-      - type: definition
-        term: Betreff
-        explanation: "Der Betreff ist eine kurze Zeile über der Anrede, die das Thema nennt. Er ist kein ganzer Satz."
       - type: text
-        text: Anrede und Grußformel stehen in eigenen Zeilen. Nach der Grußformel steht kein Punkt.
+        text: |
+          Nachricht A und B wollen dasselbe. Aber bei B weiß Frau Winter schon nach einer Zeile, worum es geht, wer schreibt und
+          was sie tun soll. Das liegt nicht am schönen Klang, sondern an den **Teilen**: Jeder beantwortet eine Frage der Person,
+          die liest.
+      - type: definition
+        term: "Betreff"
+        explanation: "Eine kurze Zeile über der Anrede, die das Thema nennt. Sie ist kein ganzer Satz."
+      - type: text
+        text: |
+          Der **Betreff** sagt, worum es geht. „Hallo“ verrät darüber nichts. Die **Anrede** zeigt, dass Frau Winter gemeint ist.
+          Im **Text** steht, was du willst. Die **Grußformel** („Mit freundlichen Grüßen“) und dein **Name** beenden die
+          Nachricht und zeigen, von wem sie kommt. Nach der Grußformel steht kein Punkt.
+
+          Ein Brief auf Papier braucht noch mehr, weil kein Programm etwas einträgt: deinen **Absender**, damit man antworten
+          kann, **Ort und Datum**, damit „nächste Woche“ verständlich bleibt, und den **Empfänger**.
       - type: figure
         image: images/brief-aufbau.svg
         alt: "Ein Brief von oben nach unten: Absender, Ort und Datum, Empfänger, Betreff, Anrede, Text, Grußformel, Unterschrift."
-        caption: "So ist ein sachlicher Brief aufgebaut. Ort und Datum stehen oft auch neben oder unter dem Empfänger."
+        caption: "So ist ein Brief aufgebaut. Ort und Datum stehen oft auch neben oder unter dem Empfänger. In der E-Mail trägt das Programm Absender und Datum selbst ein, oben steht nur die Adresse."
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: text
         text: |
-          Jeder Teil hat eine Aufgabe: Mit dem **Absender** kann man antworten, der **Empfänger** zeigt, für wen der Brief
-          ist. Die **Anrede** spricht diese Person an, die **Grußformel** beendet den Brief.
-      - type: table
-        caption: Die E-Mail ist kürzer, weil das Mailprogramm Absender und Datum selbst einträgt.
-        header: ["Teil der E-Mail", "Beispiel"]
-        rows:
-          - ["An", "die Adresse der Schulleitung"]
-          - ["Betreff", "Fahrradständer fehlen"]
-          - ["Anrede", "Sehr geehrte Frau Winter,"]
-          - ["Text", "am Hintereingang finden viele Räder keinen Platz. …"]
-          - ["Grußformel und Name", "Mit freundlichen Grüßen / Kim Berger, Klasse 8a"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Eine E-Mail ohne Betreff oder mit dem Betreff „Hallo“: Niemand sieht, worum es geht.
+          **Merke:** Überleg bei jedem Teil: Welche Frage hätte die Person ohne ihn?
   - type: section
     id: uebung
     title: Setz Brief und E-Mail zusammen
@@ -145,15 +145,33 @@ blocks:
       - type: open-task
         id: kopf-formulieren
         task: |
-          Jetzt formulierst du selbst. Du willst die Leiterin der Stadtbücherei, Frau Demir, fragen, ob deine Klasse an
-          einem Vormittag zu Besuch kommen darf. Schreib nur den Betreff, die Anrede und die Grußformel.
+          Jona will mit der Klasse in die Stadtbücherei. Er schickt dir seine Notizen und bittet: „Mach daraus die E-Mail an die
+          Leiterin, ich komme nicht weiter.“ Schreib die ganze E-Mail mit Betreff, Anrede, Text, Grußformel und Name. Was nicht
+          hineingehört, lässt du weg.
+        material:
+          - type: text
+            text: |
+              *Jonas Notizen (ausgedacht)*
+
+              Leiterin: Frau Demir · Besuch am 14. Januar · wir sind 26 · Führung wäre gut · morgen Mathearbeit, stöhn ·
+              Antwort bis 8. Januar, sonst planen wir um · danach Eis essen? · ich heiße Jona Weber
         points:
-          - { text: "Mein Betreff nennt in wenigen Wörtern das Anliegen.", source: /brief/teile/#regel }
-          - { text: "Meine Anrede spricht Frau Demir mit Nachnamen an.", source: /brief/teile/#einstieg }
-          - { text: "Meine Grußformel steht in einer eigenen Zeile, ohne Punkt.", source: /brief/teile/#regel }
+          - text: "Mein Betreff nennt den Besuch der Klasse in der Bücherei, nicht nur „Frage“ oder „Hallo“."
+            source: /brief/teile/#regel
+          - text: "Die Anrede richtet sich an Frau Demir, und am Ende steht Jonas Name."
+            source: /brief/teile/#regel
+          - text: "Im Text stehen der 14. Januar, 26 Personen, der Wunsch nach einer Führung und die Bitte um Antwort bis 8. Januar."
+            source: /brief/teile/#regel
+          - text: "Die Mathearbeit und das Eis nach dem Besuch kommen nicht vor, weil Frau Demir damit nichts anfangen kann."
+            source: /brief/teile/#regel
         solution: |
-          Besuch unserer Klasse in der Bücherei
+          **Betreff:** Besuch unserer Klasse am 14. Januar
 
           Sehr geehrte Frau Demir,
 
+          unsere Klasse möchte am 14. Januar mit 26 Personen die Stadtbücherei besuchen. Könnten Sie uns dabei durch die
+          Bücherei führen? Bitte antworten Sie uns bis zum 8. Januar, damit wir planen können.
+
           Mit freundlichen Grüßen
+
+          Jona Weber
