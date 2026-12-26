@@ -17,7 +17,7 @@ import {
 
 const werke = parse(raw) as Props["werke"];
 const blocks = (parse(page) as { blocks: { blocks: { component?: string; props?: { texte: Texte } }[] }[] }).blocks;
-const texte = blocks.flatMap((s) => s.blocks).find((b) => b.component === "Basissatz")!.props!.texte;
+const texte = blocks.flatMap((s) => s.blocks ?? []).find((b) => b.component === "Basissatz")!.props!.texte;
 
 test("Daten: Thema und Einzelheiten beginnen mit „um“, kein Eintrag doppelt", () => {
   for (const w of werke) {

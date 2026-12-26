@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: ueberarbeitung
@@ -139,7 +139,7 @@ Recap-Seiten: erster Absatz mit Anschluss und Wozu.
 - [x] bild (bildbeschreibung): verorten mit neuer Zeichnung, aufbau, sehen-und-wirkung, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [x] material (informierender-text-aus-material): herkunft, material-ordnen, text-schreiben, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [x] wiedergeben (paraphrasieren): sinn-behalten, kennzeichnen, eigene-wiedergabe, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
-- [ ] inhaltsangabe (basissatz, inhaltsangabe): vier Seiten, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
+- [x] inhaltsangabe (basissatz, inhaltsangabe): vier Seiten, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

@@ -7,15 +7,17 @@ scope: |
   Sachlichkeit prüfen: Basissatz, wichtige Handlungsschritte, Präsens, keine wörtliche Rede, keine Wertung. Zum Schluss
   eine E-Mail an einen Verein mit allen fünf Fragen der Checkliste prüfen und verbessern.
 blocks:
+  - type: text
+    text: |
+      Basissatz, Handlungsschritte und das sachliche Berichten hast du einzeln geübt. Jetzt brauchst du alles zusammen, so wie
+      in der Schule oder wenn du jemandem eine Geschichte so erklärst, dass er sie nicht lesen muss, um mitzureden.
+
+      Diese Wörter kommen vor: „Irden“ heißt aus Ton. „Schalt“ heißt schimpfte. Ein „Heller“ ist eine kleine Münze. Ein „Tröglein“ ist ein kleiner Futtertrog. „Alsofort“ heißt sofort.
+  # reading-text
   - type: section
     id: lesen
     title: Die Geschichte
     blocks:
-      - type: text
-        text: |
-          Diese Wörter kommen vor: „Irden“ heißt aus Ton. „Schalt“ heißt schimpfte. Ein „Heller“ ist eine kleine Münze. Ein
-          „Tröglein“ ist ein kleiner Futtertrog. „Alsofort“ heißt sofort.
-      # reading-text
       - type: quote
         source: https://de.wikisource.org/wiki/Der_alte_Gro%C3%9Fvater_und_der_Enkel_(1857)
         licence: gemeinfrei
@@ -96,27 +98,26 @@ blocks:
       - type: open-task
         id: inhaltsangabe-grosvater
         task: |
-          Schreib eine Inhaltsangabe zu „Der alte Großvater und der Enkel“ von sechs bis neun Sätzen für jemanden, der die
-          Geschichte nicht kennt. Beginne mit dem Basissatz.
+          Ein Freund soll morgen über „Der alte Großvater und der Enkel“ mitreden und kennt das Märchen nicht. Schreib ihm eine
+          Inhaltsangabe von sechs bis neun Sätzen. Beginne mit dem Basissatz.
         points:
-          - { text: "Ich beginne mit dem Basissatz aus fünf Angaben.", source: /inhaltsangabe/basissatz/#regel }
-          - {
-              text: "Ich nenne die wichtigen Handlungsschritte in der richtigen Reihenfolge.",
-              source: /inhaltsangabe/handlung/#regel,
-            }
-          - { text: "Ich schreibe im Präsens, Früheres im Perfekt.", source: /inhaltsangabe/maengel/#regel }
-          - { text: "Ich habe keine wörtliche Rede und keine Wertung.", source: /inhaltsangabe/maengel/#regel }
-          - {
-              text: "Ich schreibe mit eigenen Worten, und jede Angabe steht in der Geschichte.",
-              source: /material/herkunft/#regel,
-            }
+          - text: "Der Basissatz nennt Märchen, Titel, Brüder Grimm, 1857 und als Thema etwa den Respekt vor alten Menschen."
+            source: /inhaltsangabe/basissatz/#regel
+          - text: "Der alte Mann verschüttet beim Essen, muss deshalb hinter dem Ofen essen und bekommt später eine hölzerne Schüssel."
+            source: /inhaltsangabe/handlung/#regel
+          - text: "Der Enkel baut einen Trog, aus dem seine Eltern später essen sollen. Ohne diesen Schritt versteht man die Wende nicht."
+            source: /inhaltsangabe/handlung/#regel
+          - text: "Am Schluss holen Sohn und Frau den Großvater zurück an den Tisch."
+            source: /inhaltsangabe/handlung/#regel
+          - text: "Alles im Präsens, ohne wörtliche Rede und ohne „leider“ oder „gemein“."
+            source: /inhaltsangabe/maengel/#regel
         solution: |
-          In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt
-          vor alten Menschen. Ein sehr alter Mann verschüttet beim Essen oft seine Suppe. Sein Sohn und dessen Frau ekeln
-          sich davor und setzen ihn hinter den Ofen. Als ihm eine Schüssel zerbricht, schimpft die Frau und kauft ihm eine
-          hölzerne. Später trägt der vierjährige Enkel kleine Bretter zusammen. Auf die Frage des Vaters erklärt er, er
-          mache einen Trog, aus dem seine Eltern essen sollen, wenn er groß sei. Da sehen Sohn und Frau einander an,
-          beginnen zu weinen und holen den Großvater wieder an den Tisch.
+          In dem Märchen „Der alte Großvater und der Enkel“ der Brüder Grimm in der Fassung von 1857 geht es um den Respekt vor
+          alten Menschen. Ein sehr alter Mann verschüttet beim Essen oft seine Suppe. Sein Sohn und dessen Frau ekeln sich davor
+          und setzen ihn hinter den Ofen. Als ihm eine Schüssel zerbricht, schimpft die Frau und kauft ihm eine hölzerne. Später
+          trägt der vierjährige Enkel kleine Bretter zusammen. Auf die Frage des Vaters erklärt er, er mache einen Trog, aus dem
+          seine Eltern essen sollen, wenn er groß sei. Da sehen Sohn und Frau einander an, beginnen zu weinen und holen den
+          Großvater wieder an den Tisch.
   - type: section
     id: fuenf-fragen
     title: Prüfen mit der Checkliste
@@ -173,22 +174,19 @@ blocks:
           lesen. Die Geschichte dauert nur fünf Minuten. Es war ein alter Mann, dem zitterten die Knie, und das war echt
           traurig. Meldet euch!“
 
-          Prüfe den Entwurf mit allen fünf Fragen. Schreib zu jeder Frage den Mangel auf und dann eine bessere E-Mail.
+          Der Entwurf soll heute raus. Prüf ihn mit allen fünf Fragen, schreib zu jeder den Mangel auf und dann die E-Mail, die
+          du wirklich abschicken würdest.
         points:
-          - {
-              text: "Frage 1: Betreff, Anrede, Ton und Gruß passen zu einem Verein.",
-              source: /brief/brief-pruefen/#regel,
-            }
-          - {
-              text: "Frage 2: Ich sage zuerst, worum es geht, und gebe nichts Gedeutetes als gesehen aus.",
-              source: /bild/sehen-und-wirkung/#regel,
-            }
-          - { text: "Frage 3: Datum und Angaben stimmen mit dem Flyer überein.", source: /material/herkunft/#regel }
-          - {
-              text: "Frage 4: Miras Aussage ist als fremde Aussage erkennbar.",
-              source: /wiedergeben/eigene-wiedergabe/#regel,
-            }
-          - { text: "Frage 5: Die Geschichte steht im Präsens, ohne Wertung.", source: /inhaltsangabe/maengel/#regel }
+          - text: "Betreff, Anrede und Gruß passen zu einem Verein, ohne „Hey“ und „Meldet euch“."
+            source: /brief/brief-pruefen/#regel
+          - text: "Ich melde uns für den 16. Mai an, nicht für den 26. Mai wie im Entwurf."
+            source: /material/herkunft/#regel
+          - text: "Der Fuchs, der sich „freut“, ist weg: Das ist gedeutet und für die Anmeldung unwichtig."
+            source: /bild/sehen-und-wirkung/#regel
+          - text: "Die fünf Minuten sind als Miras Aussage erkennbar."
+            source: /wiedergeben/eigene-wiedergabe/#regel
+          - text: "Zur Geschichte schreibe ich im Präsens, worum es geht, ohne „echt traurig“."
+            source: /inhaltsangabe/maengel/#regel
         solution: |
           Die Mängel: „Hey“ und „Meldet euch“ sind zu locker (1). Der Fuchs „freut sich“ ist gedeutet, und der Anlass kommt
           zu spät (2). Der Flyer sagt 16. Mai, nicht 26. Mai (3). Miras Angabe steht wie eigenes Wissen da (4). „Es war …,

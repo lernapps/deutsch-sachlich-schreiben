@@ -7,6 +7,10 @@ scope: |
   in der Reihenfolge der Ereignisse. Beispiel: Johann Peter Hebel, „Der kluge Richter“ (1811). Nicht Einzelheiten,
   Gespräche im Wortlaut oder Kommentare des Erzählers.
 blocks:
+  - type: text
+    text: |
+      Der Basissatz sagt, worum es geht. Danach will dein Leser wissen, was passiert. Wenn du einer Freundin eine Folge einer
+      Serie erzählst und jedes Detail nennst, hört sie nach der dritten Minute nicht mehr zu.
   - type: section
     id: einstieg
     title: Lies und finde Stellen
@@ -55,29 +59,21 @@ blocks:
             - { seed: 3, answer: [{ quote: So sprach der Richter }] }
   - type: section
     id: regel
-    title: Nur die Schritte
+    title: "Nur die Schritte"
     blocks:
       - type: text
         text: |
-          Wer die Geschichte nicht kennt, braucht die **Handlungsschritte**: die Ereignisse, ohne die man den Rest nicht
-          versteht. Du schreibst sie knapp und in der Reihenfolge, in der sie passieren.
+          Am Anfang hast du drei Stellen markiert: den Auslöser, die falsche Behauptung und die Begründung im Urteil. Ohne sie
+          verstünde niemand, warum der Streit ausgeht, wie er ausgeht.
       - type: definition
-        term: Handlungsschritt
+        term: "Handlungsschritt"
         explanation: "Ein Ereignis, das die Geschichte voranbringt. Fehlt es, versteht man den weiteren Verlauf nicht."
-      - type: table
-        caption: Was kommt in die Zusammenfassung?
-        header: ["Kommt rein", "Bleibt draußen"]
-        rows:
-          - ["Ein Mann verliert Geld.", "Wie genau das Geld in das Tuch genäht war."]
-          - ["Der Finder bringt es zurück.", "Was der Finder wörtlich sagt."]
-          - ["Der Richter entscheidet.", "Dass der Erzähler das „nicht schön“ findet."]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Du erzählst alles nach, Satz für Satz. Frag bei jeder Stelle: Würde die Geschichte ohne sie noch
-              verständlich sein?
+      - type: text
+        text: |
+          Du schreibst diese Schritte knapp und in der Reihenfolge, in der sie passieren. „Ein Mann verliert Geld“ kommt hinein,
+          wie das Geld in das Tuch genäht war, nicht. Was jemand wörtlich sagt und was der Erzähler davon hält, bleibt draußen.
+
+          **Merke:** Frag bei jeder Stelle: Würde man die Geschichte ohne sie noch verstehen? Dann lass sie weg.
   - type: section
     id: uebung
     title: Sortieren und auswählen
@@ -135,16 +131,29 @@ blocks:
       - type: open-task
         id: drei-saetze
         task: |
-          Jetzt du. Gib die Handlung von „Der kluge Richter“ in höchstens vier Sätzen wieder, in eigenen Worten und ohne
-          den Basissatz.
+          Sina war krank und muss morgen über die Geschichte unten mitreden. Sie hat nur eine Minute. Gib ihr die Handlung in
+          höchstens vier Sätzen, mit eigenen Worten und ohne Basissatz.
+        material:
+          - type: text
+            text: |
+              *„Der Zettel am Fahrrad“, Erzählung von Nora Falk, 2020 (ausgedacht)*
+
+              Nach dem Training liegt Pias Fahrrad auf dem Boden, die Klingel ist abgebrochen. Am Lenker klemmt ein Zettel: „Tut mir
+              leid, ich war es. Morgen um vier hier? Emil.“ Pia erzählt ihrem Bruder beim Abendessen, Emil habe das sicher mit
+              Absicht getan. Am nächsten Tag geht sie trotzdem hin. Emil wartet schon und hat von seinem Taschengeld eine neue
+              Klingel gekauft. Sein Rad sei beim Ausparken umgekippt und habe ihres mitgerissen, sagt er. Während er schraubt, sieht
+              Pia, dass seine Hände zittern. Er habe gedacht, sie werde ihn auslachen. Pia holt zwei Äpfel aus dem Rucksack, und sie
+              essen sie auf der Mauer.
         points:
-          - {
-              text: "Ich nenne nur die wichtigen Schritte, in der richtigen Reihenfolge.",
-              source: /inhaltsangabe/handlung/#regel,
-            }
-          - { text: "Ich schreibe mit eigenen Worten und nicht wörtlich ab.", source: /inhaltsangabe/handlung/#regel }
-          - { text: "Ich kommentiere nicht.", source: /inhaltsangabe/handlung/#regel }
+          - text: "Pia findet ihr Rad umgeworfen, mit einem Zettel, in dem Emil sich entschuldigt und ein Treffen vorschlägt."
+            source: /inhaltsangabe/handlung/#regel
+          - text: "Pia vermutet zuerst Absicht und geht trotzdem hin."
+            source: /inhaltsangabe/handlung/#regel
+          - text: "Emil ersetzt die Klingel und erklärt, dass es ein Versehen war, dann vertragen sie sich."
+            source: /inhaltsangabe/handlung/#regel
+          - text: "Abendessen, Uhrzeit, Äpfel auf der Mauer und wörtliche Sätze fehlen oder sind nicht nötig."
+            source: /inhaltsangabe/handlung/#regel
         solution: |
-          Zum Beispiel: „Ein reicher Mann verliert Geld und verspricht dem Finder eine Belohnung. Als ein ehrlicher Mann es
-          ihm bringt, behauptet der Reiche, ein Teil fehle, um nicht zahlen zu müssen. Vor dem Richter bleiben beide dabei.
-          Der Richter folgert, dass das Geld dann nicht dem Reichen gehören kann, und der Finder behält es.“
+          „Pia findet ihr Rad umgeworfen und darauf eine Entschuldigung von Emil mit der Bitte um ein Treffen. Sie glaubt, er habe
+          das absichtlich getan, geht aber hin. Emil hat eine neue Klingel besorgt und erklärt, dass es ein Versehen war. Daraufhin
+          versöhnen sich die beiden.“
