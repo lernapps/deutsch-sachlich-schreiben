@@ -237,27 +237,29 @@ blocks:
       - type: open-task
         id: umschreiben
         task: |
-          Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat für die Zeitung einen Entwurf zur Theater-AG abgegeben.
-          Sein einziges Material ist der Zettel unten. Schreib Ben zu jedem seiner vier Sätze, ob er bleiben darf und warum.
+          Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat einen Entwurf über die Schulband abgegeben. Sein
+          einziges Material ist der Zettel unten. Schreib Ben zu jedem seiner fünf Sätze, ob er bleiben darf und warum.
           Schreib danach die Sätze auf, die in die Zeitung kommen.
         material:
           - type: text
             text: |
-              *Der Zettel:* „Die Theater-AG probt freitags in der Aula. Im Juni spielt sie ein neues Stück.“
+              *Der Zettel:* „Die Schulband übt donnerstags im Musikraum. Am 3. Juli spielt sie beim Schulfest.“
 
-              *Bens Entwurf:* 1. „Die Theater-AG führt im Juni ein neues Stück auf.“ 2. „Sie probt dienstags in der Aula.“
-              3. „Das wird bestimmt ein Riesenerfolg.“ 4. „Zwölf Kinder spielen mit.“
+              *Bens Entwurf:* 1. „Die Schulband tritt am 3. Juli beim Schulfest auf.“ 2. „Sie probt dienstags.“ 3. „Zum Glück
+              darf sie im Musikraum üben.“ 4. „Fünf Kinder spielen mit.“ 5. „Der Auftritt wird großartig.“
         points:
-          - text: "Satz 1 darf bleiben: Juni und neues Stück stehen auf dem Zettel."
+          - text: "Satz 1 darf bleiben: Auftritt, 3. Juli und Schulfest stehen auf dem Zettel."
             source: /material/herkunft/#regel
-          - text: "Satz 2 widerspricht dem Zettel: Geprobt wird freitags, nicht dienstags."
+          - text: "Satz 2 widerspricht dem Zettel: Geprobt wird donnerstags, nicht dienstags."
             source: /material/herkunft/#regel
-          - text: "Satz 3 ist eine Wertung: Niemand weiß, ob es ein Erfolg wird, und „Riesenerfolg“ lobt."
+          - text: "Satz 3 ist eine Wertung („zum Glück“), obwohl der Raum stimmt: Er darf so nicht bleiben."
             source: /material/herkunft/#regel
-          - text: "Satz 4 steht nicht drin: Über die Zahl der Kinder sagt der Zettel nichts, auch wenn sie stimmen könnte."
+          - text: "Satz 4 steht nicht drin: Über die Zahl der Kinder sagt der Zettel nichts."
+            source: /material/herkunft/#regel
+          - text: "Satz 5 ist eine Wertung: Niemand kann vorher wissen, dass es großartig wird."
             source: /material/herkunft/#regel
         solution: |
-          An Ben: „Satz 1 bleibt, das steht so auf dem Zettel. Satz 2 ist falsch, geprobt wird freitags. Satz 3 ist deine
-          Meinung. Satz 4 steht nirgends, frag bei der AG nach.“
+          An Ben: „Satz 1 bleibt. Satz 2 ist falsch, geprobt wird donnerstags. In Satz 3 streiche ich ‚zum Glück‘, der Raum
+          stimmt. Satz 4 steht nirgends, frag bei der Band nach. Satz 5 ist deine Meinung.“
 
-          Für die Zeitung: „Die Theater-AG spielt im Juni ein neues Stück. Sie übt freitags in der Aula.“
+          Für die Zeitung: „Die Schulband tritt am 3. Juli beim Schulfest auf. Sie übt donnerstags im Musikraum.“

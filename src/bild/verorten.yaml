@@ -15,10 +15,6 @@ blocks:
     id: einstieg
     title: Rechts ist nicht immer rechts
     blocks:
-      - type: text
-        text: |
-          Du beschreibst deiner Klasse ein Bild, das sie nicht sieht. Alle sollen es nachzeichnen können. Dafür müssen sie
-          wissen, **wo** etwas ist.
       - type: figure
         image: images/ballon.svg
         alt: Eine Figur sieht dich an. In ihrer rechten Hand hält sie die Schnur eines roten Ballons.

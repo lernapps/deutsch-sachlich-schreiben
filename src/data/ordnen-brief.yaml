@@ -26,7 +26,7 @@
         hinweis: "Der Satz beginnt klein: Er folgt auf eine Zeile mit Komma.",
       }
     - { id: gruss, platz: 4, text: "Mit freundlichen Grüßen", hinweis: "Der Gruß kommt, wenn alles gesagt ist." }
-    - { id: name, platz: 5, text: "Kim Berger, Klasse 8a", hinweis: "Der Name schließt die Mail ab, unter dem Gruß." }
+    - { id: name, platz: 5, text: "Kim Berger", hinweis: "Der Name schließt die Mail ab, unter dem Gruß." }
 - id: brief
   auftrag: "Lea schreibt an ihren Sportverein einen Brief. Bau ihn zusammen."
   saetze:

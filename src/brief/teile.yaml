@@ -37,7 +37,7 @@ blocks:
         id: worum-geht-es
         text: Frau Winter sieht zuerst nur eine Zeile. Welche Zeile aus Nachricht B sagt ihr sofort, worum es geht?
         options:
-          - text: "„Kim Berger, Klasse 8a“"
+          - text: "„Kim Berger“"
             correct: false
             info: "Die Zeile sagt, wer schreibt, aber nicht, weshalb."
           - text: "„Sehr geehrte Frau Winter,“"

@@ -141,12 +141,13 @@ Recap-Seiten: erster Absatz mit Anschluss und Wozu.
 - [x] wiedergeben (paraphrasieren): sinn-behalten, kennzeichnen, eigene-wiedergabe, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [x] inhaltsangabe (basissatz, inhaltsangabe): vier Seiten, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: die Lernendenprüfung macht der Fable-Prüfer am Ende (Vorgabe des Auftrags)) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: macht der Fable-Prüfer am Ende) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] (skipped: kein neues Muster; Fachprüfung im Fable-Durchgang) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
+      Creator: Orchestrator: Bau nach dem freigegebenen Plan bis Fertig ohne Zwischenstopp.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
