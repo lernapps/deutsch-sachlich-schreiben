@@ -7,6 +7,10 @@ scope: |
   sicher, und was verneint oder eingeschränkt ist (nicht, nur). Sie fügt nichts hinzu, auch keine eigene Meinung, und
   tauscht nicht bloß ein einzelnes Wort.
 blocks:
+  - type: text
+    text: |
+      Bisher kam dein Material aus Zetteln. Oft kommt es aus einem Gespräch: Du erzählst weiter, was jemand gesagt hat. Schnell
+      wird dabei aus „meistens“ ein „immer“, und die Person hat nun etwas gesagt, das sie nie gesagt hat.
   - type: section
     id: einstieg
     title: Gleich oder anders?
@@ -34,35 +38,22 @@ blocks:
         explanation: Andere Wörter sind erlaubt. Die Häufigkeit, der Ort und die Personen müssen bleiben.
   - type: section
     id: regel
-    title: Sinn behalten
+    title: "Sinn behalten"
     blocks:
+      - type: text
+        text: |
+          Ben hat „meistens“ gesagt. „In der Regel“ heißt dasselbe, „jede Woche“ oder „ab und zu“ nicht, und „darf nur“ erfindet
+          sogar ein Verbot. Andere Wörter und ein anderer Satzbau sind erwünscht. Der Sinn darf sich aber nicht verschieben.
       - type: definition
-        term: Paraphrase
-        explanation: |
-          Eine **Paraphrase** gibt eine Aussage mit eigenen Worten wieder und verändert den Sinn nicht.
-      - type: table
-        caption: Daran kippt der Sinn leicht
-        header: ["Frage", "Nicht dasselbe"]
-        rows:
-          - ["Wie oft? Wie viele?", "oft und immer, viele und alle"]
-          - ["Wie sicher?", "vielleicht und bestimmt, muss und kann"]
-          - ["Nicht oder nur?", "nur sonntags und auch sonntags"]
-      - type: example
-        title: Die Probe von Ben
-        blocks:
-          - type: text
-            text: |
-              **Gut:** „Ben sagt, dass seine AG in der Regel mittwochs in der Aula übt.“ Die Wörter und der Satzbau sind
-              anders, der Sinn ist gleich.
+        term: "Paraphrase"
+        explanation: "Eine Paraphrase gibt eine Aussage mit eigenen Worten wieder und verändert den Sinn nicht."
+      - type: text
+        text: |
+          Besonders leicht kippt der Sinn bei kleinen Wörtern: **wie oft und wie viele** (oft und immer, viele und alle), **wie
+          sicher** (vielleicht und bestimmt), **nicht oder nur** (nur sonntags und auch sonntags). Und ein einzelnes Wort
+          auszutauschen reicht nicht. Lies, deck den Text zu, sag den Inhalt selbst und schreib ihn auf.
 
-              **Nicht gut:** „Ben sagt, dass seine AG immer mittwochs in der Aula übt.“ Aus „meistens“ wird „immer“.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein einziges Wort tauschen und den Rest abschreiben. Sag den Inhalt lieber selbst: Lies, deck zu, sprich,
-              schreib.
+          **Merke:** Neue Wörter, gleiche Menge, gleiche Häufigkeit, gleiche Sicherheit.
   - type: section
     id: uebung
     title: Sinn prüfen
@@ -129,19 +120,24 @@ blocks:
       - type: open-task
         id: selbst-umschreiben
         task: |
-          Jetzt du. Jana sagt: „Ich finde den Schulhof zu klein, aber die neue Sitzecke gefällt mir.“
+          Sam hat das Gespräch mit der Trainerin verpasst und will wissen, was sie gesagt hat. Ein Freund hat Sam schon eine
+          Nachricht geschickt. Prüf sie und schreib Sam eine richtige Fassung in drei Sätzen.
+        material:
+          - type: text
+            text: |
+              *Die Trainerin:* „Meistens trainieren wir draußen. Nur wenn es stark regnet, gehen wir in die Halle. Vielleicht gibt
+              es im Sommer ein Turnier, sicher ist das noch nicht.“
 
-          Gib das für eine Freundin in einem oder zwei Sätzen mit eigenen Worten wieder.
+              *Nachricht an Sam:* „Wir sind immer draußen, bei Regen in der Halle, und im Sommer ist ein Turnier.“
         points:
-          - {
-              text: "Beide Teile sind drin: Der Hof ist ihr zu klein, die Sitzecke gefällt ihr.",
-              source: /wiedergeben/sinn-behalten/#regel,
-            }
-          - {
-              text: "Ich habe Wörter und Satzbau verändert, nicht abgeschrieben.",
-              source: /wiedergeben/sinn-behalten/#regel,
-            }
-          - { text: "Ich habe nichts dazugetan und nichts weggelassen.", source: /wiedergeben/sinn-behalten/#regel }
+          - text: "Ich sage, dass die Gruppe meistens draußen trainiert, nicht immer."
+            source: /wiedergeben/sinn-behalten/#regel
+          - text: "Die Halle kommt nur bei starkem Regen vor, nicht bei jedem Regen."
+            source: /wiedergeben/sinn-behalten/#regel
+          - text: "Das Turnier im Sommer ist unsicher: „vielleicht“ bleibt erhalten."
+            source: /wiedergeben/sinn-behalten/#regel
+          - text: "Ich habe eigene Wörter benutzt und nichts hinzugefügt, etwa kein Datum für das Turnier."
+            source: /wiedergeben/sinn-behalten/#regel
         solution: |
-          Zum Beispiel: „Jana sagt, dass ihr der Pausenhof nicht groß genug ist. Die neu eingerichtete Ecke zum Sitzen
-          mag sie aber.“
+          „Die Trainerin sagt, dass die Gruppe in der Regel im Freien übt. Nur wenn es kräftig regnet, wechselt ihr in die Halle.
+          Ob im Sommer ein Turnier stattfindet, steht noch nicht fest.“

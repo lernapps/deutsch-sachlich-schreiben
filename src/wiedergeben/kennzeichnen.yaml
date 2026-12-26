@@ -8,6 +8,10 @@ scope: |
   reicht nicht: Der Sinn muss stimmen. Konjunktiv I wird erkannt, nicht neu gebildet. Indirekte Rede steht ohne
   Anführungszeichen.
 blocks:
+  - type: text
+    text: |
+      Du kannst eine Aussage mit eigenen Worten sagen. Deine Leser sehen aber nicht, ob das deine Meinung ist oder die eines
+      anderen. Steht im Bericht „Die Regel ist unfair“, denken alle: Das findest du.
   - type: section
     id: einstieg
     title: Meine Meinung oder ihre?
@@ -35,12 +39,12 @@ blocks:
         explanation: Ein Zeichen wie „nach Ansicht der Sprecherin“ sagt, wessen Meinung der ganze Satz wiedergibt.
   - type: section
     id: regel
-    title: Drei Zeichen
+    title: "Zeichen für fremde Rede"
     blocks:
       - type: text
         text: |
-          Deine Leser verwechseln sonst fremde Aussagen mit deinen eigenen. Deshalb bekommt jede fremde Aussage ein
-          **Zeichen**. Am besten nennst du dabei, von wem sie stammt.
+          „Nach Ansicht der Sprecherin“ gilt für den ganzen Satz. In den anderen Sätzen steht „unfair“ so da, als behauptest du es
+          selbst. Deshalb bekommt jede fremde Aussage ein **Zeichen**, am besten mit dem Namen.
       - type: definition
         term: Redeeinleitungssatz
         explanation: Ein **Redeeinleitungssatz** sagt, wer spricht, zum Beispiel „Die Trainerin sagt“ oder „Er erklärt“.
@@ -53,15 +57,12 @@ blocks:
           - ["Konjunktiv I", "Die Trainerin ist nicht da. Sie sei krank."]
       - type: text
         text: |
-          Zeichen lassen sich verbinden: „Die Trainerin sagt, sie sei krank.“ Indirekte Rede steht **ohne Anführungszeichen**. Vor dem Nebensatz steht ein Komma. Im laufenden Bericht zeigt
-          auch der Konjunktiv I allein: „Die Halle sei gesperrt.“
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Nach einem gekennzeichneten Satz geht es ohne Zeichen weiter: „Die Trainerin sagt, sie sei krank. Das
-              Training fällt aus.“ Der zweite Satz klingt wie deine Behauptung.
+          Die Zeichen lassen sich verbinden: „Die Trainerin sagt, sie sei krank.“ Indirekte Rede steht **ohne
+          Anführungszeichen**, vor dem Nebensatz steht ein Komma. Und jeder Satz braucht sein eigenes Zeichen: „Die Trainerin
+          sagt, sie sei krank. Das Training fällt aus.“ Der zweite Satz klingt wie deine Behauptung. Besser: „Das Training
+          **falle** aus.“
+
+          **Merke:** Bei jedem Satz muss erkennbar sein, wer das sagt.
   - type: section
     id: uebung
     title: Zeichen finden, Fassungen prüfen
@@ -149,24 +150,24 @@ blocks:
       - type: open-task
         id: zwei-fassungen
         task: |
-          Jetzt du. Herr Sommer sagt: „Die Leseecke ist nachmittags oft voll.“
+          Für die Schülerzeitung sollst du nur berichten, was Herr Sommer gesagt hat. Tom hat schon einen Entwurf geschrieben, und
+          die Redaktion merkt: Man weiß nicht, was von wem ist. Schreib Toms Entwurf neu.
+        material:
+          - type: text
+            text: |
+              *Herr Sommer:* „Die Leseecke ist nachmittags oft voll. Ich finde, wir brauchen eine zweite.“
 
-          Schreib zwei Fassungen, in denen man erkennt, dass das von Herrn Sommer kommt: eine mit „laut“ und eine mit
-          Redeeinleitungssatz.
+              *Toms Entwurf:* „Die Leseecke ist nachmittags oft voll. Die Schule braucht eine zweite Ecke. Dafür sollte Geld da
+              sein.“
         points:
-          - {
-              text: "In beiden Fassungen steht, dass die Aussage von Herrn Sommer stammt.",
-              source: /wiedergeben/kennzeichnen/#regel,
-            }
-          - {
-              text: "Die eine nutzt „laut“, die andere einen Redeeinleitungssatz.",
-              source: /wiedergeben/kennzeichnen/#regel,
-            }
-          - { text: "„Oft“ und „nachmittags“ bleiben im Sinn erhalten.", source: /wiedergeben/sinn-behalten/#regel }
-          - {
-              text: "Keine Anführungszeichen, und vor dem Nebensatz steht ein Komma.",
-              source: /wiedergeben/kennzeichnen/#regel,
-            }
+          - text: "„Die Leseecke ist nachmittags oft voll“ bekommt ein Zeichen, etwa „laut Herrn Sommer“."
+            source: /wiedergeben/kennzeichnen/#regel
+          - text: "Der Wunsch nach einer zweiten Ecke ist als seine Meinung erkennbar, nicht als Tatsache."
+            source: /wiedergeben/kennzeichnen/#regel
+          - text: "Den Satz mit dem Geld streiche ich, weil Herr Sommer das nicht gesagt hat."
+            source: /wiedergeben/kennzeichnen/#regel
+          - text: "„Nachmittags“ und „oft“ bleiben, und ich setze keine Anführungszeichen."
+            source: /wiedergeben/sinn-behalten/#regel
         solution: |
-          Zum Beispiel: „Laut Herrn Sommer ist in der Leseecke am Nachmittag häufig kein Platz frei.“ und „Herr Sommer
-          erzählt, dass in der Leseecke nachmittags oft viele Leute sitzen.“
+          „Laut Herrn Sommer sind in der Leseecke am Nachmittag häufig alle Plätze besetzt. Er findet, dass eine zweite Ecke nötig
+          sei.“

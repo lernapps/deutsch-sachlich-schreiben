@@ -138,7 +138,7 @@ Recap-Seiten: erster Absatz mit Anschluss und Wozu.
 - [x] brief (formeller-brief): teile, ton-und-form, brief-pruefen, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [x] bild (bildbeschreibung): verorten mit neuer Zeichnung, aufbau, sehen-und-wirkung, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [x] material (informierender-text-aus-material): herkunft, material-ordnen, text-schreiben, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
-- [ ] wiedergeben (paraphrasieren): sinn-behalten, kennzeichnen, eigene-wiedergabe, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
+- [x] wiedergeben (paraphrasieren): sinn-behalten, kennzeichnen, eigene-wiedergabe, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 - [ ] inhaltsangabe (basissatz, inhaltsangabe): vier Seiten, Recap-Absatz; die Hauptsession schreibt selbst, ohne Sub-Agenten
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.

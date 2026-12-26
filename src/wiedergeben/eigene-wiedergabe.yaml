@@ -7,6 +7,10 @@ scope: |
   Frage der Checkliste der Sachlichkeit: Gebe ich fremde Aussagen mit eigenen Worten wieder, und erkennt man, dass sie
   fremd sind? Die Meinung der befragten Person bleibt als ihre Meinung erkennbar.
 blocks:
+  - type: text
+    text: |
+      Sinn und Zeichen kennst du. Wenn du selbst für die Klassenzeitung schreibst, was jemand erzählt hat, musst du beides
+      gleichzeitig schaffen, und auch eine Meinung richtig weitergeben.
   - type: section
     id: einstieg
     title: Gut genug?
@@ -34,12 +38,17 @@ blocks:
         explanation: Zur guten Wiedergabe gehören die Quelle und eigene Worte.
   - type: section
     id: regel
-    title: Die vierte Frage
+    title: "Die vierte Frage"
     blocks:
       - type: text
         text: |
-          Deine Checkliste der Sachlichkeit bekommt eine neue Frage: Gibst du fremde Aussagen mit eigenen Worten wieder,
-          und erkennt man, dass sie fremd sind? Auch eine Meinung darfst du wiedergeben, wenn klar ist, wem sie gehört.
+          Timo hat die Quelle genannt, aber Noahs Wörter fast alle abgeschrieben. Eine gute Wiedergabe braucht beides: eigene
+          Wörter und die Quelle. Meinungen darfst du weitergeben, wenn klar ist, wem sie gehören. Aus Noahs „Der neue
+          Stundenplan ist anstrengend“ wird „Laut Noah kostet der neue Plan viel Kraft“. Ohne „laut Noah“ wäre es deine
+          Behauptung.
+
+          Darum die vierte Frage deiner Checkliste: **Gibst du fremde Aussagen mit eigenen Worten wieder, und erkennt man, dass
+          sie fremd sind?**
       - type: vue-component
         id: liste-4
         component: ChecklisteAnzeige
@@ -49,14 +58,6 @@ blocks:
           texte: { data: meldungen }
         nojs: |
           Die vierte Frage: Gebe ich fremde Aussagen mit eigenen Worten wieder, und erkennt man, dass sie fremd sind?
-      - type: example
-        title: Eine Meinung weitergeben
-        blocks:
-          - type: text
-            text: |
-              Noah: „Der neue Stundenplan ist anstrengend.“
-
-              Wiedergabe: „Laut Noah kostet der neue Plan viel Kraft.“ Ohne „laut Noah“ wäre es deine Behauptung.
   - type: section
     id: uebung
     title: Vorgehen und prüfen
@@ -108,28 +109,26 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du hast mit Herrn Öztürk gesprochen, der die Schulgarten-AG leitet. Er sagte:
+          Für die Klassenzeitung hast du mit zwei Leuten aus der Schulgarten-AG gesprochen. Sie sehen nicht alles gleich.
 
-          „Die Tomaten wachsen dieses Jahr besonders gut. Am Freitag wollen wir ernten. Ich glaube, dass sich viele auf den
-          Salat freuen.“
+          **Herr Öztürk (leitet die AG):** „Die Tomaten wachsen dieses Jahr besonders gut. Am Freitag wollen wir ernten.
+          Ich glaube, dass sich viele auf den Salat freuen.“
+
+          **Frau Lenz (hilft mit):** „Ich finde, viele Tomaten sind noch nicht reif. Am Freitag zu ernten ist zu früh.“
       - type: open-task
         id: garten-wiedergeben
         task: |
-          Schreib für die Klassenzeitung drei bis vier Sätze, die wiedergeben, was Herr Öztürk gesagt hat.
+          Schreib vier bis fünf Sätze, die wiedergeben, was beide gesagt haben. Entscheide nicht, wer recht hat.
         points:
-          - { text: "Jede Aussage zeigt, dass sie von Herrn Öztürk stammt.", source: /wiedergeben/kennzeichnen/#regel }
-          - {
-              text: "Ich habe eigene Wörter benutzt und nicht abgeschrieben.",
-              source: /wiedergeben/sinn-behalten/#regel,
-            }
-          - {
-              text: "„Besonders gut“, „Freitag“ und das Vermuten („ich glaube“) bleiben erhalten.",
-              source: /wiedergeben/sinn-behalten/#regel,
-            }
-          - {
-              text: "Ich habe nichts Eigenes hineingeschrieben und keine Meinung als Tatsache hingestellt.",
-              source: /wiedergeben/eigene-wiedergabe/#regel,
-            }
+          - text: "Jede Aussage zeigt, ob sie von Herrn Öztürk oder von Frau Lenz stammt."
+            source: /wiedergeben/kennzeichnen/#regel
+          - text: "„Besonders gut“, die Ernte am Freitag und das Vermuten („ich glaube“) bei Herrn Öztürk bleiben erhalten."
+            source: /wiedergeben/sinn-behalten/#regel
+          - text: "Frau Lenz’ Zweifel stehen als ihre Meinung da: Viele Tomaten seien noch nicht reif."
+            source: /wiedergeben/kennzeichnen/#regel
+          - text: "Ich schreibe nicht, wer recht hat, und füge nichts Eigenes hinzu."
+            source: /wiedergeben/eigene-wiedergabe/#regel
         solution: |
-          Zum Beispiel: „Herr Öztürk, der die Garten-AG leitet, berichtet, dass die Tomaten in diesem Jahr ungewöhnlich
-          gut gedeihen. Nach seinen Angaben ist die Ernte für Freitag geplant. Er vermutet, dass viele sich auf den Salat freuen.“
+          „Herr Öztürk, der die Garten-AG leitet, berichtet, dass die Tomaten in diesem Jahr ungewöhnlich gut gedeihen. Nach
+          seinen Angaben ist die Ernte für Freitag geplant, und er vermutet, dass viele sich auf den Salat freuen. Frau Lenz, die
+          mithilft, hält den Termin für verfrüht. Ihrer Meinung nach seien viele Früchte noch nicht reif.“
