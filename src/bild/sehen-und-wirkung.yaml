@@ -7,6 +7,11 @@ scope: |
   Die Wirkung steht am Schluss, ist als Wirkung gekennzeichnet („wirkt“, „scheint“, „auf mich“) und wird am Bild
   begründet. Zweite Frage der Checkliste: vom Ganzen zum Teil und Gesehenes von Gedeutetem trennen.
 blocks:
+  - type: text
+    text: |
+      Du kannst ein Bild ordnen. Beim Beschreiben mischt sich aber schnell ein, was du dir dazu denkst: „Die Männer sind
+      müde.“ Deine Zuhörerin kann nicht prüfen, ob das im Bild steht oder nur in deinem Kopf. Gerade wenn sie das Bild nicht
+      sehen kann, muss sie beides unterscheiden können.
   - type: section
     id: einstieg
     title: Kannst du darauf zeigen?
@@ -37,27 +42,27 @@ blocks:
         explanation: "Gesehen ist, worauf du zeigen kannst. Gedeutet ist, was du dir dazu denkst."
   - type: section
     id: regel
-    title: Gesehen, gedeutet, Wirkung
+    title: "Gesehen, gedeutet, Wirkung"
     blocks:
-      - type: table
-        caption: Drei Arten von Sätzen
-        header: ["Art", "So klingt sie", "Wann?"]
-        rows:
-          - ["Gesehen", "„Ein Mann trägt einen Spieß.“", "im Hauptteil"]
-          - ["Gedeutet", "„Der Mann ist wohl müde.“", "nur gekennzeichnet"]
-          - ["Wirkung", "„Auf mich wirkt das Bild still, weil …“", "am Schluss"]
-      - type: definition
-        term: Wirkung
-        explanation: "Der Eindruck, den ein Bild auf dich macht. Du sagst, dass es dein Eindruck ist, und zeigst, woran er liegt."
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Die Jäger sind müde.“ Müde kann man nicht sehen. Besser: „Auf mich wirken die Männer müde, weil sie
-              leicht vorgebeugt durch den Schnee gehen.“
       - type: text
-        text: Zur Checkliste der Sachlichkeit kommt die zweite Frage dazu.
+        text: |
+          „Drei Männer gehen durch den Schnee“ kannst du zeigen. „Sie sind erschöpft“ und „die Jagd lief schlecht“ kannst du
+          nicht zeigen: Du hast sie dir aus dem Gesehenen erschlossen, und jemand anderes könnte etwas anderes erschließen. In
+          den Hauptteil gehört darum nur das Gesehene. Willst du eine Deutung trotzdem sagen, kennzeichnest du sie: „Der Mann ist
+          **wohl** müde.“
+      - type: definition
+        term: "Wirkung"
+        explanation: "Der Eindruck, den ein Bild auf dich macht."
+      - type: text
+        text: |
+          Auch die Wirkung ist dein Eindruck, aber ein wichtiger: Sie sagt, was das Bild mit dir macht. Sie steht am Schluss,
+          ist als deine markiert („auf mich wirkt“) und hat einen Grund, den man im Bild findet: „Auf mich wirkt das Bild still,
+          weil die Männer von mir weggehen und die Farben gedämpft sind.“
+
+          **Merke:** Frag bei jedem Satz: Kann ich darauf zeigen? Wenn nicht, sag, dass du es so siehst, und warum.
+      - type: text
+        text: |
+          Zur Checkliste der Sachlichkeit kommt die zweite Frage dazu.
       - type: vue-component
         id: liste-2
         component: ChecklisteAnzeige
@@ -156,12 +161,14 @@ blocks:
     blocks:
       - type: text
         text: |
-          Deine Klasse kennt dieses Bild nicht. Beschreibe es so, dass sie es sich vorstellen kann.
+          Ein Museum bietet Führungen für blinde Besucherinnen und Besucher an. Sie hören deine Beschreibung und machen
+          sich daraus ihr eigenes Bild.
       - type: open-task
         id: wanderer-beschreiben
         task: |
-          Schreib eine Bildbeschreibung mit acht bis zwölf Sätzen zu „Wanderer über dem Nebelmeer“ von Caspar David
-          Friedrich (um 1817). Prüf sie danach mit den beiden Fragen der Checkliste.
+          Schreib für die Führung eine Beschreibung mit acht bis zwölf Sätzen zu „Wanderer über dem Nebelmeer“. Die Zuhörer
+          sollen wissen, was wo ist, und selbst unterscheiden können, was zu sehen ist und was du dir dazu denkst. Prüf danach
+          mit den beiden Fragen der Checkliste.
         material:
           - type: figure
             image: images/wanderer-nebelmeer.webp
@@ -171,23 +178,19 @@ blocks:
             author: Caspar David Friedrich
             licence: gemeinfrei
         points:
-          - {
-              text: "Ich nenne zuerst Titel, Künstler und Jahr und sage, was man auf einen Blick sieht.",
-              source: /bild/aufbau/#regel,
-            }
-          - {
-              text: "Ich gehe geordnet von vorn nach hinten, und links und rechts zählen von mir aus.",
-              source: /bild/verorten/#regel,
-            }
-          - { text: "Im Hauptteil steht nur, was zu sehen ist.", source: /bild/sehen-und-wirkung/#regel }
-          - {
-              text: "Die Wirkung steht am Schluss, als mein Eindruck gekennzeichnet und begründet.",
-              source: /bild/sehen-und-wirkung/#regel,
-            }
+          - text: "Am Anfang stehen Titel, Friedrich, um 1817 und der Mann, der von hinten über eine Landschaft im Nebel blickt."
+            source: /bild/aufbau/#regel
+          - text: "Ich sage, wo der Mann steht (Mitte, auf dunklen Felsen), und dass Berg und Felsblock hinten links und rechts sind."
+            source: /bild/verorten/#regel
+          - text: "Im Hauptteil steht nichts wie „er ist einsam“ oder „er denkt nach“, denn sein Gesicht sieht man nicht."
+            source: /bild/sehen-und-wirkung/#regel
+          - text: "Am Schluss steht „auf mich wirkt“ mit einem Grund aus dem Bild, etwa dem weiten Nebel oder dem Rücken des Mannes."
+            source: /bild/sehen-und-wirkung/#regel
         solution: |
-          Zum Beispiel: „Das Ölgemälde ‚Wanderer über dem Nebelmeer‘ malte Caspar David Friedrich um 1817. Es zeigt einen
-          Mann, der von einem Felsen aus über eine Landschaft im Nebel blickt. Im Vordergrund sieht man dunkle Felsen. Darauf
-          steht in der Mitte der Mann, von hinten gesehen. Er trägt einen dunkelgrünen Mantel und stützt sich rechts auf
-          einen Stock. Sein Haar ist rötlich blond. Im Mittelgrund ragen links und rechts Felsen aus dem Nebel, auf den
-          rechten wachsen Bäume. Im Hintergrund erheben sich links ein hoher Berg und rechts ein Felsblock. Unten ist das Bild
-          dunkel, oben hell und bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur eine weite, menschenleere Landschaft im Nebel liegt.“
+          „Das Ölgemälde ‚Wanderer über dem Nebelmeer‘ malte Caspar David Friedrich um 1817. Es zeigt einen Mann, der von einem
+          Felsen aus über eine Landschaft im Nebel blickt. Im Vordergrund sieht man dunkle Felsen. Darauf steht in der Mitte der
+          Mann, von hinten gesehen. Er trägt einen dunkelgrünen Mantel und stützt sich rechts auf einen Stock. Sein Haar ist
+          rötlich blond. Im Mittelgrund ragen links und rechts Felsen aus dem Nebel, auf den rechten wachsen Bäume. Im
+          Hintergrund erheben sich links ein hoher Berg und rechts ein Felsblock. Unten ist das Bild dunkel, oben hell und
+          bläulich grau. Auf mich wirkt es ruhig und weit, weil der Mann still steht und vor ihm nur eine menschenleere Landschaft
+          im Nebel liegt.“

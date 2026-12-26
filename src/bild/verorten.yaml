@@ -6,6 +6,11 @@ scope: |
   Verorten in einem Bild: Vordergrund (unten, nah, groß), Mittelgrund, Hintergrund (oben, fern, klein). Links, Mitte und
   rechts zählen vom Betrachter aus, nicht aus Sicht der Figuren im Bild.
 blocks:
+  - type: text
+    text: |
+      In der E-Mail hast du für jemanden geschrieben, der dich nicht sieht. Bei einem Bild ist es noch schwieriger: Deine
+      Leser sehen auch das Bild nicht. Schickst du einer kranken Freundin eine Beschreibung der Tafelzeichnung, muss sie
+      allein aus deinen Worten wissen, wo was ist.
   - type: section
     id: einstieg
     title: Rechts ist nicht immer rechts
@@ -39,35 +44,30 @@ blocks:
         explanation: "Links und rechts zählen in einer Bildbeschreibung von dir aus, also von dem, der das Bild ansieht."
   - type: section
     id: regel
-    title: Drei Ebenen, drei Seiten
+    title: "Wo ist es? Ebene und Seite"
     blocks:
       - type: text
         text: |
-          Ein Bild hat **Tiefe**. Was unten und groß ist, wirkt nah. Was weiter oben und kleiner ist, wirkt fern.
+          Der Ballon ist in der rechten Hand der Figur, aber du siehst ihn links. Wer nachzeichnet, zeichnet, was **du** siehst.
+          Deshalb zählen links, Mitte und rechts in einer Bildbeschreibung immer **von dir aus**, auch wenn eine Figur dich
+          ansieht.
       - type: definition
-        term: Bildebenen
-        explanation: |
-          **Vordergrund:** ganz nah, meist unten. **Mittelgrund:** dahinter. **Hintergrund:** weit weg, meist oben.
+        term: "Bildebenen"
+        explanation: "**Vordergrund:** ganz nah, meist unten. **Mittelgrund:** dahinter. **Hintergrund:** weit weg, meist oben."
+      - type: text
+        text: |
+          Die Seite allein reicht nicht, denn links ist viel Platz, unten und oben. Deshalb nennst du auch die Ebene. Du erkennst
+          sie daran, dass Nahes meist unten und groß ist, Fernes weiter oben und kleiner. „Irgendwo ist eine Bank“ hilft
+          niemandem, „im Vordergrund links steht eine Bank“ lässt sich zeichnen.
       - type: figure
         image: images/bildraster-felder.svg
         alt: "Ein Bild, geteilt in neun Felder: unten Vordergrund, in der Mitte Mittelgrund, oben Hintergrund, jeweils links, Mitte und rechts. Du siehst von unten auf das Bild."
         caption: So teilst du ein Bild in Gedanken ein. Links und rechts sind deine Seiten.
         source: eigene Zeichnung
         licence: CC0-1.0
-      - type: example
-        title: Genau oder ungefähr?
-        blocks:
-          - type: text
-            text: |
-              Genau: „Im Vordergrund links steht eine Bank.“
-
-              Ungenau: „Irgendwo ist eine Bank.“ Deine Klasse weiß nicht, wohin sie die Bank zeichnen soll.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Du versetzt dich in eine Figur und schreibst „rechts“, obwohl du es links siehst.
+      - type: text
+        text: |
+          **Merke:** Zu jedem Ding sagst du Ebene und Seite, beide so, wie du sie siehst.
   - type: section
     id: uebung
     title: Verorten
@@ -205,9 +205,25 @@ blocks:
       - type: open-task
         id: zwei-sachen-verorten
         task: |
-          Schreib zwei Sätze, die zwei Dinge aus „Die Jäger im Schnee“ verorten: das Haus mit dem Schild und die Kirche.
+          Mia ist krank. Die Zeichnung unten hing an der Tafel, und sie soll sie nachzeichnen. Du kannst ihr nur eine Nachricht
+          schreiben. Beschreibe die Zeichnung in vier bis sechs Sätzen so, dass bei ihr alles an die richtige Stelle kommt.
+        material:
+          - type: figure
+            image: images/park.svg
+            alt: "Eine Figur in der Mitte sieht dich an. Sie hält eine orange Laterne in der Hand, die auf der linken Bildseite ist. Vorn links steht eine Bank, vorn rechts ein Hund. Hinten links ist die Sonne, hinten rechts ein Baum."
+            caption: Die Zeichnung an der Tafel.
+            source: eigene Zeichnung
+            licence: CC0-1.0
         points:
-          - { text: "Jeder Satz nennt Ebene und Seite.", source: /bild/verorten/#regel }
-          - { text: "Links und rechts zählen von mir aus.", source: /bild/verorten/#regel }
+          - text: "Sonne und Baum stehen im Hintergrund: die Sonne links, der Baum rechts."
+            source: /bild/verorten/#regel
+          - text: "Bank und Hund stehen im Vordergrund: die Bank links, der Hund rechts."
+            source: /bild/verorten/#regel
+          - text: "Die Figur steht in der Mitte, zwischen Vorder- und Hintergrund."
+            source: /bild/verorten/#regel
+          - text: "Die Laterne hängt an der Hand, die ich im Bild links sehe. Schreibe ich „ihre rechte Hand“, sage ich dazu, dass sie mich ansieht."
+            source: /bild/verorten/#regel
         solution: |
-          Zum Beispiel: „Links im Vordergrund steht ein Haus mit einem Schild. Rechts im Mittelgrund liegt eine Kirche.“
+          „Hallo Mia, die Zeichnung zeigt eine Figur in der Mitte, die uns ansieht. Sie hält eine orange Laterne in der Hand, die
+          wir links sehen. Vorn links steht eine Bank, vorn rechts steht ein Hund. Hinten links scheint die Sonne, hinten rechts
+          steht ein Baum.“
