@@ -6,6 +6,11 @@ scope: |
   Der Basissatz ist der erste Satz der Inhaltsangabe. Er nennt Textsorte, Titel, Verfasser, Erscheinungsjahr und Thema.
   Das Thema ist das, worum es den ganzen Text lang geht, allgemein gesagt, nicht eine Einzelheit der Handlung.
 blocks:
+  - type: text
+    text: |
+      Jetzt geht es um Geschichten. Fragt dich jemand, worum es in deinem Buch geht, erzählst du oft drauflos, und der andere
+      weiß danach immer noch nicht, ob er es lesen will. Ein guter erster Satz sagt ihm sofort, welcher Text gemeint ist und
+      worum es geht.
   - type: section
     id: einstieg
     title: Was soll der erste Satz sagen?
@@ -32,38 +37,24 @@ blocks:
         explanation: Der erste Satz sagt, welcher Text gemeint ist und worum es geht.
   - type: section
     id: regel
-    title: Fünf Angaben
+    title: "Fünf Angaben in einem Satz"
     blocks:
       - type: text
         text: |
-          Wer deine Inhaltsangabe liest, braucht zuerst den Überblick. Den gibt der **Basissatz**: der erste Satz, der
-          fünf Angaben zusammenbringt.
+          „Ein Schlüssel fällt in einen Gully“ ist eine Einzelheit, „total spannend“ eine Meinung. Wer die Geschichte nicht kennt,
+          braucht zuerst den Überblick: Um welchen Text geht es, und worum geht es darin? Diese Antwort gibt der erste Satz
+          einer Inhaltsangabe.
       - type: definition
-        term: Basissatz
+        term: "Basissatz"
         explanation: "Der erste Satz einer Inhaltsangabe. Er nennt Textsorte, Titel, Verfasser, Erscheinungsjahr und Thema."
-      - type: table
-        caption: Die fünf Angaben und wo du sie findest
-        header: ["Angabe", "Beispiel"]
-        rows:
-          - ["Textsorte", "Erzählung"]
-          - ["Titel, in Anführungszeichen", "„Der zweite Schlüssel“"]
-          - ["Verfasser", "Mira Solt"]
-          - ["Erscheinungsjahr", "2019"]
-          - ["Thema, oft mit „um“", "um den Zusammenhalt unter Geschwistern"]
-      - type: example
-        title: So klingt er
-        blocks:
-          - type: text
-            text: |
-              „In der Erzählung ‚Der zweite Schlüssel‘ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt unter
-              Geschwistern.“
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „… geht es um einen Schlüssel, der in einen Gully fällt.“ Das ist ein **Ereignis**, nicht das Thema. Ein
-              Thema passt auf den ganzen Text: Zusammenhalt, Mut, Angst, Freundschaft.
+      - type: text
+        text: |
+          Zum Beispiel: „In der Erzählung ‚Der zweite Schlüssel‘ von Mira Solt aus dem Jahr 2019 geht es um den Zusammenhalt
+          unter Geschwistern.“ Die ersten vier Angaben stehen meist auf dem Buch. Das Thema musst du selbst finden. Es passt auf
+          den **ganzen** Text, etwa Zusammenhalt, Mut oder Freundschaft. „Es geht um einen Schlüssel, der in einen Gully fällt“
+          nennt nur ein Ereignis am Anfang.
+
+          **Merke:** Frag beim Thema: Passt das Wort auf die ganze Geschichte oder nur auf eine Stelle?
   - type: section
     id: uebung
     title: Prüfen und bauen
@@ -182,12 +173,26 @@ blocks:
       - type: open-task
         id: eigener-basissatz
         task: |
-          Jetzt du. Schreib den Basissatz zu dieser Geschichte: Erzählung „Zwei Tickets“ von Ada Rein aus dem Jahr 2017.
-          Zwei Freundinnen haben nur noch eine Konzertkarte übrig. Am Ende gehen beide nicht und hören das Konzert zusammen
-          vor der Halle.
+          In eurer Klasse entsteht eine Bücherkiste mit Kärtchen. Auf jedem steht ein Basissatz, damit andere entscheiden, ob sie
+          die Geschichte lesen wollen. Lies die Geschichte und schreib den Basissatz. Schreib darunter in einem Satz, warum dein
+          Thema kein Ereignis ist.
+        material:
+          - type: text
+            text: |
+              *„Zwei Tickets“, Erzählung von Ada Rein, 2017 (ausgedacht)*
+
+              Lene und Aylin haben monatelang auf das Konzert gespart. Am Tag davor verliert Aylin ihre Karte. Sie sagt, Lene solle
+              die Gelegenheit nicht verpassen und allein gehen. Am Abend stehen beide vor der Halle. Durch die Türen hört man die
+              Musik. Lene steckt ihre Karte in die Tasche, setzt sich neben Aylin auf die Stufe, und sie hören zusammen zu.
         points:
-          - { text: "Mein Satz nennt Textsorte, Titel, Verfasser und Jahr.", source: /inhaltsangabe/basissatz/#regel }
-          - { text: "Am Ende steht ein Thema, kein Ereignis.", source: /inhaltsangabe/basissatz/#regel }
-          - { text: "Mein Satz bewertet nicht.", source: /inhaltsangabe/basissatz/#regel }
+          - text: "Mein Satz nennt Erzählung, „Zwei Tickets“, Ada Rein und 2017."
+            source: /inhaltsangabe/basissatz/#regel
+          - text: "Das Thema ist etwas wie Freundschaft oder Zusammenhalt und nicht die verlorene Konzertkarte."
+            source: /inhaltsangabe/basissatz/#regel
+          - text: "Ich begründe das damit, dass das Thema die ganze Geschichte trifft, auch den Schluss auf der Stufe."
+            source: /inhaltsangabe/basissatz/#regel
+          - text: "Mein Satz bewertet nicht."
+            source: /inhaltsangabe/basissatz/#regel
         solution: |
-          Zum Beispiel: „In der Erzählung ‚Zwei Tickets‘ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“
+          „In der Erzählung ‚Zwei Tickets‘ von Ada Rein aus dem Jahr 2017 geht es um Freundschaft.“ Die Karte geht zwar verloren,
+          aber die ganze Geschichte handelt davon, dass die beiden zusammenhalten, bis zum Schluss auf der Stufe.

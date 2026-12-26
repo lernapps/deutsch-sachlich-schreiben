@@ -7,6 +7,10 @@ scope: |
   wörtliche Rede (höchstens indirekte Rede), keine Wertung und keine Spannung und erzählt nicht jede Einzelheit nach.
   Fünfte Frage der Checkliste: Präsens, Basissatz, ohne wörtliche Rede und ohne Wertung.
 blocks:
+  - type: text
+    text: |
+      Du kannst die wichtigen Schritte nennen. Beim Aufschreiben rutscht aber leicht die Sprache der Geschichte mit hinein:
+      „Plötzlich rief sie!“ Wer deinen Text liest, will erfahren, was passiert, und nicht die Geschichte selbst hören.
   - type: section
     id: einstieg
     title: Was stört?
@@ -33,23 +37,19 @@ blocks:
         explanation: Sachlich heißt hier Präsens, ohne wörtliche Rede und ohne Urteil.
   - type: section
     id: regel
-    title: Vier Regeln
+    title: "Berichten statt erzählen"
     blocks:
-      - type: table
-        caption: So prüfst du jeden Satz
-        header: ["Regel", "Statt", "Besser"]
-        rows:
-          - ["Präsens", "Er verlor das Geld.", "Er verliert das Geld."]
-          - ["Früheres im Perfekt", "Er bringt, was er fand.", "Er bringt, was er gefunden hat."]
-          - ["Keine wörtliche Rede", "Er sagt: „Ich habe es.“", "Er sagt, er habe es."]
-          - ["Keine Wertung, keine Spannung", "Der gemeine Mann lügt!", "Der Mann behauptet etwas Falsches."]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Du erzählst wie in der Geschichte: „Da kam ein Mann.“ Eine Inhaltsangabe **berichtet**, was in ihr
-              passiert: „Ein Mann kommt.“
+      - type: text
+        text: |
+          „Ida hilft ihrem Bruder“ passt, die anderen Sätze erzählen noch oder urteilen. Eine Inhaltsangabe **berichtet**, was in
+          der Geschichte passiert. Daraus folgt alles Weitere.
+
+          Berichtet wird im **Präsens**: „Er verliert das Geld“, nicht „er verlor“. Was vor dem erzählten Zeitpunkt geschehen
+          ist, steht im **Perfekt**: „Er bringt, was er gefunden hat.“ **Wörtliche Rede** gehört zum Erzählen, darum wird aus „Er
+          sagt: ‚Ich habe es.‘“ ein „Er sagt, er habe es“. Und **Wertung und Spannung** sind deine Stimme: Statt „Der gemeine
+          Mann lügt!“ schreibst du „Der Mann behauptet etwas Falsches“.
+
+          **Merke:** Frag bei jedem Satz: Berichte ich, oder erzähle und urteile ich noch?
   - type: section
     id: uebung
     title: Finde die Fehler
@@ -128,7 +128,7 @@ blocks:
             info: "Das Plusquamperfekt gehört zum Erzählen im Präteritum."
         explanation: "Erzählt ist im Präsens, Früheres im Perfekt."
       - type: text
-        text: "Deine Checkliste bekommt die fünfte Frage, für Texte über Geschichten."
+        text: "Damit du das beim Überarbeiten nicht vergisst, bekommt deine Checkliste die fünfte Frage, für Texte über Geschichten."
       - type: vue-component
         id: liste-5
         component: ChecklisteAnzeige
@@ -155,13 +155,35 @@ blocks:
       - type: open-task
         id: umschreiben-maengel
         task: |
-          Jetzt du. Schreib diese zwei Sätze so um, dass sie in eine Inhaltsangabe passen:
+          Jemand hat für die Klassen-Bücherkiste eine Zusammenfassung zu der Geschichte unten geschrieben. Manche Sätze sind gut,
+          andere nicht. Sag zu jedem Satz, ob er bleiben kann, und schreib die schlechten neu.
+        material:
+          - type: text
+            text: |
+              *„Der Zettel am Fahrrad“, Erzählung von Nora Falk, 2020 (ausgedacht)*
 
-          „Da kam endlich der ehrliche Mann und rief: ‚Hier ist dein Geld!‘ Der fiese Reiche log sofort.“
+              Nach dem Training liegt Pias Fahrrad auf dem Boden, die Klingel ist abgebrochen. Am Lenker klemmt ein Zettel: „Tut mir
+              leid, ich war es. Morgen um vier hier? Emil.“ Pia erzählt ihrem Bruder beim Abendessen, Emil habe das sicher mit
+              Absicht getan. Am nächsten Tag geht sie trotzdem hin. Emil wartet schon und hat von seinem Taschengeld eine neue
+              Klingel gekauft. Sein Rad sei beim Ausparken umgekippt und habe ihres mitgerissen, sagt er. Während er schraubt, sieht
+              Pia, dass seine Hände zittern. Er habe gedacht, sie werde ihn auslachen. Pia holt zwei Äpfel aus dem Rucksack, und sie
+              essen sie auf der Mauer.
+
+          - type: text
+            text: |
+              *Die Zusammenfassung:* 1. „In der Erzählung ‚Der Zettel am Fahrrad‘ von Nora Falk aus dem Jahr 2020 geht es um eine
+              abgebrochene Klingel.“ 2. „Pia findet ihr Rad umgekippt und einen Zettel von Emil.“ 3. „Sie war total sauer und rief:
+              ‚Der hat das extra gemacht!‘“ 4. „Trotzdem geht sie zum Treffen, wo Emil mit einer neuen Klingel wartet, die er
+              gekauft hat.“ 5. „Zum Glück war alles nur ein Versehen.“
         points:
-          - { text: "Beide Sätze stehen im Präsens.", source: /inhaltsangabe/maengel/#regel }
-          - { text: "Es gibt keine wörtliche Rede mehr.", source: /inhaltsangabe/maengel/#regel }
-          - { text: "Kein Wort wertet oder macht Spannung.", source: /inhaltsangabe/maengel/#regel }
+          - text: "Satz 1 nennt ein Ereignis (die Klingel) statt eines Themas, etwa Versöhnung oder Verzeihen."
+            source: /inhaltsangabe/basissatz/#regel
+          - text: "Sätze 2 und 4 können bleiben, auch „gekauft hat“: Der Kauf war vorher, darum Perfekt."
+            source: /inhaltsangabe/maengel/#regel
+          - text: "Satz 3 steht neu im Präsens und in indirekter Rede, ohne „total sauer“."
+            source: /inhaltsangabe/maengel/#regel
+          - text: "In Satz 5 fehlt „Zum Glück“, weil das meine Wertung ist, und „war“ steht jetzt im Präsens."
+            source: /inhaltsangabe/maengel/#regel
         solution: |
-          Zum Beispiel: „Ein ehrlicher Mann bringt dem Reichen sein Geld zurück. Der Reiche behauptet daraufhin, dass ein
-          Teil fehle.“
+          1: „In der Erzählung ‚Der Zettel am Fahrrad‘ von Nora Falk aus dem Jahr 2020 geht es um Versöhnung.“ 2 und 4 bleiben.
+          3: „Pia vermutet, Emil habe das mit Absicht getan.“ 5: „Es stellt sich heraus, dass alles ein Versehen ist.“

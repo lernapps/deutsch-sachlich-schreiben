@@ -28,7 +28,7 @@
   saetze:
     - "Lea berichtet, dass die Schülerschaft im Mai auf dem Pausenhof gebrauchte Sachen verkaufen will."
     - "Wie sie sagt, bekommt das Tierheim das eingenommene Geld."
-    - "Sie vermutet, dass sich viele beteiligen."
+    - "Sie vermutet, dass sich sehr viele beteiligen."
     - "Nach ihren Angaben ist die Anmeldung bis zum ersten April möglich."
   maengel:
     - { frage: fremd, satz: 2, text: "Die Einnahmen gehen an das Tierheim." }

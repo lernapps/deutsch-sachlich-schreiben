@@ -18,7 +18,7 @@ import {
 
 const dinge = parse(raw) as Props["dinge"];
 const blocks = (parse(page) as { blocks: { blocks: { component?: string; props?: { texte: Texte } }[] }[] }).blocks;
-const texte = blocks.flatMap((s) => s.blocks).find((b) => b.component === "Bildraster")!.props!.texte;
+const texte = blocks.flatMap((s) => s.blocks ?? []).find((b) => b.component === "Bildraster")!.props!.texte;
 
 test.each(["pruefen", "legen"] as const)("%s: viele Startwerte, Lösung richtig, falsch falsch", (art) => {
   const props: Props = { dinge, art, texte };

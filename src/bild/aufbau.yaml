@@ -7,6 +7,10 @@ scope: |
   Farben, am Schluss die Wirkung. Beispiel: Pieter Bruegel der Ältere, „Die Jäger im Schnee“, 1565, Ölgemälde auf Holz,
   117 cm hoch und 162 cm breit, Kunsthistorisches Museum Wien.
 blocks:
+  - type: text
+    text: |
+      Du kannst sagen, wo etwas ist. Wer aber zwanzig richtige Ortsangaben durcheinander hört, hat noch kein Bild im Kopf.
+      Wenn du einem Freund ein Gemälde am Telefon beschreibst, braucht er zuerst das Ganze und dann die Teile.
   - type: section
     id: einstieg
     title: Womit fängst du an?
@@ -37,34 +41,24 @@ blocks:
         explanation: "Zuerst das Ganze: Angaben und Gesamteindruck. Dann erst die Teile."
   - type: section
     id: regel
-    title: Fünf Schritte
+    title: "Vom Ganzen zum Teil"
     blocks:
+      - type: text
+        text: |
+          Ein Ziegelhaus oder die Hunde sind richtig, aber als Anfang nutzlos: Niemand weiß, ob gerade eine Stadt, ein Wald oder
+          eine Schneelandschaft gemeint ist. Darum kommt zuerst die **Angabe**, welches Bild es ist, zum Beispiel: „‚Die Jäger
+          im Schnee‘ ist ein Ölgemälde auf Holz von Pieter Bruegel dem Älteren aus dem Jahr 1565. Es ist 117 cm hoch und 162 cm
+          breit und hängt im Kunsthistorischen Museum in Wien.“
       - type: definition
-        term: Gesamteindruck
+        term: "Gesamteindruck"
         explanation: "Ein oder zwei Sätze über das, was man auf den ersten Blick sieht."
-      - type: table
-        caption: In dieser Reihenfolge
-        header: ["Schritt", "Was hinein gehört"]
-        rows:
-          - ["1. Angaben", "Titel, Künstler, Jahr, Art des Bildes, wenn du sie kennst"]
-          - ["2. Gesamteindruck", "Was sieht man auf einen Blick?"]
-          - ["3. Bereiche", "Vordergrund, Mittelgrund, Hintergrund, mit links und rechts"]
-          - ["4. Farben", "Welche herrschen vor, welche fallen auf?"]
-          - ["5. Wirkung", "Wie wirkt das Bild, und woran liegt das?"]
-      - type: example
-        title: Die Angaben zu unserem Bild
-        blocks:
-          - type: text
-            text: |
-              „Die Jäger im Schnee“ ist ein Ölgemälde auf Holz von Pieter Bruegel dem Älteren aus dem Jahr 1565. Es ist
-              117 cm hoch und 162 cm breit und hängt im Kunsthistorischen Museum in Wien.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Du springst im Bild hin und her: erst ein Hund, dann ein Berg, dann wieder ein Jäger. Niemand kann sich
-              so ein Bild vorstellen.
+      - type: text
+        text: |
+          Danach erst gehst du in die Einzelheiten, **Bereich für Bereich** von vorn nach hinten, mit links und rechts. So kann
+          sich dein Zuhörer das Bild Schritt für Schritt aufbauen, statt zwischen Hund, Berg und Jäger zu springen. Dann nennst
+          du die **Farben**. Ganz am Schluss steht die **Wirkung**, denn sie beruht auf allem davor.
+
+          **Merke:** Erst welches Bild, dann der Blick aufs Ganze, dann die Teile, zuletzt Farben und Wirkung.
   - type: section
     id: uebung
     title: Ordnen und auswählen
@@ -156,8 +150,17 @@ blocks:
       - type: open-task
         id: anfang-selbst
         task: |
-          Jetzt du. Schreib den Anfang einer Beschreibung zu „Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1817, Ölgemälde): erst die Angaben, dann den Gesamteindruck in ein oder zwei Sätzen.
+          Ein Museum baut einen Audioguide, den Besucher am Telefon hören. Tim hat einen Anfang zu einem Bild geschrieben, und
+          das Museum findet: So versteht es niemand. Lies das Schild und Tims Entwurf, schau dir das Bild an und schreib den
+          Anfang neu, mit Angaben und Gesamteindruck in zwei bis drei Sätzen. Sag Tim dann in einem Satz, was du geändert hast.
         material:
+          - type: text
+            text: |
+              *Museumsschild:* Caspar David Friedrich, „Wanderer über dem Nebelmeer“, um 1817, Ölgemälde auf Leinwand,
+              Hamburger Kunsthalle.
+
+              *Tims Entwurf:* „Da ist ein Stock. Links hinten ist ein Berg. Ich finde das Bild cool. Ein Mann ist auch da.“
+
           - type: figure
             image: images/wanderer-nebelmeer.webp
             alt: "Ein Mann mit rötlich blondem Haar steht, von hinten gesehen, in dunklem Mantel und mit Stock auf dunklen Felsen. Darunter liegt Nebel, aus dem Felsen und Bäume ragen. Hinten links ein hoher Berg, hinten rechts ein Felsblock, darüber ein bewölkter Himmel."
@@ -166,11 +169,17 @@ blocks:
             author: Caspar David Friedrich
             licence: gemeinfrei
         points:
-          - { text: "Ich nenne Künstler, Titel, Jahr und Art des Bildes.", source: /bild/aufbau/#regel }
-          - {
-              text: "Danach sage ich, was man auf den ersten Blick sieht, noch ohne Einzelheiten.",
-              source: /bild/aufbau/#regel,
-            }
-          - { text: "Ich bewerte nicht.", source: /bild/aufbau/#regel }
+          - text: "Mein Anfang nennt „Wanderer über dem Nebelmeer“, Caspar David Friedrich, um 1817 und Ölgemälde."
+            source: /bild/aufbau/#regel
+          - text: "Der Gesamteindruck sagt, dass ein Mann von hinten auf Felsen steht und über eine Landschaft im Nebel blickt."
+            source: /bild/aufbau/#regel
+          - text: "Stock und linker Berg stehen nicht am Anfang, weil sie Einzelheiten sind, die erst bei den Bereichen kommen."
+            source: /bild/aufbau/#regel
+          - text: "„Cool“ kommt nicht vor, weil es Tims Meinung ist und über das Bild nichts sagt."
+            source: /bild/aufbau/#regel
         solution: |
-          Zum Beispiel: „‚Wanderer über dem Nebelmeer‘ ist ein Ölgemälde von Caspar David Friedrich aus der Zeit um 1817. Es zeigt einen Mann, der von einem Felsen auf eine weite Landschaft im Nebel blickt.“
+          „‚Wanderer über dem Nebelmeer‘ ist ein Ölgemälde von Caspar David Friedrich aus der Zeit um 1817. Es zeigt einen Mann,
+          der, von hinten gesehen, auf dunklen Felsen steht und über eine Landschaft im Nebel blickt.“
+
+          An Tim: „Ich habe vorn gesagt, welches Bild es ist und was man auf einen Blick sieht, und Stock und Berg für später
+          aufgehoben.“

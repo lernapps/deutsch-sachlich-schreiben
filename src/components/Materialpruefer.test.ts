@@ -16,7 +16,7 @@ import {
 
 const themen = parse(raw) as Props["themen"];
 const blocks = (parse(page) as { blocks: { blocks: { component?: string; props?: { texte: Texte } }[] }[] }).blocks;
-const texte = blocks.flatMap((s) => s.blocks).find((b) => b.component === "Materialpruefer")!.props!.texte;
+const texte = blocks.flatMap((s) => s.blocks ?? []).find((b) => b.component === "Materialpruefer")!.props!.texte;
 
 test("Daten: jedes Thema hat zu jeder Herkunft Sätze, jede genannte Zeile gibt es", () => {
   for (const t of themen) {

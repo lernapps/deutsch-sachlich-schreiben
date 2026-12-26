@@ -6,7 +6,7 @@ import { check, describe, generate, reason, solution, urteile, wrong, type Props
 
 const aussagen = parse(raw) as Props["aussagen"];
 const blocks = (parse(page) as { blocks: { blocks: { component?: string; props?: { texte: Texte } }[] }[] }).blocks;
-const texte = blocks.flatMap((s) => s.blocks).find((b) => b.component === "Wiedergabe")!.props!.texte;
+const texte = blocks.flatMap((s) => s.blocks ?? []).find((b) => b.component === "Wiedergabe")!.props!.texte;
 const props: Props = { aussagen, texte };
 
 test("Daten: je Aussage drei Fassungen pro Urteil; Zeichen und Weg passen zum Urteil", () => {

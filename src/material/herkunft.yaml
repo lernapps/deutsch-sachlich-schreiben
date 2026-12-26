@@ -8,6 +8,11 @@ scope: |
   nicht drin, oder ist eine Wertung (lobt, tadelt oder rät). Nur belegte Sätze kommen in den Text, mit eigenen Worten.
   Aus Zahlen folgt, was genannt wurde, nicht was man tun sollte.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du beschrieben, was du selbst siehst. Jetzt schreibst du für andere, was du gelesen hast: etwa für die
+      Schülerzeitung über eine AG. Die Leser können dein Material nicht sehen. Steht etwas Falsches im Artikel, glauben sie es
+      trotzdem.
   - type: section
     id: einstieg
     title: Darf das in den Artikel?
@@ -36,29 +41,27 @@ blocks:
         explanation: In einen informierenden Text kommt nur, was das Material hergibt, mit deinen Worten und ohne deine Meinung.
   - type: section
     id: regel
-    title: Vier Herkünfte
+    title: "Woher weiß ich das?"
     blocks:
+      - type: definition
+        term: "Wertung"
+        explanation: "Eine Wertung lobt, tadelt oder rät, zum Beispiel mit „schön“, „leider“ oder „sollte“. Auch „nur“ und „ganze“ werten: Sie sagen, dass jemand etwas wenig oder viel findet."
       - type: text
         text: |
-          Ein **informierender Text** sagt seinen Lesern, was sie wissen müssen, ohne deine Meinung. Sie kennen das Material
-          nicht und verlassen sich darauf, dass alles stimmt. Deshalb fragst du bei jedem Satz: **Woher weiß ich das?**
-          Die Antwort ist die **Herkunft** des Satzes.
-      - type: table
-        caption: Die vier Antworten auf „Woher weiß ich das?“
-        header: ["Herkunft", "So erkennst du sie", "In deinen Text?"]
-        rows:
-          - [
-              "steht im Material",
-              "Du kannst auf die Stelle oder die Zahl zeigen. Dann ist der Satz **belegt**.",
-              "ja, mit eigenen Worten",
-            ]
-          - [
-              "widerspricht dem Material",
-              "Die Stelle sagt etwas anderes: eine Zahl, ein Tag, ein Ort, eine Person.",
-              "nein",
-            ]
-          - ["steht nicht drin", "Du findest keine Stelle.", "nein"]
-          - ["ist eine Wertung", "Der Satz lobt, tadelt oder rät.", "nein"]
+          Auf dem Zettel stehen Aula, Freitag, Juni und ein neues Stück. Der richtige Satz sagt nur das, mit anderen Worten. Die
+          übrigen Sätze klingen auch möglich, aber auf dem Zettel findest du sie nicht oder anders. **Möglich** ist nicht
+          **belegt**. Ein informierender Text enthält nur Belegtes, deshalb fragst du bei jedem Satz: Woher weiß ich das?
+
+          Es gibt vier Antworten. Stelle die Fragen in dieser Reihenfolge, denn sie überschneiden sich: Ein Satz kann loben und
+          zugleich nirgends stehen.
+      - type: text
+        text: |
+          1. **Lobt, tadelt oder rät er?** Dann ist er eine **Wertung** und bleibt draußen, auch wenn der Rest stimmt.
+          2. **Sagt das Material etwas anderes?** Ein anderer Tag, eine andere Zahl oder Person heißt: Er **widerspricht**.
+          3. **Findest du keine Stelle?** Dann **steht er nicht drin**, auch wenn du es selbst weißt.
+          4. **Kannst du auf die Stelle zeigen?** Dann **steht er im Material**. Schreib ihn mit eigenen Worten.
+
+          Bei Umfragen sagen Zahlen nur, was genannt wurde. Was man daraus machen sollte, ist schon eine Meinung.
       - type: table
         caption: Zahlen aus einem Diagramm in Worten
         header: ["Du siehst", "Du schreibst"]
@@ -67,24 +70,6 @@ blocks:
           - ["14 bei 28 Befragten", "„Die Hälfte der Befragten nannte …“"]
           - ["16 bei 28 Befragten", "„Mehr als die Hälfte nannte …“"]
           - ["9 bei 28 Befragten", "„9 von 28 Befragten nannten …“"]
-      - type: definition
-        term: Wertung
-        explanation: "Eine Wertung lobt, tadelt oder rät: Sie sagt, wie jemand etwas findet, zum Beispiel mit „schön“, „leider“ oder „sollte“. Ein Satz mit Lob oder Tadel ist eine Wertung, auch wenn der Rest stimmt."
-      - type: example
-        title: Am Zettel der Theater-AG
-        blocks:
-          - type: text
-            text: |
-              „Die AG probt in der Aula.“ Das steht im Material.
-
-              „Die AG hat zwölf Mitglieder.“ Das klingt möglich, steht aber nirgends. **Möglich** ist nicht **belegt**.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Du weißt etwas und schreibst es auf, obwohl es nicht im Material steht. Frag dich: Kann ich die Stelle
-              zeigen?
   - type: section
     id: uebung
     title: Prüfe die Sätze
@@ -116,7 +101,7 @@ blocks:
             falschSteht: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Such im Material nach dem, was der Satz sagt. Vielleicht steht es dort mit anderen Worten."
             falschWiderspricht: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Lies {ort} und vergleiche Wort für Wort: Tag, Zahl, Ort, Personen."
             falschFehlt: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kannst du auf eine Stelle zeigen, die das sagt? Oder weißt du es von woanders?"
-            falschWertung: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kann man das nachprüfen? Achte auf Wörter, die loben, tadeln oder raten."
+            falschWertung: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Kann man das nachprüfen? Achte auf Wörter, die loben, tadeln oder raten, auch auf kleine wie „nur“ oder „ganze“."
             falschZeile: "Satz {n}: Die Herkunft stimmt, die Zeile nicht. Such die Zeile, die genau das sagt."
             falschDiagramm: "Noch nicht richtig (Anzahl: {zahl}). Zu Satz {n}: Lies die Zahlen bei {balken} und vergleiche sie mit dem Satz."
             haeufigsteS: "Am häufigsten wurde „{a}“ genannt."
@@ -203,9 +188,9 @@ blocks:
           - text: "Seit März essen die Kinder gesünder."
             correct: false
             info: "Verkauft ist noch nicht gegessen, und über Gesundheit steht nichts da."
-          - text: "Am Kiosk gibt es seit dem Frühjahr auch Obst."
+          - text: "Am Kiosk gibt es seit März zusätzlich Obst."
             correct: true
-            info: "März liegt im Frühjahr. Der Satz sagt dasselbe mit anderen Worten."
+            info: "„Zusätzlich“ sagt dasselbe wie „auch“, nur mit anderen Worten."
           - text: "Der Kiosk verkauft seit März nur noch Obst."
             correct: false
             info: "„Auch“ heißt: zusätzlich. „Nur noch“ widerspricht dem Material."
@@ -252,18 +237,33 @@ blocks:
       - type: open-task
         id: umschreiben
         task: |
-          Jetzt formulierst du selbst, erst zu einem Satz, dann zu Zahlen. Im Material steht: „Jede Person darf drei Bücher für vier Wochen ausleihen.“
+          Du leitest diesmal die Redaktion der Schülerzeitung. Ben hat einen Entwurf über die Schulband abgegeben. Sein
+          einziges Material sind der Zettel und die Umfrage unten. Schreib Ben zu jedem seiner sechs Sätze, ob er bleiben darf
+          und warum. Schreib danach die Sätze auf, die in die Zeitung kommen, und verbessere, was sich retten lässt.
+        material:
+          - type: text
+            text: |
+              *Der Zettel:* „Die Schulband übt donnerstags im Musikraum. Am 3. Juli spielt sie beim Schulfest.“
 
-          Jemand schreibt: „Drei Bücher sind viel zu wenig.“ Schreib daraus einen Satz, der in den Artikel darf.
+              *Umfrage, 40 Befragte:* Welche Lieder soll die Band spielen? Aus Filmen 18, Rock 12, Pop 10.
 
-          Schreib dann zwei Sätze zu dieser Umfrage mit 28 Befragten: Tomaten 14, Erdbeeren 9, Möhren 3, Kräuter 2.
+              *Bens Entwurf:* 1. „Die Schulband tritt am 3. Juli beim Schulfest auf.“ 2. „Sie probt dienstags.“ 3. „Zum Glück
+              darf sie im Musikraum üben.“ 4. „Fünf Kinder spielen mit.“ 5. „Der Auftritt wird großartig.“ 6. „Die meisten
+              wünschen sich Lieder aus Filmen.“
         points:
-          - { text: "Mein Satz sagt nur, was im Material steht.", source: /material/herkunft/#regel }
-          - { text: "Kein Wort lobt, tadelt oder rät.", source: /material/herkunft/#regel }
-          - { text: "Meine Zahlenwörter passen zu den Zahlen der Umfrage.", source: /material/herkunft/#regel }
-          - { text: "Ich habe mit eigenen Worten formuliert, nicht abgeschrieben.", source: /material/herkunft/#regel }
+          - text: "Satz 1 darf bleiben: Auftritt, 3. Juli und Schulfest stehen auf dem Zettel."
+            source: /material/herkunft/#regel
+          - text: "Satz 2 widerspricht dem Zettel: Geprobt wird donnerstags, nicht dienstags."
+            source: /material/herkunft/#regel
+          - text: "Satz 3 („zum Glück“) und Satz 5 („großartig“) werten, auch wenn der Raum stimmt."
+            source: /material/herkunft/#regel
+          - text: "Satz 4 steht nicht drin: Über die Zahl der Kinder in der Band sagt das Material nichts."
+            source: /material/herkunft/#regel
+          - text: "Satz 6 ist falsch: 18 von 40 sind weniger als die Hälfte, also „am häufigsten“ statt „die meisten“."
+            source: /material/herkunft/#regel
         solution: |
-          Zur Umfrage zum Beispiel: „Die Hälfte der 28 Befragten nannte Tomaten. 9 Befragte nannten Erdbeeren.“
+          An Ben: „Satz 1 bleibt. Satz 2 ist falsch, geprobt wird donnerstags. In Satz 3 streiche ich ‚zum Glück‘. Satz 4 steht
+          nirgends, frag bei der Band nach. Satz 5 ist deine Meinung. In Satz 6 sind es nicht die meisten.“
 
-          Zum ersten Satz zum Beispiel: „In der Bücherei kann man bis zu drei Bücher vier Wochen lang behalten.“ Die Zahlen stimmen, die
-          Wertung „viel zu wenig“ ist weg.
+          Für die Zeitung: „Die Schulband tritt am 3. Juli beim Schulfest auf. Sie übt donnerstags im Musikraum. Bei einer
+          Umfrage unter 40 Befragten wurden Lieder aus Filmen am häufigsten gewünscht.“
