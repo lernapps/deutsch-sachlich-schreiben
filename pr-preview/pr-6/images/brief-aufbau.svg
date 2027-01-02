@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 484" width="320" height="484" font-family="sans-serif">
+<rect x="1" y="1" width="318" height="482" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="12" y="12" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="33" font-size="17" font-weight="bold" fill="#111">Absender</text><text x="24" y="52" font-size="15" fill="#111">Wer schreibt?</text>
+<rect x="12" y="67" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="88" font-size="17" font-weight="bold" fill="#111">Ort, Datum</text><text x="24" y="107" font-size="15" fill="#111">Wo und wann?</text>
+<rect x="12" y="122" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="143" font-size="17" font-weight="bold" fill="#111">Empfänger</text><text x="24" y="162" font-size="15" fill="#111">An wen?</text>
+<rect x="12" y="177" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="198" font-size="17" font-weight="bold" fill="#111">Betreff</text><text x="24" y="217" font-size="15" fill="#111">Worum geht es?</text>
+<rect x="12" y="232" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="253" font-size="17" font-weight="bold" fill="#111">Anrede</text><text x="24" y="272" font-size="15" fill="#111">Sehr geehrte …,</text>
+<rect x="12" y="287" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="308" font-size="17" font-weight="bold" fill="#111">Text</text><text x="24" y="327" font-size="15" fill="#111">Das Anliegen</text>
+<rect x="12" y="342" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="363" font-size="17" font-weight="bold" fill="#111">Grußformel</text><text x="24" y="382" font-size="15" fill="#111">Mit freundlichen Grüßen</text>
+<rect x="12" y="397" width="296" height="48" rx="6" fill="#eef2f7" stroke="#333"/>
+<text x="24" y="418" font-size="17" font-weight="bold" fill="#111">Unterschrift</text><text x="24" y="437" font-size="15" fill="#111">Dein Name</text>
+</svg>
